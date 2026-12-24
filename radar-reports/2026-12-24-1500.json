@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "2026-12-24-1500",
+  "date": "2026-12-24T15:03:00+01:00",
+  "title": "US-Vorbörse",
+  "body": "Kompaktübernahme der bereits erstellten Nachmittagslage. Feiertagshandel und erhöhte Spreadrisiken; kein virtueller Kauf. Bitcoin wurde beobachtet, Nvidia zurückgestellt, ONDO und Robinhood ohne Einstieg. Die ursprünglichen Kursmeldungen wurden für diese Übernahme nicht erneut geprüft.",
+  "signals": [
+    {
+      "id": "btc",
+      "name": "Bitcoin",
+      "status": "Beobachten",
+      "score": 5,
+      "note": "Keine Ausführung; gemeldete Kursregion oberhalb des geplanten Einstiegs. Feiertagsliquidität und Optionsverfall als Risiken. Plan in USD, kein bestätigter EUR-Brokerkurs.",
+      "entry": "47.000–47.500 USD",
+      "target": "52.000 USD",
+      "stop": "44.500 USD",
+      "source": "Übernahme aus dem ChatGPT-Bericht vom 24.12.2026; nicht erneut unabhängig verifiziert."
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia",
+      "status": "Zurückgestellt",
+      "score": 3,
+      "note": "Gegenargumente überwogen; kein belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Übernahme aus dem ChatGPT-Bericht vom 24.12.2026; nicht erneut unabhängig verifiziert."
+    },
+    {
+      "id": "ondo",
+      "name": "ONDO",
+      "status": "Kein Einstieg",
+      "score": 4,
+      "note": "Wirtschaftlicher Nutzen des Tokens und Handelbarkeit nicht bestätigt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Übernahme aus dem ChatGPT-Bericht vom 24.12.2026; nicht erneut unabhängig verifiziert."
+    },
+    {
+      "id": "hood",
+      "name": "Robinhood",
+      "status": "Verworfen",
+      "score": 3,
+      "note": "Kein klarer kurzfristiger Katalysator; keine Ausführung.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Übernahme aus dem ChatGPT-Bericht vom 24.12.2026; nicht erneut unabhängig verifiziert."
+    }
+  ],
+  "portfolio": {
+    "value": 1000,
+    "cash": 1000,
+    "invested": 0,
+    "realized": 0,
+    "unrealized": 0,
+    "fees": 0,
+    "stockAvailable": 600,
+    "cryptoAvailable": 200,
+    "reserve": 200,
+    "openPositions": [],
+    "closedTrades": [],
+    "benchmark": "MSCI World EUR und Bitcoin EUR: zeitgleiche Ausgangskurse noch nicht verifiziert.",
+    "note": "Dokumentierter virtueller Stand; keine realen Orders."
+  }
+}
