@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "2026-12-25-0730",
+  "date": "2026-12-25T07:31:00+01:00",
+  "title": "Morgenlage",
+  "body": "Nachträglich übertragene Kurzfassung des tatsächlich in ChatGPT erstellten Morgenberichts vom 25.12.2026, 07:31 MEZ. Tag 2/90. Strategie: Abwarten. Der Bericht nannte Bitcoin bei 49.344 USD (05:00 MEZ; gemeldeter Referenzkurs, nicht erneut geprüft), weiterhin oberhalb der vorgesehenen Einstiegszone. Der angekündigte Optionsverfall und reduzierte Feiertagsliquidität erhöhen die Unsicherheit. Quelle aus dem Morgenbericht: https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/ (dort im Bericht als 25.12., 00:50 MEZ angegeben). Aktienmärkte heute geschlossen laut Morgenbericht, Krypto geöffnet. Keine virtuellen Ausführungen. Keine neuen live verifizierten Kurse durch die nachträgliche Übertragung. Alle Aussagen beziehen sich auf das damalige Szenario, keine aktuelle Kaufaufforderung.",
+  "signals": [
+    {
+      "id": "btc",
+      "name": "Bitcoin",
+      "status": "Beobachten",
+      "score": 5,
+      "note": "Weiter beobachten, keine Ausführung. Im Morgenbericht genannter Referenzkurs 49.344 USD (05:00 MEZ, nicht erneut verifiziert); oberhalb der Einstiegszone. Bedingtes Szenario 150 EUR, Haltedauer 2–7 Tage, erst nach Stabilisierung und belegbarem EUR-Ausführungskurs. Optionsverfall/Feiertagsliquidität als Risiken.",
+      "entry": "47.000–47.500 USD",
+      "target": "52.000 USD",
+      "stop": "44.500 USD",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/ (Optionsverfall; nicht erneut geprüft)"
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia",
+      "status": "Zurückgestellt",
+      "score": 3,
+      "note": "Gegenargumente überwogen; kein belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "ondo",
+      "name": "ONDO",
+      "status": "Kein Einstieg",
+      "score": 4,
+      "note": "Wirtschaftlicher Nutzen des Tokens und Handelbarkeit nicht bestätigt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "hood",
+      "name": "Robinhood",
+      "status": "Verworfen",
+      "score": 3,
+      "note": "Kein klarer kurzfristiger Katalysator; keine Ausführung.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "coin",
+      "name": "Coinbase",
+      "status": "Beobachten",
+      "score": 5,
+      "note": "Kryptomarkt-Abhängigkeit, bereits erfolgter Kursanstieg; kein bestätigter Ausführungskurs.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "mstr",
+      "name": "Strategy",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "Bitcoin-Abhängigkeit, Finanzierungs- und Verwässerungsrisiken.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    }
+  ],
+  "portfolio": {
+    "value": 1000,
+    "cash": 1000,
+    "invested": 0,
+    "realized": 0,
+    "unrealized": 0,
+    "fees": 0,
+    "stockAvailable": 600,
+    "cryptoAvailable": 200,
+    "reserve": 200,
+    "openPositions": [],
+    "closedTrades": [],
+    "benchmark": "MSCI World EUR und Bitcoin EUR: zeitgleiche Ausgangskurse noch nicht verifiziert.",
+    "note": "Dokumentierter Stand des Morgenberichts 25.12.2026, Tag 2/90; keine virtuellen Ausführungen, keine Gebühren, keine echten Orders."
+  }
+}
