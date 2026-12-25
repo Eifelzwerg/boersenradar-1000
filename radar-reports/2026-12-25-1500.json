@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "2026-12-25-1500",
+  "date": "2026-12-25T14:31:20.459Z",
+  "title": "US-Vorbörse",
+  "body": "Tag 2/90. Feiertagsausgabe des 15-Uhr-Slots, verspätete Erstellung. Xetra/Frankfurt 24.–26.12. geschlossen (https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender); Nasdaq am 25.12. geschlossen (https://www.nasdaq.com/market-activity/stock-market-holiday-schedule); reguläre US-Sitzung voraussichtlich wieder 28.12. ab 15:30 MEZ. Keine Aktie zum Feiertags-Schlusskurs ausführen. BTC/EUR Binance via Twelve Data: 46.394,55 EUR (+0,92% gegenüber vorherigem Tagesschluss) um 15:26 MEZ, https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data; ETH/USD Binance via Twelve Data 1.587,19 USD (+1,68% zum vorherigen Schluss) um 15:29 MEZ, https://twelvedata.com/markets/679245/crypto/binance/eth-usd; keine Trade-Republic-Ausführungskurse. BTC/USD 49.689,40 USD (+1,03% zum vorherigen Schluss), 08:00 MEZ über Coinbase Pro/Twelve Data, https://twelvedata.com/markets/499377/crypto/coinbase-pro/btc-usd/historical-data; veraltet, keine zeitgleiche Umrechnung. CoinDesk (25.12., veröffentlicht 07:12, aktualisiert 12:21 MEZ) meldete zuvor ein BTC-Hoch über 50.600 USD und Zcash rund +15%/24h; exakte Kurszeit nicht belegt. https://www.coindesk.com/de/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce. Nicht als aktueller Kurs ausgeben. CryptoSlate meldete am 25.12. 00:50 MEZ rund 9,5 Mrd. USD für um 09:00 MEZ fällige BTC-Optionen; historisch allein kein verlässliches Volatilitätssignal. https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/. Entwurf aus China zur Erweiterung der Mining-Beschränkungen, laut CoinDesk 25.12. 07:45 MEZ: https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines; keine endgültige Regel. OKX bestätigte am 24.12. eine Sicherheitslücke beim Drittanbieter Butter Network und entfernte entsprechende Routen, Veröffentlichungszeit nicht belegt: https://www.okx.com/help/statement-on-the-butter-network-security-incident. Kein belegter unmittelbarer Preisimpuls daraus für BTC/ETH. Fazit: kein neuer Einstieg, kein rückwirkender Kauf; Feiertagsliquidität, mögliche Kurslücken und Währungs-/Spread-Risiko. Öffentliche Referenzen sind nicht gleich Brokerkurse. Keine neue eindeutige Aktie mit zeitnah prüfbarem Ausführungskurs.",
+  "signals": [
+    {
+      "id": "btc",
+      "name": "Bitcoin",
+      "status": "Beobachten",
+      "score": 5,
+      "note": "46.394,55 EUR um 15:26 MEZ (Binance/Twelve Data); nicht direkt mit alter USD-Zone vergleichen. 49.689,40 USD um 08:00 MEZ (Coinbase Pro/Twelve Data) lag über der Zone; zu alt für aktuellen Einstieg. Hypothetisch 150 EUR, 2–7 Tage, Mitte 47.250 USD zu Ziel 52.000 / Stop 44.500; bei konstantem Wechselkurs vor Kosten +15,08 EUR bzw. −8,73 EUR, CRV 1,73; bei angenommenen 2 EUR Gesamtgebühren ca. 13,08/10,73 EUR = 1,22 vor Spread. Aktuell kein Einstieg; nach Abkühlung ggf. neu in EUR kalkulieren, bestätigter handelbarer Kurs notwendig. Stops nicht garantiert.",
+      "entry": "47.000–47.500 USD",
+      "target": "52.000 USD",
+      "stop": "44.500 USD",
+      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data (25.12. 15:26 MEZ); https://twelvedata.com/markets/499377/crypto/coinbase-pro/btc-usd/historical-data (25.12. 08:00 MEZ); https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/ (25.12. 00:50 MEZ)"
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia",
+      "status": "Zurückgestellt",
+      "score": 3,
+      "note": "Gegenargumente überwogen; kein belegter Einstieg. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "ondo",
+      "name": "ONDO",
+      "status": "Kein Einstieg",
+      "score": 4,
+      "note": "Wirtschaftlicher Nutzen des Tokens und Handelbarkeit nicht bestätigt. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "hood",
+      "name": "Robinhood",
+      "status": "Verworfen",
+      "score": 3,
+      "note": "Kein klarer kurzfristiger Katalysator; keine Ausführung. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "coin",
+      "name": "Coinbase",
+      "status": "Beobachten",
+      "score": 5,
+      "note": "Kryptomarkt-Abhängigkeit, bereits erfolgter Kursanstieg; kein bestätigter Ausführungskurs. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "mstr",
+      "name": "Strategy",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "Bitcoin-Abhängigkeit, Finanzierungs- und Verwässerungsrisiken. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "eth",
+      "name": "Ethereum",
+      "status": "Beobachten",
+      "score": 4,
+      "note": "1.587,19 USD um 15:29 MEZ (+1,68% zum vorherigen Schluss). Kein klarer separater Katalysator; keine bestätigten EUR-Ausführungskurse. Deshalb keine Einstiegszone, Ziel oder Stop.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://twelvedata.com/markets/679245/crypto/binance/eth-usd (25.12. 15:29 MEZ)"
+    },
+    {
+      "id": "zec",
+      "name": "Zcash",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "CoinDesk meldete rund +15%/24h. Kein genauer Kurszeitpunkt, bereits stark gestiegen, Rückschlagsrisiko; Handelbarkeit nicht bestätigt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.coindesk.com/de/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce (25.12. 12:21 MEZ Artikelaktualisierung)"
+    }
+  ],
+  "portfolio": {
+    "value": 1000,
+    "cash": 1000,
+    "invested": 0,
+    "realized": 0,
+    "unrealized": 0,
+    "fees": 0,
+    "stockAvailable": 600,
+    "cryptoAvailable": 200,
+    "reserve": 200,
+    "openPositions": [],
+    "closedTrades": [],
+    "benchmark": "MSCI World EUR und Bitcoin EUR: zeitgleiche Ausgangskurse noch nicht verifiziert.",
+    "note": "Fortgeschriebener dokumentierter Morgenbestand. Keine neuen Ausführungen, Gebühren oder realisierte/unrealisierte Gewinne. Keine echten Orders; keine dokumentierten offenen oder geschlossenen Positionen. Keine zeitgleiche Benchmark-Basis."
+  }
+}
