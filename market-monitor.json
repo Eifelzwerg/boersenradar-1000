@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-25T11:21:09.775Z",
-  "marketNote": "Weihnachten: US-Aktienmärkte geschlossen, DAX/Xetra zuletzt am 23.12. gehandelt. Kryptowährungen sind grundsätzlich rund um die Uhr handelbar. Kurse sind recherchierte Momentaufnahmen, keine Broker-Ausführungskurse.",
+  "checkedAt": "2026-12-25T11:36:38Z",
+  "marketNote": "Weihnachten: US- und deutsche Aktienbörsen geschlossen. CoinDesk meldet um 11:15 UTC ein Bitcoin-Zweiwochenhoch über 50.600 USD; dies ist kein exakt zeitgestempelter Ausführungskurs. Die Kurskarten behalten deshalb ihre bisherigen belegten Kurszeiten. Referenzkurse, keine Livekurse.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -83,6 +83,22 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin erreicht Zweiwochenhoch über 50.600 USD",
+      "summary": "CoinDesk berichtet von knapp 5 % Plus in 24 Stunden und einem Anstieg von Zcash um 15 %. Geringe Feiertagsliquidität erhöht die Unsicherheit. Der genaue aktuelle Kurszeitpunkt ist nicht belegt; das Hoch ist kein Ausführungskurs.",
+      "publishedAt": "25.12.2026, 12:15 MEZ (Artikelaktualisierung)",
+      "source": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "sourceName": "CoinDesk",
+      "level": "alert"
+    },
+    {
+      "title": "China erwägt Ausweitung des Mining-Verbots",
+      "summary": "Ein am 22.12. zur Konsultation gestellter Entwurf könnte auch Herstellung, Lagerung und Reparatur von Mining-Geräten erfassen. Noch kein endgültiges Verbot; mögliche Folgen für globale Lieferketten.",
+      "publishedAt": "25.12.2026 (Uhrzeit nicht eindeutig)",
+      "source": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "sourceName": "CoinDesk",
+      "level": "alert"
+    },
     {
       "title": "Bitcoin: großer Optionsverfall am Feiertag",
       "summary": "Rund 9,2 Mrd. USD an Bitcoin-Optionen sollten heute auf Deribit ablaufen. Geringe Feiertagsliquidität und mögliche Kurslücken bei Krypto-Aktien am nächsten Handelstag verdienen Aufmerksamkeit. Die tatsächliche Marktreaktion ist nicht verifiziert.",
