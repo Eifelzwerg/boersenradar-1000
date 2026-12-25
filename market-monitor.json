@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-25T11:36:38Z",
-  "marketNote": "Weihnachten: US- und deutsche Aktienbörsen geschlossen. CoinDesk meldet um 11:15 UTC ein Bitcoin-Zweiwochenhoch über 50.600 USD; dies ist kein exakt zeitgestempelter Ausführungskurs. Die Kurskarten behalten deshalb ihre bisherigen belegten Kurszeiten. Referenzkurse, keine Livekurse.",
+  "checkedAt": "2026-12-25T12:36:37Z",
+  "marketNote": "Weihnachten: deutsche und US-Aktienbörsen geschlossen; Schlusskurse unverändert. BTC jetzt in EUR (Binance, 11:30 MEZ), ETH in USD (09:40 MEZ). Verzögerte Referenzkurse, keine Live- oder Ausführungskurse. Neuere Meldungen ohne eindeutige Kurszeit ersetzen keine Kurskarten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 49251,
-      "currency": "USD",
-      "changePct": 4.41,
-      "changePeriod": "24 Std.",
-      "asOf": "2026-12-25T04:30:00Z",
+      "value": 47160.36,
+      "currency": "EUR",
+      "changePct": 2.59,
+      "changePeriod": "Seit vorherigem Tagesschluss",
+      "asOf": "2026-12-25T10:30:00Z",
       "status": "open",
-      "source": "https://krypvia.com/prices/",
-      "sourceName": "Krypvia / CoinGecko"
+      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
+      "sourceName": "Twelve Data / Binance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1563.76,
+      "value": 1583.69,
       "currency": "USD",
-      "changePct": 2.15,
+      "changePct": 1.16,
       "changePeriod": "24 Std.",
-      "asOf": "2026-12-25T04:30:00Z",
+      "asOf": "2026-12-25T08:40:00Z",
       "status": "open",
-      "source": "https://krypvia.com/prices/",
-      "sourceName": "Krypvia / CoinGecko"
+      "source": "https://admiralmarkets.com/analytics/traders-blog/ethereum-price-today-25-december-2026",
+      "sourceName": "Admirals / Yahoo Finance"
     },
     {
       "symbol": "DAX",
@@ -106,6 +106,14 @@
       "source": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/",
       "sourceName": "investingLive",
       "level": "alert"
+    },
+    {
+      "title": "Chip-Exportbeschränkungen bleiben Risiko für Halbleiter",
+      "summary": "Reuters berichtet über mögliche chinesische Gegenmaßnahmen gegen US-Beschränkungen für fortgeschrittene KI-Chips trotz verlängertem Handelsfrieden. Keine bestätigte neue Gegenmaßnahme; US-Börsen heute geschlossen.",
+      "publishedAt": "24.12.2026 (Uhrzeit nicht eindeutig)",
+      "source": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+      "sourceName": "Reuters",
+      "level": "info"
     },
     {
       "title": "US-Börsen mit Gewinnen in die Weihnachtspause",
