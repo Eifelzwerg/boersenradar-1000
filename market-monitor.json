@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-25T11:21:09.775Z",
+  "marketNote": "Weihnachten: US-Aktienmärkte geschlossen, DAX/Xetra zuletzt am 23.12. gehandelt. Kryptowährungen sind grundsätzlich rund um die Uhr handelbar. Kurse sind recherchierte Momentaufnahmen, keine Broker-Ausführungskurse.",
+  "quotes": [
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "kind": "crypto",
+      "value": 49251,
+      "currency": "USD",
+      "changePct": 4.41,
+      "changePeriod": "24 Std.",
+      "asOf": "2026-12-25T04:30:00Z",
+      "status": "open",
+      "source": "https://krypvia.com/prices/",
+      "sourceName": "Krypvia / CoinGecko"
+    },
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "kind": "crypto",
+      "value": 1563.76,
+      "currency": "USD",
+      "changePct": 2.15,
+      "changePeriod": "24 Std.",
+      "asOf": "2026-12-25T04:30:00Z",
+      "status": "open",
+      "source": "https://krypvia.com/prices/",
+      "sourceName": "Krypvia / CoinGecko"
+    },
+    {
+      "symbol": "DAX",
+      "name": "DAX",
+      "kind": "index",
+      "value": 26306,
+      "currency": "PTS",
+      "changePct": 1.4,
+      "changePeriod": "Handelstag",
+      "asOf": "2026-12-23T17:52:00+01:00",
+      "status": "closed",
+      "source": "https://www.finanzen.net/nachricht/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-16131509",
+      "sourceName": "Dow Jones / finanzen.net (Schlussbericht 17:52)"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "kind": "index",
+      "value": 7430.93,
+      "currency": "PTS",
+      "changePct": 0.7,
+      "changePeriod": "Handelstag",
+      "asOf": "2026-12-24T13:00:00-05:00",
+      "status": "closed",
+      "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "sourceName": "Associated Press"
+    },
+    {
+      "symbol": "IXIC",
+      "name": "Nasdaq Composite",
+      "kind": "index",
+      "value": 25187.15,
+      "currency": "PTS",
+      "changePct": 0.6,
+      "changePeriod": "Handelstag",
+      "asOf": "2026-12-24T13:00:00-05:00",
+      "status": "closed",
+      "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "sourceName": "Associated Press"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "Nvidia",
+      "kind": "stock",
+      "value": 141.83,
+      "currency": "USD",
+      "changePct": 0.72,
+      "changePeriod": "Handelstag",
+      "asOf": "2026-12-24T13:00:00-05:00",
+      "status": "closed",
+      "source": "https://finance.yahoo.com/quote/NVDA/history/",
+      "sourceName": "Yahoo Finance"
+    }
+  ],
+  "news": [
+    {
+      "title": "Bitcoin: großer Optionsverfall am Feiertag",
+      "summary": "Rund 9,2 Mrd. USD an Bitcoin-Optionen sollten heute auf Deribit ablaufen. Geringe Feiertagsliquidität und mögliche Kurslücken bei Krypto-Aktien am nächsten Handelstag verdienen Aufmerksamkeit. Die tatsächliche Marktreaktion ist nicht verifiziert.",
+      "publishedAt": "25.12.2026 (Uhrzeit nicht eindeutig)",
+      "source": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/",
+      "sourceName": "investingLive",
+      "level": "alert"
+    },
+    {
+      "title": "US-Börsen mit Gewinnen in die Weihnachtspause",
+      "summary": "Der S&P 500 und Nasdaq schlossen am 24.12. höher. Am 25.12. findet kein regulärer US-Aktienhandel statt. Das ist keine neue Kaufempfehlung.",
+      "publishedAt": "24.12.2026, 19:26 MEZ",
+      "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "sourceName": "Associated Press",
+      "level": "info"
+    },
+    {
+      "title": "DAX: letzter Schluss vor Weihnachten",
+      "summary": "Der deutsche Leitindex ging am 23.12. mit einem Plus von 1,4 % in die Feiertagspause. Die geringe Liquidität vor Jahresende kann Kursbewegungen verstärken.",
+      "publishedAt": "23.12.2026, 17:52 MEZ",
+      "source": "https://www.finanzen.net/nachricht/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-16131509",
+      "sourceName": "Dow Jones / finanzen.net",
+      "level": "info"
+    }
+  ]
+}

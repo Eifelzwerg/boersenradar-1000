@@ -1,6 +1,6 @@
-# Börsenradar 1000 – v1.1.0
+# Börsenradar 1000 – v1.2.0
 
-Mobile PWA für ein virtuelles Investmentexperiment. Keine echten Orders, keine Brokeranbindung, keine Livekurse.
+Mobile PWA für ein virtuelles Investmentexperiment. Keine echten Orders, keine Brokeranbindung, keine garantierten Echtzeitkurse.
 
 ## Automatische Berichte
 
@@ -13,3 +13,7 @@ Nur öffentliche Marktnachrichten und das virtuelle Modell werden im Repository 
 ## Datenvertrag
 
 Index: `{schema:1,updatedAt:ISO,reports:[{id,date,title}]}`. Bericht: `{schema:1,id,date,title,body,signals:[{id,name,status,score,note,entry,target,stop,source}],portfolio:{value,cash,invested,realized,unrealized,fees,stockAvailable,cryptoAvailable,reserve,openPositions,closedTrades,benchmark,note}}`. Numerische unbekannte Werte null; `openPositions` und `closedTrades` sind Arrays aus Textbeschreibungen. Alle Preise und Entscheidungen mit überprüfbaren Quellen, ansonsten Unsicherheit. Keine vertraulichen Chatabschnitte oder personenbezogenen Angaben.
+
+## Marktmonitor
+
+`market-monitor.json` enthält öffentliche, getrennt recherchierte Marktdaten (schema 1, checkedAt ISO, marketNote, quotes und news). Quellenzeit je Kurs, Börsenstatus und Veränderungszeitraum werden angezeigt. Der Browser ruft den Stand beim Öffnen, bei Rückkehr, per Knopf und alle fünf Minuten ab; die stündliche Recherche erfolgt in einer separaten ChatGPT-Automation. Veraltete Prüfungen und aktive Kurse über 90 Minuten werden gekennzeichnet. Warnschwellen: Krypto 5 %, Aktien 3 %, Indizes 2 % im belegten Zeitraum. Keine Orders und keine automatische Änderung von Positionen. Nur öffentliche Preise und Nachrichten. Die Uhr für Berichte verwendet Europe/Berlin und zeigt Verspätung nach 20 Minuten an.
