@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T13:52:32.167Z",
-  "marketNote": "Samstag, 26.12.2026: reguläre deutsche und US-Aktienmärkte geschlossen, die letzten Schlusskurse bleiben unverändert. Neue BTC/EUR- und ETH/USD-Referenzkurse vom 26.12.; kein Trade-Republic-Brokerkurs. Nach dem Ausfall der geplanten Prüfung neu recherchiert.",
+  "checkedAt": "2026-12-26T14:36:38Z",
+  "marketNote": "Samstag, 26.12.2026: reguläre deutsche und US-Aktienbörsen geschlossen. BTC/EUR aktualisiert (15:20 MEZ), ETH/USD weiterhin 14:49 MEZ. Referenzkurse, keine Broker-Ausführungskurse. Coinbase-Sicherheitsmeldung bereits im Nachmittagsbericht behandelt; Schadenshöhe unbestätigt.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46041.97,
+      "value": 46106.5,
       "currency": "EUR",
-      "changePct": -1.24,
+      "changePct": -1.1,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-26T13:30:00Z",
+      "asOf": "2026-12-26T14:20:00Z",
       "status": "open",
       "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
       "sourceName": "Twelve Data / Binance"
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Coinbase: Sicherheitsvorfall am Weihnachtstag",
+      "summary": "Coinbase bestätigte laut PANews einen behobenen Plattformfehler und den Abfluss eigener Unternehmensmittel. Kundengelder seien nicht betroffen. Externe Schadensschätzungen sind nicht bestätigt. Keine reguläre Aktienkursreaktion am Wochenende; bereits im Nachmittagsbericht behandelt.",
+      "publishedAt": "26.12.2026 (Uhrzeit nicht belegt; Ereignis 25.12.)",
+      "source": "https://panews.io/articles/01a2b013-8a39-7703-93b1-4d8b93160997",
+      "sourceName": "PANews",
+      "level": "info"
+    },
     {
       "title": "Bitcoin nach dem Weihnachts-Optionsverfall schwächer",
       "summary": "Am 25.12. schloss der BTC/USD-Referenzmarkt bei 49.907,12 USD; am 26.12. um 14:49 MEZ lag der Kurs bei 49.369,66 USD (−1,08 % zum vorherigen Schluss). Der Markt bleibt am Wochenende anfällig für Schwankungen. Ein ursächlicher Zusammenhang mit dem Optionsverfall ist nicht gesichert.",
