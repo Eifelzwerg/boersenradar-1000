@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-2215",
+  "date": "2026-12-26T22:19:09+01:00",
+  "title": "Abendbilanz",
+  "body": "Tag 3/90. Samstag, reguläre Aktienbörsen geschlossen. BTC/EUR 46.117,47 EUR, −1,07% zum vorherigen Schluss, 21:18 MEZ Binance/Twelve Data; ETH/USD 1.579,06 USD +0,21%/24h, 20:50 MEZ Binance. Quellen siehe Signale. Keine Broker-Ausführungskurse. Nvidia: Medienbericht über interne Untersuchung, keine bewiesene Schuld. Imperial Brands: bedingter Übernahmevorschlag, kein verbindliches Angebot. Coinbase-Warnung aus Nachmittagsbericht bleibt, nicht erneut unabhängig bestätigt. Keine neuen Ausführungen. Sechs bisherige veröffentlichte Berichte geprüft: 24.12. 15:00/22:15, 25.12. 07:30/15:00, 26.12. 07:30 verspätet/15:00; alle ohne dokumentierte Trades. 25.12. Abendbilanz fehlt, keine Rekonstruktion. Keine vollständige Primärquellenprüfung sämtlicher Katalysatoren. Benchmark ohne zeitgleiche Ausgangskurse nicht berechenbar.",
+  "signals": [
+    {
+      "id": "btc",
+      "name": "Bitcoin",
+      "status": "Beobachten",
+      "score": 5,
+      "note": "BTC/EUR Binance 46.117,47 EUR um 21:18 MEZ, −1,07% zum vorherigen Schluss. Coinbase 49.365 USD um 18:38 MEZ oberhalb der USD-Einstiegszone. Hypothetisch 150 EUR, 2–7 Tage, CRV 1,22 nach 2 EUR Modellgebühren vor Spread; kein Einstieg, keine rückwirkende Ausführung.",
+      "entry": "47.000–47.500 USD",
+      "target": "52.000 USD",
+      "stop": "44.500 USD",
+      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data ; https://www.coindaro.com/crypto-week-ahead-bitcoin-fed-minutes-28-december-1-january-2027/"
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "The Times berichtet am 26.12. über interne Untersuchung möglicher Bestechung im Chipvertrieb; Vorwürfe unbewiesen, keine reguläre Kursreaktion, Uhrzeit nicht belegt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.thetimes.com/uk/crime/article/kinahan-cartel-nvidia-ai-chips-trchp7p7b"
+    },
+    {
+      "id": "ondo",
+      "name": "ONDO",
+      "status": "Kein Einstieg",
+      "score": 4,
+      "note": "Wirtschaftlicher Nutzen des Tokens und Handelbarkeit nicht bestätigt. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "hood",
+      "name": "Robinhood",
+      "status": "Verworfen",
+      "score": 3,
+      "note": "Kein klarer kurzfristiger Katalysator; keine Ausführung. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "coin",
+      "name": "Coinbase",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "Coinbase bestätigt Verlust eigener Mittel durch Softwarefehler; externe Schätzungen 80–86 Mio. USD, nicht bestätigt. Fehler laut Firma behoben, Kundenmittel unberührt. Keine Aktienreaktion wegen Feiertag/Wochenende. Kurslückenrisiko. Abendprüfung: keine dokumentierte Ausführung.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million (25.12. 15:30 MEZ aktualisiert)"
+    },
+    {
+      "id": "mstr",
+      "name": "Strategy",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "Bitcoin-Abhängigkeit, Finanzierungs- und Verwässerungsrisiken. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "eth",
+      "name": "Ethereum",
+      "status": "Beobachten",
+      "score": 4,
+      "note": "Binance 1.579,06 USD, +0,21%/24h, 20:50 MEZ; kein eigenständiger Katalysator, kein Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.binance.com/en/price/ethereum?update=1673776902248"
+    },
+    {
+      "id": "zec",
+      "name": "Zcash",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "CoinDesk meldete rund +15%/24h. Kein genauer Kurszeitpunkt, bereits stark gestiegen, Rückschlagsrisiko; Handelbarkeit nicht bestätigt. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.coindesk.com/de/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce (25.12. 12:21 MEZ Artikelaktualisierung)"
+    },
+    {
+      "id": "imb",
+      "name": "Imperial Brands",
+      "status": "Beobachten – kein Einstieg",
+      "score": 5,
+      "note": "Bedingter Vorschlag 40 GBP je Aktie, 30,2 Mrd. GBP; Vorstand grundsätzlich offen, keine verbindliche Offerte. Reuters meldet +4,9% am 24.12.; genaue Kurszeit und handelbarer EUR-Kurs fehlen. Scheitern und eingepreiste Prämie als Risiken. Frist 15.01.2027. Keine Ausführung.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1 ; https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=1323-6433731-69CMFBDDOQS7OJ0T10HF1S89H2 (24.12. 08:00 MEZ); https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/26/business-20261226-1-1798233507.pdf#page=4"
+    }
+  ],
+  "portfolio": {
+    "value": 1000,
+    "cash": 1000,
+    "invested": 0,
+    "realized": 0,
+    "unrealized": 0,
+    "fees": 0,
+    "stockAvailable": 600,
+    "cryptoAvailable": 200,
+    "reserve": 200,
+    "openPositions": [],
+    "closedTrades": [],
+    "benchmark": "MSCI World EUR und Bitcoin EUR: zeitgleiche Ausgangskurse noch nicht verifiziert.",
+    "note": "Sechs frühere veröffentlichte Berichte geprüft, keine dokumentierten offenen oder geschlossenen Trades, keine neuen Ausführungen. Letzter dokumentierter Bestand 1.000 EUR fortgeschrieben; 25.12. Abendbilanz fehlt. Keine rückwirkenden Trades."
+  }
+}
