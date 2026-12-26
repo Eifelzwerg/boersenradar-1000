@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T20:36:38Z",
-  "marketNote": "Samstag, 26.12.2026: deutsche und US-Aktienbörsen geschlossen; Schlusskurse unverändert. BTC/EUR 21:18 MEZ, ETH/USD 20:30 MEZ (neuerer USD-Referenzkurs; kein neuerer belegter EUR-Kurs gefunden). Keine Broker-Ausführungskurse. Nvidia: berichtete interne Untersuchung, Vorwürfe unbewiesen.",
+  "checkedAt": "2026-12-26T21:36:38Z",
+  "marketNote": "Samstag, 26.12.2026: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR neuer Referenzkurs von Bitstamp, 21:56 MEZ; ETH letzter gespeicherter USD-Kurs, kein neuerer eindeutig zeitgestempelter Kurs gefunden. Keine Broker-Ausführungskurse. Keine neue bestätigte außergewöhnliche Meldung seit der letzten Prüfung; Imperial Brands als bereits bekannte Meldung ergänzt.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46117.47,
+      "value": 46184.05,
       "currency": "EUR",
-      "changePct": -1.07,
+      "changePct": -0.92,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-26T20:18:00Z",
+      "asOf": "2026-12-26T20:56:00Z",
       "status": "open",
-      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
-      "sourceName": "Twelve Data / Binance"
+      "source": "https://twelvedata.com/markets/156918/crypto/bitstamp/btc-eur/historical-data",
+      "sourceName": "Twelve Data / Bitstamp"
     },
     {
       "symbol": "ETH",
@@ -153,6 +153,14 @@
       "publishedAt": "24.12.2026, 19:26 MEZ",
       "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
       "sourceName": "Associated Press",
+      "level": "info"
+    },
+    {
+      "title": "Imperial Brands: bedingter Übernahmevorschlag",
+      "summary": "Der Vorstand signalisiert Unterstützung für den unverbindlichen Vorschlag von 40 GBP je Aktie unter Bedingungen. Frist bis 15.01.2027 verlängert. Kein verbindliches Angebot; bereits in der Tagesbilanz behandelt.",
+      "publishedAt": "24.12.2026, 07:00 London (GMT)",
+      "source": "https://www.lse.co.uk/rns/IMB/response-to-statement-and-pusu-extension-68pv7ynhqgae46g.html",
+      "sourceName": "Imperial Brands / RNS",
       "level": "info"
     },
     {
