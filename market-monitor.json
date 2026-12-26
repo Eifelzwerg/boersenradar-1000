@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-25T12:36:37Z",
-  "marketNote": "Weihnachten: deutsche und US-Aktienbörsen geschlossen; Schlusskurse unverändert. BTC jetzt in EUR (Binance, 11:30 MEZ), ETH in USD (09:40 MEZ). Verzögerte Referenzkurse, keine Live- oder Ausführungskurse. Neuere Meldungen ohne eindeutige Kurszeit ersetzen keine Kurskarten.",
+  "checkedAt": "2026-12-26T13:51:31Z",
+  "marketNote": "Samstag, 26.12.: reguläre Aktienbörsen geschlossen; bisherige Schlusskurse unverändert übernommen. BTC und ETH in USD, CoinGecko-Referenzdaten via AltVerdict um 13:35 MEZ; keine Live- oder Ausführungskurse. Keine neuen Schwellenüberschreitungen bei diesen beiden Kursen. Coinbase-Sicherheitsvorfall neu aufgenommen; Verlusthöhe unbestätigt.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 47160.36,
-      "currency": "EUR",
-      "changePct": 2.59,
-      "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-25T10:30:00Z",
+      "value": 49221,
+      "currency": "USD",
+      "changePct": -2.2,
+      "changePeriod": "24 Std.",
+      "asOf": "2026-12-26T12:35:00Z",
       "status": "open",
-      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
-      "sourceName": "Twelve Data / Binance"
+      "source": "https://altverdict.com/wrap/2026-12-26/",
+      "sourceName": "AltVerdict / CoinGecko"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1583.69,
+      "value": 1572,
       "currency": "USD",
-      "changePct": 1.16,
+      "changePct": -2.5,
       "changePeriod": "24 Std.",
-      "asOf": "2026-12-25T08:40:00Z",
+      "asOf": "2026-12-26T12:35:00Z",
       "status": "open",
-      "source": "https://admiralmarkets.com/analytics/traders-blog/ethereum-price-today-25-december-2026",
-      "sourceName": "Admirals / Yahoo Finance"
+      "source": "https://altverdict.com/wrap/2026-12-26/",
+      "sourceName": "AltVerdict / CoinGecko"
     },
     {
       "symbol": "DAX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Coinbase bestätigt Diebstahl von Unternehmensmitteln",
+      "summary": "Coinbase meldet eine behobene Sicherheitslücke bei Einzahlungen. Kundengelder seien nicht betroffen. Externe Schätzungen von 80–86 Mio. USD sind nicht vom Unternehmen bestätigt. Aktienreaktion wegen Feiertag und Wochenende noch nicht beobachtbar.",
+      "publishedAt": "25.12.2026, 14:30 UTC (Artikelaktualisierung)",
+      "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "sourceName": "CoinDesk / Unternehmensstellungnahme",
+      "level": "alert"
+    },
     {
       "title": "Bitcoin erreicht Zweiwochenhoch über 50.600 USD",
       "summary": "CoinDesk berichtet von knapp 5 % Plus in 24 Stunden und einem Anstieg von Zcash um 15 %. Geringe Feiertagsliquidität erhöht die Unsicherheit. Der genaue aktuelle Kurszeitpunkt ist nicht belegt; das Hoch ist kein Ausführungskurs.",
