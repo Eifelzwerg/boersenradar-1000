@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T21:36:38Z",
-  "marketNote": "Samstag, 26.12.2026: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR neuer Referenzkurs von Bitstamp, 21:56 MEZ; ETH letzter gespeicherter USD-Kurs, kein neuerer eindeutig zeitgestempelter Kurs gefunden. Keine Broker-Ausführungskurse. Keine neue bestätigte außergewöhnliche Meldung seit der letzten Prüfung; Imperial Brands als bereits bekannte Meldung ergänzt.",
+  "checkedAt": "2026-12-26T22:36:38Z",
+  "marketNote": "Samstag, 26.12.2026: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR Bitstamp 22:48 MEZ, ETH/USD Binance über Pike News 22:00 MEZ; verzögerte Referenzwerte, keine Broker-Ausführungskurse. Keine neue außergewöhnliche bestätigte Unternehmensmeldung in der aktuellen Stichprobe; Fed-Protokoll am Mittwoch bleibt ein Beobachtungstermin.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46184.05,
+      "value": 45963.14,
       "currency": "EUR",
-      "changePct": -0.92,
+      "changePct": -1.39,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-26T20:56:00Z",
+      "asOf": "2026-12-26T21:48:00Z",
       "status": "open",
       "source": "https://twelvedata.com/markets/156918/crypto/bitstamp/btc-eur/historical-data",
       "sourceName": "Twelve Data / Bitstamp"
@@ -22,12 +22,12 @@
       "kind": "crypto",
       "value": 1579,
       "currency": "USD",
-      "changePct": null,
-      "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-26T19:30:00Z",
+      "changePct": 0.39,
+      "changePeriod": "24 Stunden bis 21:00 UTC",
+      "asOf": "2026-12-26T21:00:00Z",
       "status": "open",
-      "source": "https://godric.io/crypto-prices",
-      "sourceName": "Godric / mehrere Kryptobörsen"
+      "source": "https://pike.news/brief/2026-12-26",
+      "sourceName": "Pike News / Binance"
     },
     {
       "symbol": "DAX",
@@ -161,6 +161,14 @@
       "publishedAt": "24.12.2026, 07:00 London (GMT)",
       "source": "https://www.lse.co.uk/rns/IMB/response-to-statement-and-pusu-extension-68pv7ynhqgae46g.html",
       "sourceName": "Imperial Brands / RNS",
+      "level": "info"
+    },
+    {
+      "title": "Fed-Protokoll am Mittwoch im Fokus",
+      "summary": "Reuters berichtet über unterschiedliche Zinserwartungen nach der Dezember-Sitzung. Das kommende Protokoll kann Hinweise auf den Zinspfad 2027 liefern; keine neue Zinsentscheidung.",
+      "publishedAt": "24.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+      "sourceName": "Reuters",
       "level": "info"
     },
     {
