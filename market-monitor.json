@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T14:36:38Z",
-  "marketNote": "Samstag, 26.12.2026: reguläre deutsche und US-Aktienbörsen geschlossen. BTC/EUR aktualisiert (15:20 MEZ), ETH/USD weiterhin 14:49 MEZ. Referenzkurse, keine Broker-Ausführungskurse. Coinbase-Sicherheitsmeldung bereits im Nachmittagsbericht behandelt; Schadenshöhe unbestätigt.",
+  "checkedAt": "2026-12-26T15:36:39Z",
+  "marketNote": "Samstag, 26.12.2026: reguläre deutsche und US-Aktienbörsen geschlossen. BTC/EUR aktualisiert (16:28 MEZ); ETH/USD weiterhin 14:49 MEZ, kein neuer eindeutig zeitgestempelter Kurs. Referenzkurse, keine Broker-Ausführungskurse. Keine neuen bestätigten außergewöhnlichen Ereignisse bei den beobachteten Hauptwerten. Ältere Meldungen bleiben erhalten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46106.5,
+      "value": 46180.24,
       "currency": "EUR",
-      "changePct": -1.1,
+      "changePct": -0.94,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-26T14:20:00Z",
+      "asOf": "2026-12-26T15:28:00Z",
       "status": "open",
       "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
       "sourceName": "Twelve Data / Binance"
