@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T13:51:31Z",
-  "marketNote": "Samstag, 26.12.: reguläre Aktienbörsen geschlossen; bisherige Schlusskurse unverändert übernommen. BTC und ETH in USD, CoinGecko-Referenzdaten via AltVerdict um 13:35 MEZ; keine Live- oder Ausführungskurse. Keine neuen Schwellenüberschreitungen bei diesen beiden Kursen. Coinbase-Sicherheitsvorfall neu aufgenommen; Verlusthöhe unbestätigt.",
+  "checkedAt": "2026-12-26T13:52:32.167Z",
+  "marketNote": "Samstag, 26.12.2026: reguläre deutsche und US-Aktienmärkte geschlossen, die letzten Schlusskurse bleiben unverändert. Neue BTC/EUR- und ETH/USD-Referenzkurse vom 26.12.; kein Trade-Republic-Brokerkurs. Nach dem Ausfall der geplanten Prüfung neu recherchiert.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 49221,
-      "currency": "USD",
-      "changePct": -2.2,
-      "changePeriod": "24 Std.",
-      "asOf": "2026-12-26T12:35:00Z",
+      "value": 46041.97,
+      "currency": "EUR",
+      "changePct": -1.24,
+      "changePeriod": "Seit vorherigem Tagesschluss",
+      "asOf": "2026-12-26T13:30:00Z",
       "status": "open",
-      "source": "https://altverdict.com/wrap/2026-12-26/",
-      "sourceName": "AltVerdict / CoinGecko"
+      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
+      "sourceName": "Twelve Data / Binance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1572,
+      "value": 1576.75,
       "currency": "USD",
-      "changePct": -2.5,
-      "changePeriod": "24 Std.",
-      "asOf": "2026-12-26T12:35:00Z",
+      "changePct": -0.79,
+      "changePeriod": "Seit vorherigem Tagesschluss",
+      "asOf": "2026-12-26T13:49:00Z",
       "status": "open",
-      "source": "https://altverdict.com/wrap/2026-12-26/",
-      "sourceName": "AltVerdict / CoinGecko"
+      "source": "https://twelvedata.com/markets/679245/crypto/binance/eth-usd",
+      "sourceName": "Twelve Data / Binance"
     },
     {
       "symbol": "DAX",
@@ -84,12 +84,20 @@
   ],
   "news": [
     {
-      "title": "Coinbase bestätigt Diebstahl von Unternehmensmitteln",
-      "summary": "Coinbase meldet eine behobene Sicherheitslücke bei Einzahlungen. Kundengelder seien nicht betroffen. Externe Schätzungen von 80–86 Mio. USD sind nicht vom Unternehmen bestätigt. Aktienreaktion wegen Feiertag und Wochenende noch nicht beobachtbar.",
-      "publishedAt": "25.12.2026, 14:30 UTC (Artikelaktualisierung)",
-      "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-      "sourceName": "CoinDesk / Unternehmensstellungnahme",
-      "level": "alert"
+      "title": "Bitcoin nach dem Weihnachts-Optionsverfall schwächer",
+      "summary": "Am 25.12. schloss der BTC/USD-Referenzmarkt bei 49.907,12 USD; am 26.12. um 14:49 MEZ lag der Kurs bei 49.369,66 USD (−1,08 % zum vorherigen Schluss). Der Markt bleibt am Wochenende anfällig für Schwankungen. Ein ursächlicher Zusammenhang mit dem Optionsverfall ist nicht gesichert.",
+      "publishedAt": "26.12.2026 (Kurszeit 14:49 MEZ; Berichtsuhrzeit nicht belegt)",
+      "source": "https://twelvedata.com/markets/558517/crypto/binance/btc-usd/historical-data",
+      "sourceName": "Twelve Data / Binance",
+      "level": "info"
+    },
+    {
+      "title": "Wochenende nach dem Optionsverfall",
+      "summary": "VNEconomics meldete am 26.12. einen Rückgang des BTC/USDT-Handelsvolumens an Binance gegenüber dem Vortag. Eine nachhaltige Erholung bleibt ungewiss; die rund um Weihnachten geringere Liquidität ist ein Risiko.",
+      "publishedAt": "26.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://vneconomics.com/en/tin-tai-san-so-ngay-2026-12-26/",
+      "sourceName": "VNEconomics",
+      "level": "info"
     },
     {
       "title": "Bitcoin erreicht Zweiwochenhoch über 50.600 USD",

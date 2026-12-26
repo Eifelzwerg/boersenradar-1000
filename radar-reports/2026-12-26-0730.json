@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-0730",
+  "date": "2026-12-26T13:52:32.167Z",
+  "title": "Morgenlage – verspätet nachgeholt",
+  "body": "Tag 3/90. Neu recherchierte Zwischenlage am 26.12. um ca. 14:53 MEZ nach Unterbrechung der Automationen. Dies ist KEIN rückdatierter Morgenbericht. Die Tagesbilanz 25.12. 22:15 fehlt; keine historischen Ausführungen rekonstruiert. Bitcoin/EUR 46.041,97 EUR (−1,24 % zum vorherigen Tagesschluss) um 14:30 MEZ, https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data. Bitcoin/USD 49.369,66 USD (−1,08 %) um 14:49 MEZ, https://twelvedata.com/markets/558517/crypto/binance/btc-usd/historical-data. Ethereum/USD 1.576,75 USD (−0,79 %) um 14:49 MEZ, https://twelvedata.com/markets/679245/crypto/binance/eth-usd. Jeweils Binance über Twelve Data, keine Broker-Ausführungskurse. Gestern BTC/USD-Tagesschluss 49.907,12 USD und Hoch rund 50.700 USD; der Rückgang heute belegt keinen kausalen Zusammenhang mit dem Optionsverfall. VNEconomics berichtet am 26.12. (Uhrzeit nicht belegt) von geringerem Handelsvolumen an Binance, https://vneconomics.com/en/tin-tai-san-so-ngay-2026-12-26/. Wochenend-/Feiertagsliquidität und Spreads beachten. Reguläre Aktienmärkte heute geschlossen, https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender. Keine neue ausreichend abgesicherte Kaufgelegenheit; keine Position eröffnet. Der letzte dokumentierte Bestand vom 25.12. 15:31 wird fortgeschrieben. Fehlende 22:15-Bilanz bleibt als Lücke gekennzeichnet.",
+  "signals": [
+    {
+      "id": "btc",
+      "name": "Bitcoin",
+      "status": "Beobachten",
+      "score": 5,
+      "note": "49.369,66 USD um 14:49 MEZ, weiterhin oberhalb der alten USD-Einstiegszone. BTC/EUR 46.041,97 um 14:30 MEZ nicht mit USD-Zone vergleichen. Rückgang zum Tagesschluss, geringe Wochenendliquidität, hypothetisches CRV nach angenommenen 2 EUR Gebühren ca. 1,22 vor Spread. Kein Einstieg; keine bestätigte EUR-Ausführung. 150 EUR hypothetisch, Haltedauer 2–7 Tage, Stop nicht garantiert.",
+      "entry": "47.000–47.500 USD",
+      "target": "52.000 USD",
+      "stop": "44.500 USD",
+      "source": "https://twelvedata.com/markets/558517/crypto/binance/btc-usd/historical-data (26.12. 14:49 MEZ); https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data (26.12. 14:30 MEZ)"
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia",
+      "status": "Zurückgestellt",
+      "score": 3,
+      "note": "Gegenargumente überwogen; kein belegter Einstieg. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "ondo",
+      "name": "ONDO",
+      "status": "Kein Einstieg",
+      "score": 4,
+      "note": "Wirtschaftlicher Nutzen des Tokens und Handelbarkeit nicht bestätigt. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "hood",
+      "name": "Robinhood",
+      "status": "Verworfen",
+      "score": 3,
+      "note": "Kein klarer kurzfristiger Katalysator; keine Ausführung. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "coin",
+      "name": "Coinbase",
+      "status": "Beobachten",
+      "score": 5,
+      "note": "Kryptomarkt-Abhängigkeit, bereits erfolgter Kursanstieg; kein bestätigter Ausführungskurs. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "mstr",
+      "name": "Strategy",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "Bitcoin-Abhängigkeit, Finanzierungs- und Verwässerungsrisiken. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "eth",
+      "name": "Ethereum",
+      "status": "Beobachten",
+      "score": 4,
+      "note": "1.576,75 USD um 14:49 MEZ, −0,79 % zum vorherigen Tagesschluss. Kein bestätigter Einstieg; keine eigenständige belastbare neue Kaufthese.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://twelvedata.com/markets/679245/crypto/binance/eth-usd (26.12. 14:49 MEZ)"
+    },
+    {
+      "id": "zec",
+      "name": "Zcash",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "CoinDesk meldete rund +15%/24h. Kein genauer Kurszeitpunkt, bereits stark gestiegen, Rückschlagsrisiko; Handelbarkeit nicht bestätigt. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.coindesk.com/de/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce (25.12. 12:21 MEZ Artikelaktualisierung)"
+    }
+  ],
+  "portfolio": {
+    "value": 1000,
+    "cash": 1000,
+    "invested": 0,
+    "realized": 0,
+    "unrealized": 0,
+    "fees": 0,
+    "stockAvailable": 600,
+    "cryptoAvailable": 200,
+    "reserve": 200,
+    "openPositions": [],
+    "closedTrades": [],
+    "benchmark": "MSCI World EUR und Bitcoin EUR: zeitgleiche Ausgangskurse noch nicht verifiziert.",
+    "note": "Letzter dokumentierter Bestand 25.12. 15:31 MEZ, fortgeschrieben ohne neue dokumentierte Ausführung. 25.12. 22:15 fehlt; keine rückwirkenden Ausführungen, keine erfundenen Gewinne, Verluste oder Gebühren. Keine echten Orders."
+  }
+}
