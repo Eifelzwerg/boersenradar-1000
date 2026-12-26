@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-1500",
+  "date": "2026-12-26T14:57:22+01:00",
+  "title": "US-Vorbörse",
+  "body": "Tag 3/90, Wochenendausgabe. Reguläre US- und deutsche Aktienbörsen geschlossen; nächster regulärer Handel Montag 28.12., USA 15:30 MEZ, Xetra 09:00 MEZ. https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender. CoinGecko via AltVerdict meldet am 26.12. um 13:35 MEZ BTC 49.221 USD (−2,2%/24h), ETH 1.572 USD (−2,5%/24h): https://altverdict.com/wrap/2026-12-26/. Diese Momentaufnahme ist älter als die im verspäteten Morgenbericht dokumentierten Binance-Kurse (14:49 MEZ BTC 49.369,66 USD, ETH 1.576,75 USD); keine neueren Ausführungskurse belegt. Coinbase bestätigte am 25.12. Verlust von Firmenmitteln durch einen behobenen Softwarefehler; externe Schätzungen 80–86 Mio. USD, nicht vom Unternehmen bestätigt; Kundenmittel laut Firma unberührt. CoinDesk veröffentlicht 15:24 MEZ, aktualisiert 15:30 MEZ: https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million. Keine reguläre Aktienkursreaktion nach der Meldung. Keine neue virtuelle Ausführung. Weitere materielle Aktienkatalysatoren nicht umfassend primärquellengeprüft. Fehlende Abendbilanz 25.12. bleibt Datenlücke.",
+  "signals": [
+    {
+      "id": "btc",
+      "name": "Bitcoin",
+      "status": "Beobachten",
+      "score": 5,
+      "note": "49.369,66 USD um 14:49 MEZ, weiterhin oberhalb der alten USD-Einstiegszone. BTC/EUR 46.041,97 um 14:30 MEZ nicht mit USD-Zone vergleichen. Rückgang zum Tagesschluss, geringe Wochenendliquidität, hypothetisches CRV nach angenommenen 2 EUR Gebühren ca. 1,22 vor Spread. Kein Einstieg; keine bestätigte EUR-Ausführung. 150 EUR hypothetisch, Haltedauer 2–7 Tage, Stop nicht garantiert. Neue Recherche: CoinGecko via AltVerdict 49.221 USD, −2,2%/24h, 13:35 MEZ; älter als Morgenbericht-Kurs, kein neuer Ausführungskurs.",
+      "entry": "47.000–47.500 USD",
+      "target": "52.000 USD",
+      "stop": "44.500 USD",
+      "source": "https://twelvedata.com/markets/558517/crypto/binance/btc-usd/historical-data (26.12. 14:49 MEZ); https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data (26.12. 14:30 MEZ); https://altverdict.com/wrap/2026-12-26/"
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia",
+      "status": "Zurückgestellt",
+      "score": 3,
+      "note": "Gegenargumente überwogen; kein belegter Einstieg. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "ondo",
+      "name": "ONDO",
+      "status": "Kein Einstieg",
+      "score": 4,
+      "note": "Wirtschaftlicher Nutzen des Tokens und Handelbarkeit nicht bestätigt. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "hood",
+      "name": "Robinhood",
+      "status": "Verworfen",
+      "score": 3,
+      "note": "Kein klarer kurzfristiger Katalysator; keine Ausführung. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "coin",
+      "name": "Coinbase",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "Coinbase bestätigt Verlust eigener Mittel durch Softwarefehler; externe Schätzungen 80–86 Mio. USD, nicht bestätigt. Fehler laut Firma behoben, Kundenmittel unberührt. Keine Aktienreaktion wegen Feiertag/Wochenende. Kurslückenrisiko.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million (25.12. 15:30 MEZ aktualisiert)"
+    },
+    {
+      "id": "mstr",
+      "name": "Strategy",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "Bitcoin-Abhängigkeit, Finanzierungs- und Verwässerungsrisiken. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "eth",
+      "name": "Ethereum",
+      "status": "Beobachten",
+      "score": 4,
+      "note": "1.576,75 USD um 14:49 MEZ, −0,79 % zum vorherigen Tagesschluss. Kein bestätigter Einstieg; keine eigenständige belastbare neue Kaufthese. CoinGecko via AltVerdict 1.572 USD, −2,5%/24h, 13:35 MEZ; ältere Momentaufnahme.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://twelvedata.com/markets/679245/crypto/binance/eth-usd (26.12. 14:49 MEZ); https://altverdict.com/wrap/2026-12-26/"
+    },
+    {
+      "id": "zec",
+      "name": "Zcash",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "CoinDesk meldete rund +15%/24h. Kein genauer Kurszeitpunkt, bereits stark gestiegen, Rückschlagsrisiko; Handelbarkeit nicht bestätigt. Historische Einschätzung, heute kein neuer belegter Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.coindesk.com/de/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce (25.12. 12:21 MEZ Artikelaktualisierung)"
+    }
+  ],
+  "portfolio": {
+    "value": 1000,
+    "cash": 1000,
+    "invested": 0,
+    "realized": 0,
+    "unrealized": 0,
+    "fees": 0,
+    "stockAvailable": 600,
+    "cryptoAvailable": 200,
+    "reserve": 200,
+    "openPositions": [],
+    "closedTrades": [],
+    "benchmark": "MSCI World EUR und Bitcoin EUR: zeitgleiche Ausgangskurse noch nicht verifiziert.",
+    "note": "Letzter dokumentierter Bestand 25.12. 15:31 MEZ, fortgeschrieben ohne neue dokumentierte Ausführung. 25.12. 22:15 fehlt; keine rückwirkenden Ausführungen, keine erfundenen Gewinne, Verluste oder Gebühren. Keine echten Orders."
+  }
+}
