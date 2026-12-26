@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T22:36:38Z",
-  "marketNote": "Samstag, 26.12.2026: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR Bitstamp 22:48 MEZ, ETH/USD Binance über Pike News 22:00 MEZ; verzögerte Referenzwerte, keine Broker-Ausführungskurse. Keine neue außergewöhnliche bestätigte Unternehmensmeldung in der aktuellen Stichprobe; Fed-Protokoll am Mittwoch bleibt ein Beobachtungstermin.",
+  "checkedAt": "2026-12-26T23:36:38Z",
+  "marketNote": "Sonntag, 27.12.2026 (MEZ): deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. Neuere belegte BTC/EUR- und ETH/EUR-Referenzwerte von Binance übernommen, jeweils mit eigener Kurszeit. Verzögerte Referenzwerte, keine Broker-Ausführungskurse. Keine neue außergewöhnliche bestätigte Meldung in der aktuellen Recherche; bestehende Warnungen bleiben erhalten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45963.14,
+      "value": 45985.34,
       "currency": "EUR",
-      "changePct": -1.39,
+      "changePct": -1.36,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-26T21:48:00Z",
+      "asOf": "2026-12-26T22:48:00Z",
       "status": "open",
-      "source": "https://twelvedata.com/markets/156918/crypto/bitstamp/btc-eur/historical-data",
-      "sourceName": "Twelve Data / Bitstamp"
+      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
+      "sourceName": "Twelve Data / Binance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1579,
-      "currency": "USD",
-      "changePct": 0.39,
-      "changePeriod": "24 Stunden bis 21:00 UTC",
-      "asOf": "2026-12-26T21:00:00Z",
+      "value": 1468.56,
+      "currency": "EUR",
+      "changePct": -1.08,
+      "changePeriod": "Seit vorherigem Tagesschluss",
+      "asOf": "2026-12-26T21:27:00Z",
       "status": "open",
-      "source": "https://pike.news/brief/2026-12-26",
-      "sourceName": "Pike News / Binance"
+      "source": "https://twelvedata.com/markets/100457/crypto/binance/eth-eur/historical-data",
+      "sourceName": "Twelve Data / Binance"
     },
     {
       "symbol": "DAX",
