@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T19:36:39Z",
-  "marketNote": "Samstag, 26.12.2026: deutsche und US-Aktienbörsen geschlossen. BTC/EUR Referenzkurs 20:28 MEZ, ETH/EUR 19:18 MEZ. Keine Broker-Ausführungskurse. Keine neuen bestätigten außergewöhnlichen Ereignisse bei den Hauptwerten; bisherige Meldungen bleiben erhalten.",
+  "checkedAt": "2026-12-26T20:36:38Z",
+  "marketNote": "Samstag, 26.12.2026: deutsche und US-Aktienbörsen geschlossen; Schlusskurse unverändert. BTC/EUR 21:18 MEZ, ETH/USD 20:30 MEZ (neuerer USD-Referenzkurs; kein neuerer belegter EUR-Kurs gefunden). Keine Broker-Ausführungskurse. Nvidia: berichtete interne Untersuchung, Vorwürfe unbewiesen.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46213.27,
+      "value": 46117.47,
       "currency": "EUR",
-      "changePct": -0.87,
+      "changePct": -1.07,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-26T19:28:00Z",
+      "asOf": "2026-12-26T20:18:00Z",
       "status": "open",
       "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
       "sourceName": "Twelve Data / Binance"
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1479,
-      "currency": "EUR",
+      "value": 1579,
+      "currency": "USD",
       "changePct": null,
       "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-26T18:18:04Z",
+      "asOf": "2026-12-26T19:30:00Z",
       "status": "open",
-      "source": "https://bitinfocharts.com/markets/binance/eth-eur-all.html",
-      "sourceName": "BitInfoCharts / Binance"
+      "source": "https://godric.io/crypto-prices",
+      "sourceName": "Godric / mehrere Kryptobörsen"
     },
     {
       "symbol": "DAX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Nvidia untersucht Vorwürfe zu Chip-Vertriebswegen",
+      "summary": "The Times berichtet, dass Nvidia eine interne Untersuchung zu möglichen Bestechungsfällen im Chipvertrieb eingeleitet hat. Die unabhängigen Direktoren hätten einen ehemaligen US-Staatsanwalt mit der Untersuchung beauftragt. Die zugrunde liegenden Vorwürfe sind nicht bewiesen; keine bestätigte Schadenshöhe oder Kursreaktion.",
+      "publishedAt": "26.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.thetimes.com/uk/crime/article/kinahan-cartel-nvidia-ai-chips-trchp7p7b",
+      "sourceName": "The Times",
+      "level": "alert"
+    },
     {
       "title": "Coinbase: Sicherheitsvorfall am Weihnachtstag",
       "summary": "Coinbase bestätigte laut PANews einen behobenen Plattformfehler und den Abfluss eigener Unternehmensmittel. Kundengelder seien nicht betroffen. Externe Schadensschätzungen sind nicht bestätigt. Keine reguläre Aktienkursreaktion am Wochenende; bereits im Nachmittagsbericht behandelt.",
