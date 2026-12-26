@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T16:36:39Z",
-  "marketNote": "Samstag, 26.12.2026: reguläre deutsche und US-Aktienbörsen geschlossen. BTC/EUR mit neuer belegter Kurszeit 17:01 MEZ; ETH/USD zuletzt 14:49 MEZ, kein neuer eindeutig zeitgestempelter vergleichbarer Börsenkurs. Referenzkurse, keine Broker-Ausführungskurse. Keine neuen hinreichend bestätigten außergewöhnlichen Ereignisse bei den Hauptwerten; Coinbase-Vorfall bereits erfasst. Ältere Meldungen bleiben erhalten.",
+  "checkedAt": "2026-12-26T17:36:38Z",
+  "marketNote": "Samstag, 26.12.2026: deutsche und US-Aktienbörsen geschlossen; Schlusskurse unverändert. BTC/EUR und ETH/EUR mit zeitgestempelten Referenzkursen; bei ETH keine belegte prozentuale Veränderung für denselben Kurszeitpunkt. Keine Broker-Ausführungskurse. Keine neuen hinreichend bestätigten außergewöhnlichen Ereignisse bei den Hauptwerten gefunden; bisherige Meldungen bleiben erhalten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46102.92,
+      "value": 46150.3,
       "currency": "EUR",
-      "changePct": -1.11,
+      "changePct": -1,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-26T16:01:00Z",
+      "asOf": "2026-12-26T17:29:00Z",
       "status": "open",
       "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
       "sourceName": "Twelve Data / Binance"
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1576.75,
-      "currency": "USD",
-      "changePct": -0.79,
-      "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-26T13:49:00Z",
+      "value": 1474,
+      "currency": "EUR",
+      "changePct": null,
+      "changePeriod": "Nicht belegt",
+      "asOf": "2026-12-26T16:21:01Z",
       "status": "open",
-      "source": "https://twelvedata.com/markets/679245/crypto/binance/eth-usd",
-      "sourceName": "Twelve Data / Binance"
+      "source": "https://bitinfocharts.com/markets/binance/eth-eur-all.html",
+      "sourceName": "BitInfoCharts / Binance"
     },
     {
       "symbol": "DAX",
