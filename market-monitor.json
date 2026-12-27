@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T04:36:39Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR Referenz 04:55 MEZ; ETH/USD 04:40 MEZ, kein neuerer belegter Eurokurs. Keine Broker-Ausführungskurse. In den geprüften Quellen keine neue bestätigte außergewöhnliche Einzelwertmeldung.",
+  "checkedAt": "2026-12-27T05:36:37Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR 05:31 MEZ (Binance/Twelve Data), ETH/USD 05:21 MEZ (RadarFlow, kein neuerer belegter Eurokurs). Verzögerte Referenzkurse, keine Broker-Ausführungskurse. Neue Halbleitermeldung ohne belegte unmittelbare Kursreaktion.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46034.58,
+      "value": 45970.55,
       "currency": "EUR",
-      "changePct": -0.11,
+      "changePct": -0.25,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-27T03:55:00Z",
+      "asOf": "2026-12-27T04:31:00Z",
       "status": "open",
       "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
       "sourceName": "Twelve Data / Binance"
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1578,
+      "value": 1579,
       "currency": "USD",
-      "changePct": null,
-      "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-27T03:40:00Z",
+      "changePct": 0.22,
+      "changePeriod": "Seit 00:00 MEZ",
+      "asOf": "2026-12-27T04:21:00Z",
       "status": "open",
-      "source": "https://godric.io/crypto-prices",
-      "sourceName": "Godric / Börsenaggregat"
+      "source": "https://radar-flow.app/today",
+      "sourceName": "RadarFlow"
     },
     {
       "symbol": "DAX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "SK Hynix startet Produktion neuer HBM4E-Speicherchips",
+      "summary": "Reuters berichtet über den Produktionsstart laut Unternehmen. Erste Einheiten dienen der Kundenqualifizierung; ein Lieferzeitplan fehlt. Relevanz für Nvidia und Micron durch Wettbewerb bei KI-Speicherchips, keine belegte unmittelbare Kursreaktion.",
+      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
     {
       "title": "Nvidia untersucht Vorwürfe zu Chip-Vertriebswegen",
       "summary": "The Times berichtet, dass Nvidia eine interne Untersuchung zu möglichen Bestechungsfällen im Chipvertrieb eingeleitet hat. Die unabhängigen Direktoren hätten einen ehemaligen US-Staatsanwalt mit der Untersuchung beauftragt. Die zugrunde liegenden Vorwürfe sind nicht bewiesen; keine bestätigte Schadenshöhe oder Kursreaktion.",
