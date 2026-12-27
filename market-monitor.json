@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T21:36:39Z",
-  "marketNote": "Sonntagabend: Aktienbörsen geschlossen; bisherige Schlussreferenzen unverändert. BTC und ETH mit neueren EUR-Referenzen aktualisiert. Prozentänderungen ohne eindeutigen zeitgleichen EUR-Bezug nicht übernommen. Keine neue bestätigte außergewöhnliche Meldung in den Schwerpunktwerten. Keine Broker-Ausführungskurse.",
+  "checkedAt": "2026-12-27T22:36:37Z",
+  "marketNote": "Sonntagabend: Aktienbörsen geschlossen; letzte Schlussreferenzen unverändert. Neuere EUR-Referenzen für BTC und ETH; keine Broker-Ausführungskurse. Neue Reuters-Meldung zur US-Chip-Exportgesetzgebung, noch keine reguläre Aktienkursreaktion.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46870,
+      "value": 46554.16,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Nicht eindeutig für EUR belegt",
-      "asOf": "2026-12-27T20:54:01Z",
+      "changePct": 0.95,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-27T21:10:00Z",
       "status": "open",
-      "source": "https://www.bitinfocharts.com/markets/binance/btc-eur.html",
-      "sourceName": "BitInfoCharts / Binance"
+      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
+      "sourceName": "CoinMarketCap (EUR-Referenz)"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1492.1,
+      "value": 1485.86,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Nicht eindeutig für EUR belegt",
-      "asOf": "2026-12-27T20:46:00Z",
+      "changePct": 1.04,
+      "changePeriod": "Zum vorherigen Referenzschluss laut Anbieter",
+      "asOf": "2026-12-27T21:12:51Z",
       "status": "open",
-      "source": "https://cryptoticker.io/en/price/ethereum/",
-      "sourceName": "CryptoTicker"
+      "source": "https://finance-nimbus-production.finance.yahoo.com/quote/ETH-EUR/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "DAX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Trump will Chip-Exportkontrollgesetz ohne Unterschrift in Kraft treten lassen",
+      "summary": "Reuters meldet am Sonntag, dass Trump das Export Controls Modernization Act of 2026 ohne seine Unterschrift Gesetz werden lassen will. Die Regelung soll Kontrollen fortgeschrittener Chips und Produktionsausrüstung verschärfen. Noch keine bestätigte Inkraftsetzung oder reguläre Aktienkursreaktion; insbesondere Nvidia beobachten.",
+      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "sourceName": "Reuters",
+      "level": "alert"
+    },
     {
       "title": "Zcash-Fonds mit höheren Wochenzuflüssen als Bitcoin-ETFs",
       "summary": "The Block berichtet auf Basis von SoSoValue über 20,5 Mio. USD Nettozuflüsse beim Grayscale-Zcash-Fonds gegenüber 7,4 Mio. USD bei Bitcoin-ETFs in der verkürzten Weihnachtswoche. Keine neue Tageskursreaktion belegt.",
