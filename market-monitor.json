@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T03:36:38Z",
-  "marketNote": "Sonntag, 27.12.2026: deutsche und US-Aktienbörsen geschlossen; Schlusskurse unverändert. BTC/EUR neuer Referenzkurs 04:28 MEZ (Twelve Data/Binance). ETH/EUR: kein neuerer eindeutig zeitgestempelter Eurokurs gefunden; bisheriger Kurszeitpunkt bleibt erhalten. Keine neue bestätigte außergewöhnliche Meldung bei den beobachteten Anlagen in den geprüften Quellen. Keine Broker-Ausführungskurse.",
+  "checkedAt": "2026-12-27T04:36:39Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR Referenz 04:55 MEZ; ETH/USD 04:40 MEZ, kein neuerer belegter Eurokurs. Keine Broker-Ausführungskurse. In den geprüften Quellen keine neue bestätigte außergewöhnliche Einzelwertmeldung.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46017.48,
+      "value": 46034.58,
       "currency": "EUR",
-      "changePct": -0.14,
+      "changePct": -0.11,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-27T03:28:00Z",
+      "asOf": "2026-12-27T03:55:00Z",
       "status": "open",
       "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
       "sourceName": "Twelve Data / Binance"
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1468.56,
-      "currency": "EUR",
-      "changePct": -1.08,
-      "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-26T21:27:00Z",
+      "value": 1578,
+      "currency": "USD",
+      "changePct": null,
+      "changePeriod": "Nicht belegt",
+      "asOf": "2026-12-27T03:40:00Z",
       "status": "open",
-      "source": "https://twelvedata.com/markets/100457/crypto/binance/eth-eur/historical-data",
-      "sourceName": "Twelve Data / Binance"
+      "source": "https://godric.io/crypto-prices",
+      "sourceName": "Godric / Börsenaggregat"
     },
     {
       "symbol": "DAX",
