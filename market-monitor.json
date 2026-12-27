@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T15:36:37Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlussreferenzen unverändert. Neuere EUR-Kryptoreferenzen aus öffentlich indexierten BitInfoCharts/Binance- und CoinMarketCap-Daten übernommen, mit originalen Kurszeiten. BitInfoCharts-Direktabruf nicht verfügbar; BTC-Prozentänderung nicht eindeutig belegt. ETH 24h +1,03 %, keine neue Warnschwelle. Keine Broker-Ausführungskurse. Neue Reuters-Meldung zu abgeschlossenen chinesischen Handelsuntersuchungen ohne veröffentlichte Ergebnisse; keine bestätigte neue außergewöhnliche Marktwarnung.",
+  "checkedAt": "2026-12-27T16:36:38Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; Schlussreferenzen unverändert. BTC-EUR mit neuerer belegter Yahoo-Finance-Kurszeit aktualisiert; Bezugszeitraum der Prozentanzeige nicht eindeutig, daher keine Prozentangabe. ETH-EUR unverändert, keine neuere eindeutig datierte Referenz gefunden. Keine Broker-Ausführungskurse. Keine neue bestätigte außergewöhnliche Meldung oder Warnschwelle in den geprüften Schwerpunktwerten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46507,
+      "value": 46620.98,
       "currency": "EUR",
       "changePct": null,
-      "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-27T14:45:02Z",
+      "changePeriod": "Nicht eindeutig belegt",
+      "asOf": "2026-12-27T15:39:05Z",
       "status": "open",
-      "source": "https://bitinfocharts.com/markets/binance/btc-eur.html",
-      "sourceName": "BitInfoCharts / Binance"
+      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/?trk=article-ssr-frontend-pulse_little-text-block",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETH",
