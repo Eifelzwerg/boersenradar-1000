@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T08:36:38Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. Neuere BTC/EUR- und ETH/USD-Referenzen geprüft; kein neuerer belegter ETH/EUR-Kurs. Keine Broker-Ausführungskurse. Keine neue außergewöhnliche Meldung oder Überschreitung der Warnschwellen im jeweiligen Kursbezugszeitraum bestätigt.",
+  "checkedAt": "2026-12-27T09:36:38Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR neuer Referenzkurs von Binance, ETH/USD mangels neuerer eindeutig zeitgestempelter Spotkurse unverändert. Keine Broker-Ausführungskurse. Keine neue außergewöhnliche Meldung oder Überschreitung der Warnschwellen im aktualisierten Tagesbezugszeitraum bestätigt. Wochenrenditen sind nicht mit Tagesrenditen vergleichbar.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46162.5,
+      "value": 46534.71,
       "currency": "EUR",
-      "changePct": 0.17,
+      "changePct": 0.98,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-27T07:11:00Z",
+      "asOf": "2026-12-27T08:57:00Z",
       "status": "open",
-      "source": "https://twelvedata.com/markets/692899/crypto/kraken/btc-eur/historical-data",
-      "sourceName": "Twelve Data / Kraken"
+      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
+      "sourceName": "Twelve Data / Binance"
     },
     {
       "symbol": "ETH",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Gewinnwachstum im S&P 500 stark von KI-Chipherstellern abhängig",
+      "summary": "MarketWatch berichtet über FactSet-Prognosen, wonach das erwartete Gewinnwachstum 2027 ohne Nvidia und Micron deutlich geringer ausfällt (9,5 % statt 16,4 %). Prognosen, keine realisierten Gewinne oder neue Kursreaktion.",
+      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0",
+      "sourceName": "MarketWatch / FactSet",
+      "level": "info"
+    },
     {
       "title": "Chinas Industriegewinnwachstum verlangsamt sich",
       "summary": "Reuters meldet für Januar bis November einen Gewinnanstieg von 14,8 % nach 16 % für Januar bis Oktober laut chinesischem Statistikamt. Schwache Nachfrage bleibt ein Risiko für exportorientierte Unternehmen; keine neue Aktienkursreaktion am Sonntag.",
