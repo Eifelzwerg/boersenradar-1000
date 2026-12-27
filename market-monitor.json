@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T06:36:38Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR neuer Referenzkurs 07:01 MEZ (Binance/Twelve Data). ETH/USD letzter gespeicherter Kurs 05:21 MEZ; neuerer eindeutig zeitgestempelter Spotkurs nicht gefunden. Keine Broker-Ausführungskurse. Keine neue außergewöhnliche Meldung gegenüber dem bisherigen Nachrichtenbestand bestätigt.",
+  "checkedAt": "2026-12-27T07:36:38Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. Neuere BTC/EUR- und ETH/USD-Spotreferenzen von Kraken (07:26 bzw. 07:29 MEZ); kein neuerer belegter ETH/EUR-Kurs. Keine Broker-Ausführungskurse. Keine neue außergewöhnliche Meldung oder Überschreitung der Warnschwellen bestätigt.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46011.31,
+      "value": 45974.7,
       "currency": "EUR",
-      "changePct": -0.16,
+      "changePct": -0.24,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-27T06:01:00Z",
+      "asOf": "2026-12-27T06:26:00Z",
       "status": "open",
-      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
-      "sourceName": "Twelve Data / Binance"
+      "source": "https://twelvedata.com/markets/692899/crypto/kraken/btc-eur",
+      "sourceName": "Twelve Data / Kraken"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1579,
+      "value": 1576.88,
       "currency": "USD",
-      "changePct": 0.22,
-      "changePeriod": "Seit 00:00 MEZ",
-      "asOf": "2026-12-27T04:21:00Z",
+      "changePct": 1.199,
+      "changePeriod": "24 Std.",
+      "asOf": "2026-12-27T06:29:23.318Z",
       "status": "open",
-      "source": "https://radar-flow.app/today",
-      "sourceName": "RadarFlow"
+      "source": "https://godric.io/market-brief-2026-12-27-p2",
+      "sourceName": "Godric / Kraken Spot"
     },
     {
       "symbol": "DAX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Chinas Industriegewinnwachstum verlangsamt sich",
+      "summary": "Reuters meldet für Januar bis November einen Gewinnanstieg von 14,8 % nach 16 % für Januar bis Oktober laut chinesischem Statistikamt. Schwache Nachfrage bleibt ein Risiko für exportorientierte Unternehmen; keine neue Aktienkursreaktion am Sonntag.",
+      "publishedAt": "27.12.2026 (Uhrzeit nicht eindeutig belegt)",
+      "source": "https://www.streetinsider.com/Reuters/China%2Bextends%2Bbanks%2Bbulk%2Bbad%2Bloan%2Bdisposal%2Bprogramme%2Bthrough%2Bend-2026%2C%2Bsources%2Bsay/x",
+      "sourceName": "Reuters / StreetInsider",
+      "level": "info"
+    },
     {
       "title": "SK Hynix startet Produktion neuer HBM4E-Speicherchips",
       "summary": "Reuters berichtet über den Produktionsstart laut Unternehmen. Erste Einheiten dienen der Kundenqualifizierung; ein Lieferzeitplan fehlt. Relevanz für Nvidia und Micron durch Wettbewerb bei KI-Speicherchips, keine belegte unmittelbare Kursreaktion.",
