@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T07:36:38Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. Neuere BTC/EUR- und ETH/USD-Spotreferenzen von Kraken (07:26 bzw. 07:29 MEZ); kein neuerer belegter ETH/EUR-Kurs. Keine Broker-Ausführungskurse. Keine neue außergewöhnliche Meldung oder Überschreitung der Warnschwellen bestätigt.",
+  "checkedAt": "2026-12-27T08:36:38Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. Neuere BTC/EUR- und ETH/USD-Referenzen geprüft; kein neuerer belegter ETH/EUR-Kurs. Keine Broker-Ausführungskurse. Keine neue außergewöhnliche Meldung oder Überschreitung der Warnschwellen im jeweiligen Kursbezugszeitraum bestätigt.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45974.7,
+      "value": 46162.5,
       "currency": "EUR",
-      "changePct": -0.24,
+      "changePct": 0.17,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-27T06:26:00Z",
+      "asOf": "2026-12-27T07:11:00Z",
       "status": "open",
-      "source": "https://twelvedata.com/markets/692899/crypto/kraken/btc-eur",
+      "source": "https://twelvedata.com/markets/692899/crypto/kraken/btc-eur/historical-data",
       "sourceName": "Twelve Data / Kraken"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1576.88,
+      "value": 1584.74,
       "currency": "USD",
-      "changePct": 1.199,
+      "changePct": 1.17,
       "changePeriod": "24 Std.",
-      "asOf": "2026-12-27T06:29:23.318Z",
+      "asOf": "2026-12-27T07:18:00Z",
       "status": "open",
-      "source": "https://godric.io/market-brief-2026-12-27-p2",
-      "sourceName": "Godric / Kraken Spot"
+      "source": "https://satoshinakamoto.tv/article/bitcoin-holds-near-49500-up-6-6-percent-on-week-ahead-of-weekly-close-27dec",
+      "sourceName": "SatoshiNakamoto.TV / Coinbase (Berichtsreferenz)"
     },
     {
       "symbol": "DAX",
