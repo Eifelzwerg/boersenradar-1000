@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T18:36:37Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlussreferenzen unverändert. BTC und ETH mit belegten EUR-Referenzkursen und 24-Stunden-Veränderungen geprüft. Keine Broker-Ausführungskurse. Keine neue bestätigte außergewöhnliche Meldung oder neue Warnschwelle in den Schwerpunktwerten gefunden; ältere Meldungen bleiben erhalten.",
+  "checkedAt": "2026-12-27T19:36:37Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlussreferenzen unverändert. BTC und ETH mit neueren belegten EUR-Referenzkursen und 24-Stunden-Veränderungen aktualisiert, keine Broker-Ausführungskurse. Keine neue bestätigte außergewöhnliche Meldung oder Warnschwelle in den Schwerpunktwerten gefunden; ältere Meldungen bleiben erhalten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46549.56,
+      "value": 46922.45,
       "currency": "EUR",
-      "changePct": 1.08,
+      "changePct": 1.28,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-27T17:46:02Z",
+      "asOf": "2026-12-27T18:25:00Z",
       "status": "open",
-      "source": "https://www.coinglass.com/de/convert/btc-to-eur",
-      "sourceName": "CoinGlass"
+      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
+      "sourceName": "CoinMarketCap"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1492.92,
+      "value": 1504.28,
       "currency": "EUR",
-      "changePct": 1.36,
+      "changePct": 2.16,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-27T17:54:00Z",
+      "asOf": "2026-12-27T19:09:00Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/de/converter/ethereum/eur/",
-      "sourceName": "CoinMarketCap"
+      "source": "https://cryptoticker.io/en/price/ethereum/",
+      "sourceName": "CryptoTicker"
     },
     {
       "symbol": "DAX",
