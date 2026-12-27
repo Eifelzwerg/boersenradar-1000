@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T12:36:38Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. Neuere BTC/EUR- und ETH/EUR-Referenzen von Binance über BitInfoCharts. Prozentänderungen zu diesen Kurszeitpunkten nicht eindeutig belegt, daher nicht übernommen. Keine Broker-Ausführungskurse. Keine neue bestätigte Warnschwellenüberschreitung oder außergewöhnliche neue Unternehmensmeldung in den geprüften Quellen.",
+  "checkedAt": "2026-12-27T13:36:46Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. Neuere BTC/EUR- und ETH/EUR-Referenzen von Binance über BitInfoCharts; Prozentänderungen zu diesen Kurszeiten nicht belegt. Keine Broker-Ausführungskurse. Keine neue bestätigte Warnschwellenüberschreitung bei den beobachteten Hauptwerten oder außergewöhnliche neue Unternehmensmeldung in den geprüften Quellen.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -11,20 +11,20 @@
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-27T12:00:02Z",
+      "asOf": "2026-12-27T13:15:02Z",
       "status": "open",
-      "source": "https://www.bitinfocharts.com/markets/binance/btc-eur.html",
+      "source": "https://bitinfocharts.com/markets/binance/btc-eur.html",
       "sourceName": "BitInfoCharts / Binance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1493,
+      "value": 1489,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-27T12:03:02Z",
+      "asOf": "2026-12-27T13:06:02Z",
       "status": "open",
       "source": "https://bitinfocharts.com/markets/binance/eth-eur-all.html",
       "sourceName": "BitInfoCharts / Binance"
