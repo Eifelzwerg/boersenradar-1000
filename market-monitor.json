@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T09:36:38Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR neuer Referenzkurs von Binance, ETH/USD mangels neuerer eindeutig zeitgestempelter Spotkurse unverändert. Keine Broker-Ausführungskurse. Keine neue außergewöhnliche Meldung oder Überschreitung der Warnschwellen im aktualisierten Tagesbezugszeitraum bestätigt. Wochenrenditen sind nicht mit Tagesrenditen vergleichbar.",
+  "checkedAt": "2026-12-27T10:36:38Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; Schlusskurse unverändert. BTC/EUR neuer Binance-Referenzkurs; ETH/USD unverändert, da kein neuerer eindeutig zeitgestempelter Spotkurs gefunden wurde. Keine Broker-Ausführungskurse. Keine neue bestätigte Überschreitung der Warnschwellen. Ältere Meldungen bleiben historisch.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46534.71,
+      "value": 46515.88,
       "currency": "EUR",
-      "changePct": 0.98,
+      "changePct": 0.94,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-27T08:57:00Z",
+      "asOf": "2026-12-27T09:30:00Z",
       "status": "open",
       "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
       "sourceName": "Twelve Data / Binance"
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "US-Value-Aktien übertreffen Wachstumsaktien im Jahresverlauf",
+      "summary": "Financial Times berichtet über einen Anstieg des Russell 1000 Value um 21,8 % gegenüber einem Rückgang des Growth-Index um 4,5 % im bisherigen Jahresverlauf. Rückblick, keine neue Tagesbewegung.",
+      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc",
+      "sourceName": "Financial Times",
+      "level": "info"
+    },
     {
       "title": "Gewinnwachstum im S&P 500 stark von KI-Chipherstellern abhängig",
       "summary": "MarketWatch berichtet über FactSet-Prognosen, wonach das erwartete Gewinnwachstum 2027 ohne Nvidia und Micron deutlich geringer ausfällt (9,5 % statt 16,4 %). Prognosen, keine realisierten Gewinne oder neue Kursreaktion.",
