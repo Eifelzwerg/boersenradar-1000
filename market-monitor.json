@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T01:36:37Z",
-  "marketNote": "Sonntag, 27.12.2026: deutsche und US-Aktienbörsen geschlossen; Schlusskurse unverändert. BTC/EUR neuer Referenzkurs 01:48 MEZ. ETH/EUR weiterhin letzter belegter Eurokurs vom 26.12., 22:27 MEZ; neuere USD-Momentaufnahme nicht als Eurokurs übernommen. Keine neue außergewöhnliche bestätigte Meldung; keine Broker-Ausführungskurse.",
+  "checkedAt": "2026-12-27T02:36:38Z",
+  "marketNote": "Sonntag, 27.12.2026: deutsche und US-Aktienbörsen geschlossen; Schlusskurse unverändert. BTC/EUR neuer Referenzkurs 03:06 MEZ. ETH/EUR bleibt beim letzten belegten Eurokurs vom 26.12., 22:27 MEZ; die erneut abgerufene Euroquelle ist älter. Neuere USD-Berichte ohne eindeutige Kurszeit werden nicht übernommen. Keine neue bestätigte außergewöhnliche Meldung bei den beobachteten Anlagen; keine Broker-Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46091.29,
+      "value": 46097.49,
       "currency": "EUR",
-      "changePct": 0.02,
+      "changePct": 0.03,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-27T00:48:00Z",
+      "asOf": "2026-12-27T02:06:00Z",
       "status": "open",
       "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
       "sourceName": "Twelve Data / Binance"
