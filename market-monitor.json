@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T20:36:38Z",
-  "marketNote": "Sonntagabend: Aktienbörsen geschlossen; Schlussreferenzen unverändert. BTC mit neuerem Binance-EUR-Handelskurs aktualisiert; keine zeitgleiche belegte Prozentänderung. ETH: bisherige Referenz beibehalten, da kein neuerer eindeutig zeitgestempelter EUR-Kurs gefunden wurde. Keine neue bestätigte außergewöhnliche Meldung in den Schwerpunktwerten. Keine Broker-Ausführungskurse.",
+  "checkedAt": "2026-12-27T21:36:39Z",
+  "marketNote": "Sonntagabend: Aktienbörsen geschlossen; bisherige Schlussreferenzen unverändert. BTC und ETH mit neueren EUR-Referenzen aktualisiert. Prozentänderungen ohne eindeutigen zeitgleichen EUR-Bezug nicht übernommen. Keine neue bestätigte außergewöhnliche Meldung in den Schwerpunktwerten. Keine Broker-Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46851,
+      "value": 46870,
       "currency": "EUR",
       "changePct": null,
-      "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-27T19:18:01Z",
+      "changePeriod": "Nicht eindeutig für EUR belegt",
+      "asOf": "2026-12-27T20:54:01Z",
       "status": "open",
-      "source": "https://bitinfocharts.com/markets/binance/btc-eur-all.html",
+      "source": "https://www.bitinfocharts.com/markets/binance/btc-eur.html",
       "sourceName": "BitInfoCharts / Binance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1504.28,
+      "value": 1492.1,
       "currency": "EUR",
-      "changePct": 2.16,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-27T19:09:00Z",
+      "changePct": null,
+      "changePeriod": "Nicht eindeutig für EUR belegt",
+      "asOf": "2026-12-27T20:46:00Z",
       "status": "open",
       "source": "https://cryptoticker.io/en/price/ethereum/",
       "sourceName": "CryptoTicker"
@@ -83,6 +83,22 @@
     }
   ],
   "news": [
+    {
+      "title": "Zcash-Fonds mit höheren Wochenzuflüssen als Bitcoin-ETFs",
+      "summary": "The Block berichtet auf Basis von SoSoValue über 20,5 Mio. USD Nettozuflüsse beim Grayscale-Zcash-Fonds gegenüber 7,4 Mio. USD bei Bitcoin-ETFs in der verkürzten Weihnachtswoche. Keine neue Tageskursreaktion belegt.",
+      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "sourceName": "The Block",
+      "level": "info"
+    },
+    {
+      "title": "Kreditabsicherung für KI-Finanzierungen verteuert sich",
+      "summary": "Financial Times berichtet über gestiegene Kreditausfallversicherungsprämien im Jahresverlauf bei KI-Infrastrukturfinanzierern. Hohe Investitionen und Verschuldung bleiben Risiken; keine neue Tageskursreaktion belegt.",
+      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "sourceName": "Financial Times",
+      "level": "info"
+    },
     {
       "title": "China schließt Untersuchungen zu US-Handelsbarrieren ab",
       "summary": "Reuters berichtet, dass China zwei Untersuchungen abgeschlossen hat, die Ergebnisse jedoch erst später bekanntgeben will. Keine neue konkrete Gegenmaßnahme beschlossen oder veröffentlicht; Risiken für Technologie und Handel bleiben bestehen.",
