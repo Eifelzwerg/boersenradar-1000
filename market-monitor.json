@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T19:36:37Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlussreferenzen unverändert. BTC und ETH mit neueren belegten EUR-Referenzkursen und 24-Stunden-Veränderungen aktualisiert, keine Broker-Ausführungskurse. Keine neue bestätigte außergewöhnliche Meldung oder Warnschwelle in den Schwerpunktwerten gefunden; ältere Meldungen bleiben erhalten.",
+  "checkedAt": "2026-12-27T20:36:38Z",
+  "marketNote": "Sonntagabend: Aktienbörsen geschlossen; Schlussreferenzen unverändert. BTC mit neuerem Binance-EUR-Handelskurs aktualisiert; keine zeitgleiche belegte Prozentänderung. ETH: bisherige Referenz beibehalten, da kein neuerer eindeutig zeitgestempelter EUR-Kurs gefunden wurde. Keine neue bestätigte außergewöhnliche Meldung in den Schwerpunktwerten. Keine Broker-Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46922.45,
+      "value": 46851,
       "currency": "EUR",
-      "changePct": 1.28,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-27T18:25:00Z",
+      "changePct": null,
+      "changePeriod": "Nicht belegt",
+      "asOf": "2026-12-27T19:18:01Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
-      "sourceName": "CoinMarketCap"
+      "source": "https://bitinfocharts.com/markets/binance/btc-eur-all.html",
+      "sourceName": "BitInfoCharts / Binance"
     },
     {
       "symbol": "ETH",
