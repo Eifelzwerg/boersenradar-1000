@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T10:36:38Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; Schlusskurse unverändert. BTC/EUR neuer Binance-Referenzkurs; ETH/USD unverändert, da kein neuerer eindeutig zeitgestempelter Spotkurs gefunden wurde. Keine Broker-Ausführungskurse. Keine neue bestätigte Überschreitung der Warnschwellen. Ältere Meldungen bleiben historisch.",
+  "checkedAt": "2026-12-27T11:36:38Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. BTC/EUR und ETH/EUR mit neueren zeitgestempelten Binance-Referenzen; ETH auf EUR umgestellt, keine direkte Vergleichbarkeit mit vorherigem USD-Kurs. ETH-Prozentänderung mangels eindeutig zugehöriger Angabe nicht übernommen. Keine Broker-Ausführungskurse. Keine neue bestätigte Warnschwellenüberschreitung oder außergewöhnliche neue Unternehmensmeldung in den geprüften Quellen.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46515.88,
+      "value": 46495.09,
       "currency": "EUR",
-      "changePct": 0.94,
+      "changePct": 0.89,
       "changePeriod": "Seit vorherigem Tagesschluss",
-      "asOf": "2026-12-27T09:30:00Z",
+      "asOf": "2026-12-27T10:42:00Z",
       "status": "open",
       "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
       "sourceName": "Twelve Data / Binance"
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1584.74,
-      "currency": "USD",
-      "changePct": 1.17,
-      "changePeriod": "24 Std.",
-      "asOf": "2026-12-27T07:18:00Z",
+      "value": 1489,
+      "currency": "EUR",
+      "changePct": null,
+      "changePeriod": "Nicht belegt",
+      "asOf": "2026-12-27T10:57:02Z",
       "status": "open",
-      "source": "https://satoshinakamoto.tv/article/bitcoin-holds-near-49500-up-6-6-percent-on-week-ahead-of-weekly-close-27dec",
-      "sourceName": "SatoshiNakamoto.TV / Coinbase (Berichtsreferenz)"
+      "source": "https://bitinfocharts.com/markets/binance/eth-eur-all.html",
+      "sourceName": "BitInfoCharts / Binance"
     },
     {
       "symbol": "DAX",
