@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T14:36:39Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen. Keine neueren eindeutig zeitgestempelten Spotkurse für BTC/EUR und ETH/EUR in den geprüften Quellen; bisherige Referenzen mit Originalzeit beibehalten. BitInfoCharts war beim erneuten Abruf nicht erreichbar. The Daily Coins meldete ältere USD-Referenzen um 12:15 UTC (BTC +1,27 % in 24 Stunden, ETH rund +1,4 %), keine neue Warnschwelle. Keine Broker-Ausführungskurse. Nvidia-Schlusskurs durch Schwab bestätigt. Keine neue bestätigte außergewöhnliche Meldung für die beobachteten Hauptwerte.",
+  "checkedAt": "2026-12-27T15:36:37Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlussreferenzen unverändert. Neuere EUR-Kryptoreferenzen aus öffentlich indexierten BitInfoCharts/Binance- und CoinMarketCap-Daten übernommen, mit originalen Kurszeiten. BitInfoCharts-Direktabruf nicht verfügbar; BTC-Prozentänderung nicht eindeutig belegt. ETH 24h +1,03 %, keine neue Warnschwelle. Keine Broker-Ausführungskurse. Neue Reuters-Meldung zu abgeschlossenen chinesischen Handelsuntersuchungen ohne veröffentlichte Ergebnisse; keine bestätigte neue außergewöhnliche Marktwarnung.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46485,
+      "value": 46507,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-27T13:15:02Z",
+      "asOf": "2026-12-27T14:45:02Z",
       "status": "open",
       "source": "https://bitinfocharts.com/markets/binance/btc-eur.html",
       "sourceName": "BitInfoCharts / Binance"
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1489,
+      "value": 1488.36,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-27T13:06:02Z",
+      "changePct": 1.03,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-27T14:42:00Z",
       "status": "open",
-      "source": "https://bitinfocharts.com/markets/binance/eth-eur-all.html",
-      "sourceName": "BitInfoCharts / Binance"
+      "source": "https://coinmarketcap.com/it/converter/ethereum/eur/",
+      "sourceName": "CoinMarketCap (Referenzkurs)"
     },
     {
       "symbol": "DAX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "China schließt Untersuchungen zu US-Handelsbarrieren ab",
+      "summary": "Reuters berichtet, dass China zwei Untersuchungen abgeschlossen hat, die Ergebnisse jedoch erst später bekanntgeben will. Keine neue konkrete Gegenmaßnahme beschlossen oder veröffentlicht; Risiken für Technologie und Handel bleiben bestehen.",
+      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
     {
       "title": "US-Value-Aktien übertreffen Wachstumsaktien im Jahresverlauf",
       "summary": "Financial Times berichtet über einen Anstieg des Russell 1000 Value um 21,8 % gegenüber einem Rückgang des Growth-Index um 4,5 % im bisherigen Jahresverlauf. Rückblick, keine neue Tagesbewegung.",
