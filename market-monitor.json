@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T16:36:38Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; Schlussreferenzen unverändert. BTC-EUR mit neuerer belegter Yahoo-Finance-Kurszeit aktualisiert; Bezugszeitraum der Prozentanzeige nicht eindeutig, daher keine Prozentangabe. ETH-EUR unverändert, keine neuere eindeutig datierte Referenz gefunden. Keine Broker-Ausführungskurse. Keine neue bestätigte außergewöhnliche Meldung oder Warnschwelle in den geprüften Schwerpunktwerten.",
+  "checkedAt": "2026-12-27T17:36:38Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; Schlussreferenzen unverändert. BTC-EUR mit neuerer belegter Yahoo-Finance-Kurszeit aktualisiert; Prozentbezugszeitraum nicht eindeutig. ETH-EUR unverändert, keine neuere eindeutig datierte Referenz gefunden. Keine Broker-Ausführungskurse. Keine neue bestätigte außergewöhnliche Meldung oder Warnschwelle in den geprüften Schwerpunktwerten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46620.98,
+      "value": 46651.52,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Nicht eindeutig belegt",
-      "asOf": "2026-12-27T15:39:05Z",
+      "asOf": "2026-12-27T17:09:01Z",
       "status": "open",
-      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/?trk=article-ssr-frontend-pulse_little-text-block",
+      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/",
       "sourceName": "Yahoo Finance"
     },
     {
