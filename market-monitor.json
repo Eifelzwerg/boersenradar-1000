@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T13:36:46Z",
-  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen; letzte Schlusskurse unverändert. Neuere BTC/EUR- und ETH/EUR-Referenzen von Binance über BitInfoCharts; Prozentänderungen zu diesen Kurszeiten nicht belegt. Keine Broker-Ausführungskurse. Keine neue bestätigte Warnschwellenüberschreitung bei den beobachteten Hauptwerten oder außergewöhnliche neue Unternehmensmeldung in den geprüften Quellen.",
+  "checkedAt": "2026-12-27T14:36:39Z",
+  "marketNote": "Sonntag: deutsche und US-Aktienbörsen geschlossen. Keine neueren eindeutig zeitgestempelten Spotkurse für BTC/EUR und ETH/EUR in den geprüften Quellen; bisherige Referenzen mit Originalzeit beibehalten. BitInfoCharts war beim erneuten Abruf nicht erreichbar. The Daily Coins meldete ältere USD-Referenzen um 12:15 UTC (BTC +1,27 % in 24 Stunden, ETH rund +1,4 %), keine neue Warnschwelle. Keine Broker-Ausführungskurse. Nvidia-Schlusskurs durch Schwab bestätigt. Keine neue bestätigte außergewöhnliche Meldung für die beobachteten Hauptwerte.",
   "quotes": [
     {
       "symbol": "BTC",
