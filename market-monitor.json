@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T06:36:37Z",
-  "marketNote": "Montag vor dem regulären Xetra- und US-Aktienhandel. Schlusskurse mit ursprünglicher Zeit; keine aktuellen Ausführungskurse. BTC: letzter belegter Binance-Handel laut BitInfoCharts; ETH: bisheriger EUR-Referenzkurs mangels neuer eindeutig zeitlich belegter EUR-Daten. Kurse möglicherweise verzögert. Reuters bestätigt anhaltende Belastung durch bekannte Chip-Exportpläne; keine neue bestätigte Warnschwelle bei den beobachteten Anlagen.",
+  "checkedAt": "2026-12-28T07:36:41Z",
+  "marketNote": "Montag vor dem regulären Xetra- und US-Handel; London feiertagsbedingt geschlossen. Reuters bestätigt DAX-Schluss 26.305,62 am 23.12.; vorbörsliche Indikationen sind keine Indexkurse. Neu recherchierte Kryptoreferenzen ohne eindeutig neuere Kursmesszeit; bisherige EUR-Kurse mit Originalzeit bleiben erhalten. Keine neue bestätigte Warnschwelle bei den beobachteten Anlagen. Kurse möglicherweise verzögert.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -33,14 +33,14 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26306,
+      "value": 26305.62,
       "currency": "PTS",
       "changePct": 1.4,
       "changePeriod": "Handelstag",
       "asOf": "2026-12-23T17:52:00+01:00",
       "status": "closed",
-      "source": "https://www.finanzen.net/nachricht/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-16131509",
-      "sourceName": "Dow Jones / finanzen.net (Schlussbericht 17:52)"
+      "source": "https://uk.marketscreener.com/news/dax-seen-opening-higher-trade-and-geopolitics-in-focus-ce7959dbdf89fe21",
+      "sourceName": "Reuters / MarketScreener (bestätigter Schlusskurs)"
     },
     {
       "symbol": "SPX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "DAX vor Wiedereröffnung leicht höher erwartet",
+      "summary": "Reuters und dpa-AFX berichten über positive vorbörsliche Indikationen trotz bekannter Chip-Exportbelastungen. London bleibt geschlossen; geringe Liquidität kann Ausschläge verstärken. Keine neue reguläre Indexbewegung belegt.",
+      "publishedAt": "28.12.2026, 06:25 GMT",
+      "source": "https://uk.marketscreener.com/news/dax-seen-opening-higher-trade-and-geopolitics-in-focus-ce7959dbdf89fe21",
+      "sourceName": "Reuters / MarketScreener",
+      "level": "info"
+    },
     {
       "title": "Bitcoin: Wochenanstieg über 5 Prozent",
       "summary": "AlertaChart meldet anhand Binance-Daten einen Wochenabschluss von 49.282 USD (+6,1 % gegenüber Vorwoche); die 24-Stunden-Bewegung lag zum Berichtszeitpunkt bei −0,2 %. Wochenbewegung, kein neuer Kurssprung im Stundenhandel.",
