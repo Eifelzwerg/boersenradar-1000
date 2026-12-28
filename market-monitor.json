@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T20:36:38+01:00",
-  "marketNote": "Xetra geschlossen, US-Regelhandel und Krypto geöffnet. BTC-EUR aktualisiert (Yahoo, 19:40:23 MEZ); Prozentbasis widersprüchlich, daher null. ETH und Aktien/Indizes mangels neuer eindeutig zeitgestempelter Werte mit ursprünglicher Kurszeit und Status erhalten. Reuters meldet weiterhin schwächere US-Technologieaktien; keine neue eindeutig belegte Warnschwelle. Mt. Gox-Transfer vom Morgen ergänzt, kein Verkauf bestätigt. Keine Ausführungskurse.",
+  "checkedAt": "2026-12-28T21:36:38+01:00",
+  "marketNote": "Xetra geschlossen, US-Regelhandel und Krypto geöffnet. DAX-Schlussstand und BTC aktualisiert; Nvidia mit neuem Anbieter-Datenstand (keine individuelle Tickzeit). BTC-Prozentbasis widersprüchlich. ETH und US-Indizes mangels neuer eindeutig zeitgestempelter Werte unverändert. Reuters berichtet über Gewinne bei Seltene-Erden-Aktien; keine bestätigten chinesischen Gegenmaßnahmen. Keine Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45426.77,
+      "value": 45457.2,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Nicht eindeutig belegt",
-      "asOf": "2026-12-28T18:40:23Z",
+      "asOf": "2026-12-28T19:39:58Z",
       "status": "open",
       "source": "https://finance-nimbus-production.finance.yahoo.com/quote/BTC-EUR/history/",
       "sourceName": "Yahoo Finance"
@@ -33,14 +33,14 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26454.63,
+      "value": 26454.58,
       "currency": "PTS",
       "changePct": 0.57,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T16:17:14+01:00",
-      "status": "open",
-      "source": "https://ard-customer.vwd.com/tagesschau/dax-index-846900/",
-      "sourceName": "Tagesschau / Infront"
+      "asOf": "2026-12-28T17:50:00+01:00",
+      "status": "closed",
+      "source": "https://www.boerse-stuttgart.de/de-de/produkte/indizes/846900-dax/",
+      "sourceName": "Börse Stuttgart / Xetra"
     },
     {
       "symbol": "SPX",
@@ -72,14 +72,14 @@
       "symbol": "NVDA",
       "name": "Nvidia",
       "kind": "stock",
-      "value": 139.925,
+      "value": 140.53,
       "currency": "USD",
-      "changePct": -1.34,
+      "changePct": -0.92,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T11:13:00-05:00",
+      "asOf": "2026-12-28T19:08:00Z",
       "status": "open",
-      "source": "https://www.schwab.wallst.com/schwab/Prospect/research/stocks/news.asp?YYY101_z5K6INmijHnPw1uFe+r9iDVblSs+1ScDR%2FvtsnuwYSEHZLaa7Pn+6Jp0RY%2FHQhIB36Anr8Kq26fnJUxrSX4Ksu5OwL2O%2FCnvFRb0adwnNJs=&symbol=NVDA&type=all",
-      "sourceName": "Schwab / Nasdaq (Referenzkurs, mögliche Verzögerung)"
+      "source": "https://nexqual.com/discover/movers",
+      "sourceName": "Nexqual (Datenstand, mögliche Verzögerung)"
     },
     {
       "symbol": "MRNA",
@@ -96,6 +96,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Seltene-Erden-Aktien steigen angesichts möglicher Handelsbeschränkungen",
+      "summary": "Reuters berichtet über Kursgewinne bei Seltene-Erden-Unternehmen aufgrund möglicher chinesischer Gegenmaßnahmen. Nexqual meldet USA Rare Earth bei 6,96 USD (+14,11 % zum vorherigen Handelstag) mit Datenstand 19:08 UTC; individuelle Tickzeit nicht ausgewiesen. Keine bestätigte neue Exportbeschränkung. Nur Beobachtung.",
+      "publishedAt": "28.12.2026 (Reuters-Veröffentlichungsuhrzeit nicht belegt; Nexqual-Datenstand 19:08 UTC)",
+      "source": "https://nexqual.com/discover/movers",
+      "sourceName": "Nexqual / Reuters",
+      "level": "alert"
+    },
     {
       "title": "DAX beendet Handelstag mit moderatem Plus",
       "summary": "dts meldet zum Xetra-Schluss rund 26.455 Punkte (+0,6 % zum vorherigen Handelstag). Exakte Kurszeit nicht ausgewiesen; kein neuer zeitgestempelter Indexwert übernommen.",
@@ -326,14 +334,6 @@
       "publishedAt": "24.12.2026, 19:26 MEZ",
       "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
       "sourceName": "Associated Press",
-      "level": "info"
-    },
-    {
-      "title": "Imperial Brands: bedingter Übernahmevorschlag",
-      "summary": "Der Vorstand signalisiert Unterstützung für den unverbindlichen Vorschlag von 40 GBP je Aktie unter Bedingungen. Frist bis 15.01.2027 verlängert. Kein verbindliches Angebot; bereits in der Tagesbilanz behandelt.",
-      "publishedAt": "24.12.2026, 07:00 London (GMT)",
-      "source": "https://www.lse.co.uk/rns/IMB/response-to-statement-and-pusu-extension-68pv7ynhqgae46g.html",
-      "sourceName": "Imperial Brands / RNS",
       "level": "info"
     }
   ]
