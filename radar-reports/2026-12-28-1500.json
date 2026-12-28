@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "id": "2026-12-28-1500",
+  "date": "2026-12-28T15:04:10+01:00",
+  "title": "US-Vorbörse",
+  "body": "Tag 5/90. Reuters 28.12., genaue Veröffentlichungsuhrzeit nicht ausgewiesen: US-Futures 14:05 MEZ Dow -0,41%, S&P 500 -0,60%, Nasdaq 100 -0,99%. Belastung durch Chip-Exportgesetz und gemeldete US-Angriffe auf Kuba; mögliche chinesische Gegenmaßnahmen nicht bestätigt. https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/\nDAX 26.359,92 Punkte +0,21% um 13:55:12 (deutsche Anzeige, MEZ angenommen): https://www.tagesschau.de/wirtschaft/boersenkurse/de0008469008-204422780/ . Reuters 09:26 MEZ: STOXX 600 659,18 +0,09% um 09:19 MEZ, ASML -1,7%, Prysmian -0,2%, Einzelkurszeiten fehlen. https://new.streetinsider.com/Reuters/European%2Bshares%2Bmuted%2Bas%2Benergy%2Bgains%2Boffset%2Btech%2Blosses/27515051.html\nBitcoin 48.385 USD -2,7% laut n-tv 08:37 MEZ, Messzeit und Bezugszeitraum nicht eindeutig; kein neuer belastbarer ETH-Kurs. https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Montag-28-Dezember-2026-id31682548.html\nUS regulär 15:30–22:00 MEZ, Xetra 09:00–17:30, London Feiertag. Vorbörsenwerte keine regulären Ausführungskurse. Keine neuen ausreichend bestätigten Einstiegskatalysatoren; keine Ausführung. Primärquellenprüfung unvollständig, keine neuen Brokerkurse. Keine Finanzberatung.",
+  "signals": [
+    {
+      "id": "btc",
+      "name": "Bitcoin",
+      "status": "Warnung – kein Einstieg",
+      "score": 3,
+      "note": "CoinDesk 28.12. 05:04 MEZ: knapp unter 48.500 USD, rund 2% schwächer; genaue Kurszeit nicht genannt. Alte Zone nur historische Beobachtung, nicht aktiv. Dünne Liquidität, fallende Kurse, kein bestätigter Brokerkurs; Gegenargument mögliche Erholung. Kein Einstieg, Einsatz 0 EUR. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. n-tv 08:37 MEZ: 48.385 USD, -2,7%, genaue Messzeit fehlt. Historische Einstiegszone bleibt ausgesetzt.",
+      "entry": "47.000–47.500 USD",
+      "target": "52.000 USD",
+      "stop": "44.500 USD",
+      "source": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Montag-28-Dezember-2026-id31682548.html"
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "Neue asiatische Marktreaktion auf bereits bekannte US-Chip-Exportbeschränkungen. Dow Jones 06:26 MEZ; mögliche Umsatzrisiken, teilweise eingepreist; keine reguläre US-Kursreaktion oder Brokerkurs. Kein Einstieg, keine Shorts. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. Vorbörse -2,67% zum 24.12., 13:13 MEZ, StockTitan (KI-generierter Bericht, daher eingeschränkte Qualität). Exportrestriktionen teilweise eingepreist; keine reguläre Kursreaktion.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+    },
+    {
+      "id": "ondo",
+      "name": "ONDO",
+      "status": "Kein Einstieg",
+      "score": 4,
+      "note": "Wirtschaftlicher Nutzen des Tokens und Handelbarkeit nicht bestätigt. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "hood",
+      "name": "Robinhood",
+      "status": "Verworfen",
+      "score": 3,
+      "note": "Kein klarer kurzfristiger Katalysator; keine Ausführung. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "coin",
+      "name": "Coinbase",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "Coinbase bestätigt Verlust eigener Mittel durch Softwarefehler; externe Schätzungen 80–86 Mio. USD, nicht bestätigt. Fehler laut Firma behoben, Kundenmittel unberührt. Keine Aktienreaktion wegen Feiertag/Wochenende. Kurslückenrisiko. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million (25.12. 15:30 MEZ aktualisiert)"
+    },
+    {
+      "id": "mstr",
+      "name": "Strategy",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "Bitcoin-Abhängigkeit, Finanzierungs- und Verwässerungsrisiken. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "eth",
+      "name": "Ethereum",
+      "status": "Warnung – kein Einstieg",
+      "score": 3,
+      "note": "KuCoin Datenstand 01:00 MEZ: 1.578,22 USD; CoinDesk 05:04 MEZ meldet später Schwäche bei Altcoins, keine genaue ETH-Kurszeit. Kein Einstieg. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026 ; https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+    },
+    {
+      "id": "zec",
+      "name": "Zcash",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "The Block meldet 20,5 Mio. USD Wochenzufluss in Zcash-ETF, veröffentlicht 27.12. 19:59 MEZ. Positiver Nachfragehinweis, aber keine verifizierte Broker-Handelbarkeit oder Ausführungszone, Rückschlagsrisiko. Kein Einstieg. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+    },
+    {
+      "id": "imb",
+      "name": "Imperial Brands",
+      "status": "Beobachten – kein Einstieg",
+      "score": 5,
+      "note": "Bedingter Vorschlag 40 GBP je Aktie, 30,2 Mrd. GBP; Vorstand grundsätzlich offen, keine verbindliche Offerte. Reuters meldet +4,9% am 24.12.; genaue Kurszeit und handelbarer EUR-Kurs fehlen. Scheitern und eingepreiste Prämie als Risiken. Frist 15.01.2027. Keine Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1 ; https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=1323-6433731-69CMFBDDOQS7OJ0T10HF1S89H2 (24.12. 08:00 MEZ); https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/26/business-20261226-1-1798233507.pdf#page=4"
+    },
+    {
+      "id": "asml",
+      "name": "ASML",
+      "status": "Warnung – kein Einstieg",
+      "score": 3,
+      "note": "Mögliche indirekte Belastung durch Exportbeschränkungen für Chipausrüstung; konkrete Auswirkungen und Kursreaktion noch unklar. Kein Einstieg, keine Shorts. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. Reuters 09:26 MEZ: -1,7% im europäischen Morgenhandel; genaue Einzelkurszeit fehlt. Exportunsicherheit, mögliche Erholung.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://new.streetinsider.com/Reuters/European%2Bshares%2Bmuted%2Bas%2Benergy%2Bgains%2Boffset%2Btech%2Blosses/27515051.html"
+    },
+    {
+      "id": "ccl",
+      "name": "Carnival",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "Vorbörslich -3,67% zum 24.12., 13:11 MEZ laut StockTitan (KI-generiert); Reuters bestätigt Branchenverluste über 3%. Kuba-Risiko, mögliche Überreaktion; keine Shorts, kein Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026 ; https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+    },
+    {
+      "id": "pry",
+      "name": "Prysmian",
+      "status": "Beobachten – kein Einstieg",
+      "score": 4,
+      "note": "Reuters 09:26 MEZ: Kauf der Glasfaseraktivitäten von TKH für 225 Mio. EUR Unternehmenswert, Abschluss H1 2027 erwartet. Aktie -0,2%, genaue Kurszeit fehlt. Integrationsrisiko und unklarer Mehrwert; keine Ausführung ohne Primärquelle und Brokerkurs.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://new.streetinsider.com/Reuters/European%2Bshares%2Bmuted%2Bas%2Benergy%2Bgains%2Boffset%2Btech%2Blosses/27515051.html"
+    }
+  ],
+  "portfolio": {
+    "value": 1000,
+    "cash": 1000,
+    "invested": 0,
+    "realized": 0,
+    "unrealized": 0,
+    "fees": 0,
+    "stockAvailable": 600,
+    "cryptoAvailable": 200,
+    "reserve": 200,
+    "openPositions": [],
+    "closedTrades": [],
+    "benchmark": "MSCI World EUR und Bitcoin EUR: zeitgleiche Ausgangskurse noch nicht verifiziert.",
+    "note": "Neun frühere GitHub-Berichte geprüft: jeweils 1.000 EUR dokumentiertes Cash, keine dokumentierten offenen oder geschlossenen Trades, keine Gebühren. Keine neue Ausführung. Abendbilanz 25.12. fehlt; keine Rekonstruktion. Letzter Bericht vom 27.12. tatsächlich zurückgelesen; am 28.12. morgens keine neue Ausführung. Kein Reset. Nachmittagsbericht: Morgenbestand aus GitHub übernommen, keine neue Ausführung, kein Reset."
+  }
+}
