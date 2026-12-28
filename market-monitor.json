@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T12:36:38+01:00",
-  "marketNote": "Xetra im regulären Handel, London feiertagsbedingt geschlossen. US-Regelhandel ab 15:30 MEZ; US-Kurse bleiben letzte Schlusskurse. BTC, ETH und DAX mit neueren Referenzmessungen, keine garantierten Ausführungskurse. US-Vorbörsenverluste nur als Nachricht, da genaue Aktienkurszeiten fehlen. Keine neue eindeutig belegte Warnschwellenüberschreitung.",
+  "checkedAt": "2026-12-28T13:36:39+01:00",
+  "marketNote": "Xetra im regulären Handel, London feiertagsbedingt geschlossen. US-Regelhandel ab 15:30 MEZ; US-Kurse bleiben letzte Schlusskurse. BTC mit neuerer Referenzmessung; ETH und DAX mit unveränderten ursprünglichen Kurszeiten, da keine eindeutig neueren zeitgestempelten Kurse belegt. DAX laut n-tv mittags rund 26.330 Punkte (+0,1 %), genaue Kurszeit fehlt. US-Futures laut Reuters um 06:41 EST schwächer (S&P 500 −0,55 %, Nasdaq 100 −1,01 %); keine regulären Indexkurse. Keine neue eindeutig belegte Warnschwellenüberschreitung. Keine garantierten Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45188.9344,
+      "value": 45223.0345,
       "currency": "EUR",
-      "changePct": -2.47,
+      "changePct": -2.39,
       "changePeriod": "Zum Vortagesschluss",
-      "asOf": "2026-12-28T11:07:13+01:00",
+      "asOf": "2026-12-28T12:23:11+01:00",
       "status": "open",
-      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/eu000a2yzk67-209320686/",
-      "sourceName": "Tagesschau (verzögert)"
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
+      "sourceName": "Tagesschau (Referenzkurs, ggf. verzögert)"
     },
     {
       "symbol": "ETH",
@@ -85,10 +85,10 @@
   "news": [
     {
       "title": "US-Vorbörse: Halbleiterwerte unter Druck",
-      "summary": "Reuters meldet vorbörslich Nvidia −2,7 %, Intel −2,8 % und Micron −3,4 % im Zusammenhang mit bekannten Exportkontrollrisiken. Exakte Aktienkurszeiten fehlen; keine regulären Kurse oder neue bestätigte Warnschwelle. S&P-500-Futures −0,45 % und Nasdaq-100-Futures −0,91 % um 05:22 EST.",
-      "publishedAt": "28.12.2026, 10:56 UTC (Aktualisierung der Reuters-Fassung bei AOL)",
-      "source": "https://www.aol.com/articles/us-stock-futures-fall-cuba-105318000.html",
-      "sourceName": "Reuters / AOL",
+      "summary": "Reuters meldet vorbörslich Nvidia und Intel jeweils −2,7 %, Micron −3,3 %; genaue Aktienkurszeiten fehlen. Um 06:41 EST Dow-Futures −0,39 %, S&P-500-Futures −0,55 %, Nasdaq-100-Futures −1,01 %. Bekannte Exportkontroll- und geopolitische Risiken, keine neue bestätigte Warnschwelle.",
+      "publishedAt": "28.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Futures-Kurszeit 06:41 EST)",
+      "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "sourceName": "Reuters",
       "level": "info"
     },
     {
