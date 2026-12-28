@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T08:36:39Z",
-  "marketNote": "Xetra und kontinentaleuropäische Börsen im regulären Handel, London feiertagsbedingt geschlossen; US-Regelhandel ab 15:30 MEZ. DAX und US-Werte weiterhin letzte belegte Schlusskurse, keine Live-Ausführungskurse. Krypto durchgehend; Referenzkurse können verzögert sein. Keine neue bestätigte Warnschwelle.",
+  "checkedAt": "2026-12-28T09:36:38Z",
+  "marketNote": "Xetra im regulären Handel; London feiertagsbedingt geschlossen. US-Regelhandel ab 15:30 MEZ; US-Kurse sind letzte Schlusskurse, keine handelbaren Live-Preise. Krypto durchgehend, Referenzkurse verzögert. ETH unverändert mangels neuer eindeutig datierter Messung. Geopolitisches Risiko durch US-Meldung zu Kuba.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45169.5128,
+      "value": 44945.505,
       "currency": "EUR",
-      "changePct": -2.51,
+      "changePct": -2.99,
       "changePeriod": "Zum Vortagesschluss",
-      "asOf": "2026-12-28T07:53:11+01:00",
+      "asOf": "2026-12-28T09:25:13+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
       "sourceName": "Tagesschau / Infront / Crypto Finance (verzögert)"
@@ -33,14 +33,14 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26305.62,
+      "value": 26384.22,
       "currency": "PTS",
-      "changePct": 1.4,
+      "changePct": 0.3,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-23T17:52:00+01:00",
-      "status": "closed",
-      "source": "https://uk.marketscreener.com/news/dax-seen-opening-higher-trade-and-geopolitics-in-focus-ce7959dbdf89fe21",
-      "sourceName": "Reuters / MarketScreener (bestätigter Schlusskurs)"
+      "asOf": "2026-12-28T09:17:00+01:00",
+      "status": "open",
+      "source": "https://boerse.vr-profibroker.de/marktinfos/kurse_einzelkurs_news.htn?i=159096&id=51448851&navId=neueZertifikate&offset=0&rzbk=0517&rzid=XC&suche=1&u=8171758",
+      "sourceName": "VR Profibroker"
     },
     {
       "symbol": "SPX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "US-Meldung zu Angriffen auf Kuba belastet US-Futures",
+      "summary": "AP berichtet über die Erklärung des US-Präsidenten zu Angriffen auf Kuba; eine unmittelbare kubanische Bestätigung fehlte. S&P-500-Futures −0,6 %, Dow-Futures −0,3 % laut Bericht; genaue Kurszeiten fehlen. Keine reguläre US-Aktienkursreaktion belegt.",
+      "publishedAt": "28.12.2026 (Uhrzeit nicht eindeutig belegt)",
+      "source": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe",
+      "sourceName": "Associated Press",
+      "level": "alert"
+    },
     {
       "title": "Europas Technologieaktien schwächer; Prysmian plant Glasfaser-Zukauf",
       "summary": "Reuters meldet STOXX 600 bei 659,18 Punkten (+0,09 %) um 08:19 GMT, Technologiebranche −0,6 %, ASML −1,7 %. Prysmian kündigt Erwerb des Glasfasergeschäfts von TKH für einen Unternehmenswert von 225 Mio. EUR an; Abschluss im ersten Halbjahr 2027 erwartet, Aktie −0,2 %. Keine neue Warnschwelle belegt.",
