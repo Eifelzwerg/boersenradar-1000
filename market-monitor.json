@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T04:36:37Z",
-  "marketNote": "Montag vor dem regulären europäischen und US-Aktienhandel. Schlusskurse unverändert, nicht aktuell handelbar. BTC/ETH: jüngere zeitlich eindeutig belegte Kraken-Spot-Referenzen in USD über Godric; keine Broker-Ausführungskurse. Neuere EUR-Kurse nicht verifizierbar. Reuters bestätigt die bereits bekannte vorsichtige Reaktion auf Chip-Exportpläne. Keine neue bestätigte Warnschwelle.",
+  "checkedAt": "2026-12-28T05:36:37Z",
+  "marketNote": "Montag vor dem regulären europäischen und US-Aktienhandel. Aktien- und Indexschlusskurse bleiben mit ursprünglicher Zeit erhalten, keine aktuellen Ausführungskurse. BTC und ETH: zeitlich belegte EUR-Referenzkurse, möglicherweise verzögert, keine Brokerkurse. Reuters und AP bestätigen die bereits bekannte Belastung durch Chip-Exportpläne; keine neue bestätigte Warnschwelle bei den beobachteten Anlagen.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 49002.3,
-      "currency": "USD",
-      "changePct": -0.568,
+      "value": 45199.35,
+      "currency": "EUR",
+      "changePct": -1.65,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-28T01:30:54Z",
+      "asOf": "2026-12-28T04:26:00Z",
       "status": "open",
-      "source": "https://godric.io/market-brief-2026-12-28",
-      "sourceName": "Godric / Kraken Spot"
+      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
+      "sourceName": "CoinMarketCap (Referenzkurs)"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1473,
+      "value": 1457.45,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Keine Prozentänderung zum selben Kurszeitpunkt belegt",
-      "asOf": "2026-12-28T01:33:02Z",
+      "changePct": -0.91,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-28T05:25:46Z",
       "status": "open",
-      "source": "https://bitinfocharts.com/markets/binance/eth-eur.html",
-      "sourceName": "BitInfoCharts / Binance"
+      "source": "https://www.coinglass.com/convert/eth-to-eur",
+      "sourceName": "CoinGlass (Referenzkurs)"
     },
     {
       "symbol": "DAX",
