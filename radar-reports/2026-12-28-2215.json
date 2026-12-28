@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "2026-12-28-2215",
+  "date": "2026-12-28T22:18:35+01:00",
+  "title": "Abendbilanz",
+  "body": "Tag 5/90. Zwölf frühere veröffentlichte Berichte 24.–28.12. geprüft: durchgehend 1.000 EUR Cash, keine dokumentierten Trades oder Gebühren. Abendbericht 25.12. fehlt; keine Rekonstruktion. US-Schluss 22:00 MEZ vorläufig laut Reuters 28.12. (Publikationsuhrzeit nicht sichtbar): S&P 500 7418,97 (-0,16%), Nasdaq Composite 25093,78 (-0,37%), Dow 50482,30 (-0,11%). https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/ . DAX 26454,58 (+0,57%) 17:50 MEZ laut https://www.boerse-stuttgart.de/de-de/produkte/indizes/846900-dax/ . US-China-Chiprestriktionen und Kuba-Spannungen belasten Risikoanlagen; seltene Erden profitieren von erwarteten, nicht bestätigten Gegenmaßnahmen. BTC und ETH Referenzkurse siehe Signale, keine Brokerkurse. Prysmian/TKH bestätigte Übernahme als Testkandidat, keine Ausführung nach Börsenschluss. Keine neuen belegten Gewinnwarnungen, Zulassungen oder Großaufträge in dieser begrenzten Recherche. Keine neuen Trades; keine rückwirkenden Einstiege. Xetra morgen regulär, US 15:30–22:00 MEZ; London heute Feiertag. https://www.deraktionaer.de/artikel/indizes/boerse-an-weihnachten-silvester-2026-handelszeiten-im-ueberblick-20478488.html . Benchmark: BTC EUR Tages-Schlussreferenz 24.12. 45925,97 versus 45457,20 am 28.12. 20:39:58 MEZ = -1,02%, nicht zeitgleich mit Experimentstart, nur Zusatzvergleich; MSCI World EUR und Gesamtbenchmark nicht verifiziert. https://finance-nimbus-production.finance.yahoo.com/quote/BTC-EUR/history/",
+  "signals": [
+    {
+      "id": "btc",
+      "name": "Bitcoin",
+      "status": "Warnung – kein Einstieg",
+      "score": 3,
+      "note": "45.457,20 EUR um 20:39:58 MEZ; Quelle zeigt -3,05%, Bezugszeitraum nicht eindeutig. Historischer USD-Plan ausgesetzt, keine Stabilisierung.",
+      "source": "https://finance-nimbus-production.finance.yahoo.com/quote/BTC-EUR/history/",
+      "entry": "47.000–47.500 USD (historisch, ausgesetzt)",
+      "target": "52.000 USD",
+      "stop": "44.500 USD"
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "Neue asiatische Marktreaktion auf bereits bekannte US-Chip-Exportbeschränkungen. Dow Jones 06:26 MEZ; mögliche Umsatzrisiken, teilweise eingepreist; keine reguläre US-Kursreaktion oder Brokerkurs. Kein Einstieg, keine Shorts. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. Vorbörse -2,67% zum 24.12., 13:13 MEZ, StockTitan (KI-generierter Bericht, daher eingeschränkte Qualität). Exportrestriktionen teilweise eingepreist; keine reguläre Kursreaktion. Abend: keine Ausführung; frühere Bewertung soweit nicht neu belegt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026"
+    },
+    {
+      "id": "ondo",
+      "name": "ONDO",
+      "status": "Kein Einstieg",
+      "score": 4,
+      "note": "Wirtschaftlicher Nutzen des Tokens und Handelbarkeit nicht bestätigt. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. Abend: keine Ausführung; frühere Bewertung soweit nicht neu belegt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "hood",
+      "name": "Robinhood",
+      "status": "Verworfen",
+      "score": 3,
+      "note": "Kein klarer kurzfristiger Katalysator; keine Ausführung. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. Abend: keine Ausführung; frühere Bewertung soweit nicht neu belegt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "coin",
+      "name": "Coinbase",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "Coinbase bestätigt Verlust eigener Mittel durch Softwarefehler; externe Schätzungen 80–86 Mio. USD, nicht bestätigt. Fehler laut Firma behoben, Kundenmittel unberührt. Keine Aktienreaktion wegen Feiertag/Wochenende. Kurslückenrisiko. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. Abend: keine Ausführung; frühere Bewertung soweit nicht neu belegt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million (25.12. 15:30 MEZ aktualisiert)"
+    },
+    {
+      "id": "mstr",
+      "name": "Strategy",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "Bitcoin-Abhängigkeit, Finanzierungs- und Verwässerungsrisiken. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. Abend: keine Ausführung; frühere Bewertung soweit nicht neu belegt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "eth",
+      "name": "Ethereum",
+      "status": "Warnung – kein Einstieg",
+      "score": 3,
+      "note": "1.449,85 EUR um 20:43:17 MEZ; Quelle -3,46%, Bezugszeitraum nicht eindeutig. Keine Ausführung.",
+      "source": "https://finance-nimbus-production.finance.yahoo.com/quote/ETH-EUR/history/",
+      "entry": "",
+      "target": "",
+      "stop": ""
+    },
+    {
+      "id": "zec",
+      "name": "Zcash",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "The Block meldet 20,5 Mio. USD Wochenzufluss in Zcash-ETF, veröffentlicht 27.12. 19:59 MEZ. Positiver Nachfragehinweis, aber keine verifizierte Broker-Handelbarkeit oder Ausführungszone, Rückschlagsrisiko. Kein Einstieg. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. Abend: keine Ausführung; frühere Bewertung soweit nicht neu belegt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+    },
+    {
+      "id": "imb",
+      "name": "Imperial Brands",
+      "status": "Beobachten – kein Einstieg",
+      "score": 5,
+      "note": "Bedingter Vorschlag 40 GBP je Aktie, 30,2 Mrd. GBP; Vorstand grundsätzlich offen, keine verbindliche Offerte. Reuters meldet +4,9% am 24.12.; genaue Kurszeit und handelbarer EUR-Kurs fehlen. Scheitern und eingepreiste Prämie als Risiken. Frist 15.01.2027. Keine Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. Abend: keine Ausführung; frühere Bewertung soweit nicht neu belegt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1 ; https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=1323-6433731-69CMFBDDOQS7OJ0T10HF1S89H2 (24.12. 08:00 MEZ); https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/26/business-20261226-1-1798233507.pdf#page=4"
+    },
+    {
+      "id": "asml",
+      "name": "ASML",
+      "status": "Warnung – kein Einstieg",
+      "score": 3,
+      "note": "Mögliche indirekte Belastung durch Exportbeschränkungen für Chipausrüstung; konkrete Auswirkungen und Kursreaktion noch unklar. Kein Einstieg, keine Shorts. Nachmittags: keine Ausführung; historische Angaben nicht erneut vollständig bestätigt. Reuters 09:26 MEZ: -1,7% im europäischen Morgenhandel; genaue Einzelkurszeit fehlt. Exportunsicherheit, mögliche Erholung. Abend: keine Ausführung; frühere Bewertung soweit nicht neu belegt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://new.streetinsider.com/Reuters/European%2Bshares%2Bmuted%2Bas%2Benergy%2Bgains%2Boffset%2Btech%2Blosses/27515051.html"
+    },
+    {
+      "id": "ccl",
+      "name": "Carnival",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "Vorbörslich -3,67% zum 24.12., 13:11 MEZ laut StockTitan (KI-generiert); Reuters bestätigt Branchenverluste über 3%. Kuba-Risiko, mögliche Überreaktion; keine Shorts, kein Einstieg. Abend: keine Ausführung; frühere Bewertung soweit nicht neu belegt.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.stocktitan.net/articles/stock-market-today-live-december-28-2026 ; https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+    },
+    {
+      "id": "pry",
+      "name": "Prysmian",
+      "status": "Bedingter Testkandidat – keine Ausführung",
+      "score": 5,
+      "note": "Primärquelle TKH 28.12. ohne Uhrzeit: 225 Mio. EUR EV, 33 Mio. EBITDA erwartet, ca. 6,8x; Genehmigungen und Integration offen. Reuters 09:29 MEZ; Referenz 105,70 EUR um 12:44:23 MEZ +0,62%. Modell 75 EUR, 3–10 Handelstage, 2 EUR Gebühren plus 0,50 EUR Spreadannahme; bei 105 EUR Einstieg Ziel 120 Stop 100: Nettochance 8,21 EUR, Risiko 6,07 EUR, CRV 1,35; kein frischer ausführbarer Kurs, keine Buchung. Ziel hypothetisch, nicht prognostiziert.",
+      "source": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities ; https://uk.marketscreener.com/news/prysmian-to-acquire-tkh-group-s-optical-fibre-business-for-240-million-ce7959dbdf8ff126",
+      "entry": "104–105 EUR (hypothetisch)",
+      "target": "120 EUR",
+      "stop": "100 EUR"
+    },
+    {
+      "id": "usar",
+      "name": "USA Rare Earth",
+      "status": "Beobachten – kein Einstieg",
+      "score": 4,
+      "note": "6,99 USD +14,60% um 20:56:55 MEZ; mögliche chinesische Exportrestriktionen, nicht beschlossen. Bewegung bereits weit fortgeschritten, Rückschlagsrisiko, kein neuer Ausführungskurs. Entgangene Bewegung dokumentiert, kein rückwirkender Kauf.",
+      "source": "https://nz.finance.yahoo.com/quote/USAR/history/ ; https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "entry": "",
+      "target": "",
+      "stop": ""
+    },
+    {
+      "id": "lmt",
+      "name": "Lockheed Martin",
+      "status": "Beobachten",
+      "score": 4,
+      "note": "Defensiver möglicher Gewinner, Kursanstieg laut IBD, kein neuer belegter Auftrag oder zeitgerechter Ausführungskurs.",
+      "source": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-trump-strike-cuba-nvidia-stock-nvda/",
+      "entry": "",
+      "target": "",
+      "stop": ""
+    },
+    {
+      "id": "mrna",
+      "name": "Moderna",
+      "status": "Warnung",
+      "score": 2,
+      "note": "IBD meldet rund 8% Rückgang im Tagesverlauf; genaue Kurszeit und Ursache nicht verifiziert. Keine Shorts.",
+      "source": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-trump-strike-cuba-nvidia-stock-nvda/",
+      "entry": "",
+      "target": "",
+      "stop": ""
+    }
+  ],
+  "portfolio": {
+    "value": 1000,
+    "cash": 1000,
+    "invested": 0,
+    "realized": 0,
+    "unrealized": 0,
+    "fees": 0,
+    "stockAvailable": 600,
+    "cryptoAvailable": 200,
+    "reserve": 200,
+    "openPositions": [],
+    "closedTrades": [],
+    "benchmark": "BTC EUR Zusatzvergleich -1,02% seit Tages-Schlussreferenz 24.12., nicht zeitgleich mit Start; MSCI World EUR und Gesamtbenchmark nicht verifiziert.",
+    "note": "Alle zwölf indexierten früheren Berichte geprüft, jeweils 1000 EUR Cash und keine dokumentierten Trades. 25.12. Abend fehlt. Keine neue Ausführung, kein Reset. Neue Strategie mit Testkäufen ab 5/10, nur bei ausreichendem Netto-CRV und belegtem Ausführungskurs."
+  }
+}
