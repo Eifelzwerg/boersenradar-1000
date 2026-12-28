@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T18:36:38+01:00",
-  "marketNote": "Xetra geschlossen; DAX-Schluss laut dts rund 26.455 Punkte (+0,6 %), exakte Kurszeit nicht ausgewiesen, daher bleibt die frühere Intraday-Messung mit Originalzeit und Status erhalten. US-Regelhandel und Krypto geöffnet; ältere Referenzkurse bleiben bei fehlender neuer eindeutiger Kurszeit erhalten. Keine Ausführungskurse. Keine neue bestätigte Warnschwelle im laufenden Handel.",
+  "checkedAt": "2026-12-28T19:36:38+01:00",
+  "marketNote": "Xetra geschlossen: WELT/EOD meldet DAX-Schluss 26.454,58 Punkte (+0,57 %), ohne exakte Kurszeit; bisherige zeitgestempelte Intraday-Messung bleibt erhalten. US-Regelhandel und Krypto geöffnet. BTC und ETH in EUR aktualisiert; widersprüchliche Prozentangaben nicht übernommen. S&P 500 verzögerte Messung aktualisiert. Andere Kurse mit Originalzeit und Status erhalten. Reuters meldet weiterhin schwächere US-Technologieaktien; keine neue eindeutig zeitgestempelte Warnschwelle. Keine Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 48457.87,
-      "currency": "USD",
-      "changePct": -1.61,
-      "changePeriod": "Tag laut Anbieter",
-      "asOf": "2026-12-28T11:02:43-05:00",
+      "value": 45528.88,
+      "currency": "EUR",
+      "changePct": null,
+      "changePeriod": "Nicht eindeutig belegt",
+      "asOf": "2026-12-28T17:43:17Z",
       "status": "open",
-      "source": "https://massive.com/quote",
-      "sourceName": "Massive"
+      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/?trk=article-ssr-frontend-pulse_little-text-block",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1436.99,
+      "value": 1449.71,
       "currency": "EUR",
-      "changePct": -3.37,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-28T11:08:00Z",
+      "changePct": null,
+      "changePeriod": "Nicht eindeutig belegt",
+      "asOf": "2026-12-28T17:27:49Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/fi/converter/ethereum/eur/",
-      "sourceName": "CoinMarketCap (Referenzkurs)"
+      "source": "https://finance-nimbus-production.finance.yahoo.com/quote/ETH-EUR/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "DAX",
@@ -46,14 +46,14 @@
       "symbol": "SPX",
       "name": "S&P 500",
       "kind": "index",
-      "value": 7392.2,
+      "value": 7392.34,
       "currency": "PTS",
       "changePct": -0.52,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T10:00:00-05:00",
+      "asOf": "2026-12-28T17:27:00+01:00",
       "status": "open",
-      "source": "https://www.insiderfinance.io/stock-market-today",
-      "sourceName": "InsiderFinance"
+      "source": "https://www.kapitalmarktexperten.de/maerkte/",
+      "sourceName": "Kapitalmarktexperten (verzögert)"
     },
     {
       "symbol": "IXIC",
