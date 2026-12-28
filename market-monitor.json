@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T01:36:37Z",
-  "marketNote": "Montag 02:36 MEZ: Europäische und US-Aktienbörsen vor regulärem Handelsbeginn; letzte Schlussreferenzen unverändert. BTC/ETH EUR-Aggregatkurse von CoinGecko über Eleven Level FX, Kurszeit 01:07 MEZ; keine Broker-Ausführungskurse. BTC-Wochenplus über 5 %, Tagesbewegung dagegen gering. Keine neue bestätigte regulatorische Eskalation gegenüber der bereits erfassten Chip-Meldung.",
+  "checkedAt": "2026-12-28T02:36:38Z",
+  "marketNote": "Montag vor regulärem europäischem und US-Aktienhandel. Letzte Schlussreferenzen unverändert. BTC/ETH: direkte Binance-EUR-Handelspaare über BitInfoCharts, verzögerte Referenzkurse, keine Broker-Ausführungskurse. Erste schwächere asiatische Aktien- und US-Futures-Reaktion auf bekannte Chip-Exportpläne; keine neue Warnschwelle belegt.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45906,
+      "value": 45773,
       "currency": "EUR",
       "changePct": null,
-      "changePeriod": "EUR-Prozentänderung nicht eindeutig belegt",
-      "asOf": "2026-12-28T00:07:00Z",
+      "changePeriod": "Keine Prozentänderung zum selben Kurszeitpunkt belegt",
+      "asOf": "2026-12-28T01:27:02Z",
       "status": "open",
-      "source": "https://11lvl.org/news/crypto/crypto-snapshot-2026-12-28/",
-      "sourceName": "Eleven Level FX / CoinGecko"
+      "source": "https://bitinfocharts.com/markets/binance/btc-eur-all.html",
+      "sourceName": "BitInfoCharts / Binance"
     },
     {
       "symbol": "ETH",
@@ -23,11 +23,11 @@
       "value": 1473,
       "currency": "EUR",
       "changePct": null,
-      "changePeriod": "EUR-Prozentänderung nicht eindeutig belegt",
-      "asOf": "2026-12-28T00:07:00Z",
+      "changePeriod": "Keine Prozentänderung zum selben Kurszeitpunkt belegt",
+      "asOf": "2026-12-28T01:33:02Z",
       "status": "open",
-      "source": "https://11lvl.org/news/crypto/crypto-snapshot-2026-12-28/",
-      "sourceName": "Eleven Level FX / CoinGecko"
+      "source": "https://bitinfocharts.com/markets/binance/eth-eur.html",
+      "sourceName": "BitInfoCharts / Binance"
     },
     {
       "symbol": "DAX",
@@ -90,6 +90,14 @@
       "source": "https://www.alertachart.com/news/2026-12-28-crypto-weekly-close-bitcoin-6-1-at-49-282-ethereum-2-4-95ef47",
       "sourceName": "AlertaChart / Binance",
       "level": "alert"
+    },
+    {
+      "title": "Asien und US-Futures reagieren auf bekannte Chip-Exportpläne",
+      "summary": "Reuters meldet im frühen Montagshandel einen Rückgang des KOSPI um über 1 %, der Nasdaq-Futures um 0,56 % und der S&P-Futures um 0,3 %. Erste Marktreaktion auf die bereits gemeldete Gesetzgebung, keine neue Eskalation; Futures sind keine Kassakurse.",
+      "publishedAt": "28.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+      "sourceName": "Reuters",
+      "level": "info"
     },
     {
       "title": "Bitcoin-Mining-Schwierigkeit sinkt erneut",
