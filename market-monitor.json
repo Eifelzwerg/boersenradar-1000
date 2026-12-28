@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T23:36:37+01:00",
-  "marketNote": "Xetra und regulärer US-Handel geschlossen, Krypto geöffnet. US-Indexschlussstände anhand Reuters und AP aktualisiert. Andere Kurse mangels neuer eindeutig zeitgestempelter und widerspruchsfreier Werte unverändert; deren Status bezeichnet die ursprüngliche Kursmessung, nicht die aktuelle Handelbarkeit. Keine Ausführungskurse. Keine neue Warnung aus geschlossenen Kursen.",
+  "checkedAt": "2026-12-29T00:36:39+01:00",
+  "marketNote": "Regulärer europäischer und US-Aktienhandel geschlossen; Krypto durchgehend geöffnet. BTC und ETH mit neuerem USD-Referenzstand, keine neueren eindeutig belegten EUR-Kurse gefunden. Nvidia jetzt EUR-Referenz der Börse Stuttgart, nicht direkt mit früherem USD-Kurs vergleichbar. Übrige Kurse mit ursprünglicher Messzeit und Status erhalten. Keine neuen eindeutig belegten außergewöhnlichen Ereignisse oder Warnschwellen; ältere Meldungen bleiben erhalten. Keine Live-Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45457.2,
-      "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Nicht eindeutig belegt",
-      "asOf": "2026-12-28T19:39:58Z",
+      "value": 48706,
+      "currency": "USD",
+      "changePct": -2.1,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-28T21:15:00Z",
       "status": "open",
-      "source": "https://finance-nimbus-production.finance.yahoo.com/quote/BTC-EUR/history/",
-      "sourceName": "Yahoo Finance"
+      "source": "https://altverdict.com/wrap/2026-12-29/",
+      "sourceName": "AltVerdict (öffentlicher Preisfeed, Referenzwert)"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1449.71,
-      "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Nicht eindeutig belegt",
-      "asOf": "2026-12-28T17:27:49Z",
+      "value": 1558,
+      "currency": "USD",
+      "changePct": -1.9,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-28T21:15:00Z",
       "status": "open",
-      "source": "https://finance-nimbus-production.finance.yahoo.com/quote/ETH-EUR/history/",
-      "sourceName": "Yahoo Finance"
+      "source": "https://altverdict.com/wrap/2026-12-29/",
+      "sourceName": "AltVerdict (öffentlicher Preisfeed, Referenzwert)"
     },
     {
       "symbol": "DAX",
@@ -70,16 +70,16 @@
     },
     {
       "symbol": "NVDA",
-      "name": "Nvidia",
+      "name": "Nvidia (Börse Stuttgart)",
       "kind": "stock",
-      "value": 140.53,
-      "currency": "USD",
-      "changePct": -0.92,
+      "value": 133.28,
+      "currency": "EUR",
+      "changePct": 0.94,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T19:08:00Z",
-      "status": "open",
-      "source": "https://nexqual.com/discover/movers",
-      "sourceName": "Nexqual (Datenstand, mögliche Verzögerung)"
+      "asOf": "2026-12-28T21:56:38+01:00",
+      "status": "closed",
+      "source": "https://de.marketscreener.com/kurs/aktie/NVIDIA-CORPORATION-57355629/kurse/57355630",
+      "sourceName": "MarketScreener / Börse Stuttgart"
     },
     {
       "symbol": "MRNA",
