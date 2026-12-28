@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T13:36:39+01:00",
-  "marketNote": "Xetra im regulären Handel, London feiertagsbedingt geschlossen. US-Regelhandel ab 15:30 MEZ; US-Kurse bleiben letzte Schlusskurse. BTC mit neuerer Referenzmessung; ETH und DAX mit unveränderten ursprünglichen Kurszeiten, da keine eindeutig neueren zeitgestempelten Kurse belegt. DAX laut n-tv mittags rund 26.330 Punkte (+0,1 %), genaue Kurszeit fehlt. US-Futures laut Reuters um 06:41 EST schwächer (S&P 500 −0,55 %, Nasdaq 100 −1,01 %); keine regulären Indexkurse. Keine neue eindeutig belegte Warnschwellenüberschreitung. Keine garantierten Ausführungskurse.",
+  "checkedAt": "2026-12-28T14:36:38+01:00",
+  "marketNote": "Xetra im regulären Handel, London feiertagsbedingt geschlossen. US-Regelhandel ab 15:30 MEZ; US-Kurse bleiben letzte Schlusskurse. BTC und DAX mit neueren zeitgestempelten Referenzkursen; ETH unverändert mit ursprünglicher Kurszeit. US-Halbleiterwerte laut n-tv um 13:28 MEZ weiterhin vorbörslich schwächer; genaue Kurszeiten fehlen, daher keine neue bestätigte Warnschwelle. Keine garantierten Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45223.0345,
+      "value": 45032.6397,
       "currency": "EUR",
-      "changePct": -2.39,
+      "changePct": -2.8,
       "changePeriod": "Zum Vortagesschluss",
-      "asOf": "2026-12-28T12:23:11+01:00",
+      "asOf": "2026-12-28T12:55:11+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
       "sourceName": "Tagesschau (Referenzkurs, ggf. verzögert)"
@@ -33,14 +33,14 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26377.9,
+      "value": 26351.58,
       "currency": "PTS",
-      "changePct": 0.27,
+      "changePct": 0.17,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T10:29:04+01:00",
+      "asOf": "2026-12-28T14:03:09+01:00",
       "status": "open",
-      "source": "https://boerse.vr-profibroker.de/marktinfos/nachrichten.htn?id=51383580&kat=markt&rzbk=0120&rzid=XC&u=8171760",
-      "sourceName": "Berliner Volksbank / Xetra (verzögert)"
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse//",
+      "sourceName": "Tagesschau / Xetra (ggf. verzögert)"
     },
     {
       "symbol": "SPX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Lufthansa: Kabinenpersonal lehnt Tarifpaket ab",
+      "summary": "Laut n-tv scheiterte die Urabstimmung der Gewerkschaft Ufo mit nur 33,78 % Zustimmung. Die vereinbarte Regelung für rund 20.000 Beschäftigte kann nicht wie geplant in Kraft treten. Weitere Verhandlungen und finanzielle Folgen offen; keine zeitgestempelte Kursreaktion belegt.",
+      "publishedAt": "28.12.2026, 13:55 MEZ",
+      "source": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Montag-28-Dezember-2026-id31682548.html",
+      "sourceName": "n-tv / Ufo / Lufthansa",
+      "level": "info"
+    },
     {
       "title": "US-Vorbörse: Halbleiterwerte unter Druck",
       "summary": "Reuters meldet vorbörslich Nvidia und Intel jeweils −2,7 %, Micron −3,3 %; genaue Aktienkurszeiten fehlen. Um 06:41 EST Dow-Futures −0,39 %, S&P-500-Futures −0,55 %, Nasdaq-100-Futures −1,01 %. Bekannte Exportkontroll- und geopolitische Risiken, keine neue bestätigte Warnschwelle.",
