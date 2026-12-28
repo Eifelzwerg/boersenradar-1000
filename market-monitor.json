@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T07:36:41Z",
-  "marketNote": "Montag vor dem regulären Xetra- und US-Handel; London feiertagsbedingt geschlossen. Reuters bestätigt DAX-Schluss 26.305,62 am 23.12.; vorbörsliche Indikationen sind keine Indexkurse. Neu recherchierte Kryptoreferenzen ohne eindeutig neuere Kursmesszeit; bisherige EUR-Kurse mit Originalzeit bleiben erhalten. Keine neue bestätigte Warnschwelle bei den beobachteten Anlagen. Kurse möglicherweise verzögert.",
+  "checkedAt": "2026-12-28T08:36:39Z",
+  "marketNote": "Xetra und kontinentaleuropäische Börsen im regulären Handel, London feiertagsbedingt geschlossen; US-Regelhandel ab 15:30 MEZ. DAX und US-Werte weiterhin letzte belegte Schlusskurse, keine Live-Ausführungskurse. Krypto durchgehend; Referenzkurse können verzögert sein. Keine neue bestätigte Warnschwelle.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45203,
+      "value": 45169.5128,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-28T05:30:02Z",
+      "changePct": -2.51,
+      "changePeriod": "Zum Vortagesschluss",
+      "asOf": "2026-12-28T07:53:11+01:00",
       "status": "open",
-      "source": "https://bitinfocharts.com/markets/binance/btc-eur-all.html",
-      "sourceName": "BitInfoCharts / Binance (letzter Handel)"
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
+      "sourceName": "Tagesschau / Infront / Crypto Finance (verzögert)"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1457.45,
+      "value": 1455,
       "currency": "EUR",
-      "changePct": -0.91,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-28T05:25:46Z",
+      "changePct": null,
+      "changePeriod": "Nicht belegt",
+      "asOf": "2026-12-28T08:06:02Z",
       "status": "open",
-      "source": "https://www.coinglass.com/convert/eth-to-eur",
-      "sourceName": "CoinGlass (Referenzkurs)"
+      "source": "https://bitinfocharts.com/de/markets/binance/eth-eur.html",
+      "sourceName": "BitInfoCharts / Binance (letzter Handel; Geld/Brief abweichend)"
     },
     {
       "symbol": "DAX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Europas Technologieaktien schwächer; Prysmian plant Glasfaser-Zukauf",
+      "summary": "Reuters meldet STOXX 600 bei 659,18 Punkten (+0,09 %) um 08:19 GMT, Technologiebranche −0,6 %, ASML −1,7 %. Prysmian kündigt Erwerb des Glasfasergeschäfts von TKH für einen Unternehmenswert von 225 Mio. EUR an; Abschluss im ersten Halbjahr 2027 erwartet, Aktie −0,2 %. Keine neue Warnschwelle belegt.",
+      "publishedAt": "28.12.2026 (Berichtsuhrzeit nicht belegt; Indexkurs 08:19 GMT)",
+      "source": "https://www.reuters.com/markets/europe/european-shares-muted-energy-gains-offset-tech-losses-2026-12-28/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
     {
       "title": "DAX vor Wiedereröffnung leicht höher erwartet",
       "summary": "Reuters und dpa-AFX berichten über positive vorbörsliche Indikationen trotz bekannter Chip-Exportbelastungen. London bleibt geschlossen; geringe Liquidität kann Ausschläge verstärken. Keine neue reguläre Indexbewegung belegt.",
