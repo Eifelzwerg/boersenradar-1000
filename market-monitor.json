@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T14:36:38+01:00",
-  "marketNote": "Xetra im regulären Handel, London feiertagsbedingt geschlossen. US-Regelhandel ab 15:30 MEZ; US-Kurse bleiben letzte Schlusskurse. BTC und DAX mit neueren zeitgestempelten Referenzkursen; ETH unverändert mit ursprünglicher Kurszeit. US-Halbleiterwerte laut n-tv um 13:28 MEZ weiterhin vorbörslich schwächer; genaue Kurszeiten fehlen, daher keine neue bestätigte Warnschwelle. Keine garantierten Ausführungskurse.",
+  "checkedAt": "2026-12-28T15:36:40+01:00",
+  "marketNote": "Xetra und US-Regelhandel geöffnet (USA seit 15:30 MEZ), London feiertagsbedingt geschlossen. Für US-Werte liegen noch keine verifizierten regulären Kurse nach Eröffnung vor; angezeigte Werte bleiben historische Schlusskurse mit ursprünglichem Status. BTC aktualisiert, übrige Kurse mangels neuer eindeutig zeitgestempelter Daten unverändert. Reuters bestätigt bekannte Vorbörsenrisiken; keine neue belastbare Warnschwelle. Referenzkurse ggf. verzögert, keine Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45032.6397,
+      "value": 45426.3277,
       "currency": "EUR",
-      "changePct": -2.8,
+      "changePct": -1.95,
       "changePeriod": "Zum Vortagesschluss",
-      "asOf": "2026-12-28T12:55:11+01:00",
+      "asOf": "2026-12-28T14:28:43+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
-      "sourceName": "Tagesschau (Referenzkurs, ggf. verzögert)"
+      "sourceName": "Tagesschau / Infront (Referenzkurs, ggf. verzögert)"
     },
     {
       "symbol": "ETH",
