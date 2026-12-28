@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T21:36:38+01:00",
-  "marketNote": "Xetra geschlossen, US-Regelhandel und Krypto geöffnet. DAX-Schlussstand und BTC aktualisiert; Nvidia mit neuem Anbieter-Datenstand (keine individuelle Tickzeit). BTC-Prozentbasis widersprüchlich. ETH und US-Indizes mangels neuer eindeutig zeitgestempelter Werte unverändert. Reuters berichtet über Gewinne bei Seltene-Erden-Aktien; keine bestätigten chinesischen Gegenmaßnahmen. Keine Ausführungskurse.",
+  "checkedAt": "2026-12-28T23:36:37+01:00",
+  "marketNote": "Xetra und regulärer US-Handel geschlossen, Krypto geöffnet. US-Indexschlussstände anhand Reuters und AP aktualisiert. Andere Kurse mangels neuer eindeutig zeitgestempelter und widerspruchsfreier Werte unverändert; deren Status bezeichnet die ursprüngliche Kursmessung, nicht die aktuelle Handelbarkeit. Keine Ausführungskurse. Keine neue Warnung aus geschlossenen Kursen.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -46,27 +46,27 @@
       "symbol": "SPX",
       "name": "S&P 500",
       "kind": "index",
-      "value": 7392.34,
+      "value": 7418.97,
       "currency": "PTS",
-      "changePct": -0.52,
+      "changePct": -0.16,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T17:27:00+01:00",
-      "status": "open",
-      "source": "https://www.kapitalmarktexperten.de/maerkte/",
-      "sourceName": "Kapitalmarktexperten (verzögert)"
+      "asOf": "2026-12-28T16:00:00-05:00",
+      "status": "closed",
+      "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "sourceName": "Reuters / AP (Schlussstand)"
     },
     {
       "symbol": "IXIC",
       "name": "Nasdaq Composite",
       "kind": "index",
-      "value": 24971.31,
+      "value": 25090.63,
       "currency": "PTS",
-      "changePct": -0.86,
+      "changePct": -0.38,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T10:00:00-05:00",
-      "status": "open",
-      "source": "https://www.insiderfinance.io/stock-market-today",
-      "sourceName": "InsiderFinance"
+      "asOf": "2026-12-28T16:00:00-05:00",
+      "status": "closed",
+      "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "sourceName": "Reuters / AP (Schlussstand)"
     },
     {
       "symbol": "NVDA",
@@ -129,9 +129,9 @@
       "level": "info"
     },
     {
-      "title": "Wall Street eröffnet schwächer",
-      "summary": "Reuters meldet zur regulären Eröffnung S&P 500 −0,48 % auf 7.395 Punkte und Nasdaq Composite −0,62 % auf 25.031,822 Punkte. Bekannte Chip-Export- und geopolitische Risiken.",
-      "publishedAt": "28.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Eröffnung 09:30 EST)",
+      "title": "Wall Street schließt leicht schwächer",
+      "summary": "Reuters meldet zum regulären Schluss S&P 500 −0,16 % und Nasdaq Composite −0,38 %. Halbleiter erholten sich von frühen Verlusten; Krypto-Aktien blieben schwach. Bekannte geopolitische und Chip-Export-Risiken. Keine neue Warnung aus Schlusskursen.",
+      "publishedAt": "28.12.2026 (Aktualisierungsuhrzeit nicht belegt; Börsenschluss 16:00 EST)",
       "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
       "sourceName": "Reuters",
       "level": "info"
