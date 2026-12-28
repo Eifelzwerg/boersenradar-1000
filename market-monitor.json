@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T19:36:38+01:00",
-  "marketNote": "Xetra geschlossen: WELT/EOD meldet DAX-Schluss 26.454,58 Punkte (+0,57 %), ohne exakte Kurszeit; bisherige zeitgestempelte Intraday-Messung bleibt erhalten. US-Regelhandel und Krypto geöffnet. BTC und ETH in EUR aktualisiert; widersprüchliche Prozentangaben nicht übernommen. S&P 500 verzögerte Messung aktualisiert. Andere Kurse mit Originalzeit und Status erhalten. Reuters meldet weiterhin schwächere US-Technologieaktien; keine neue eindeutig zeitgestempelte Warnschwelle. Keine Ausführungskurse.",
+  "checkedAt": "2026-12-28T20:36:38+01:00",
+  "marketNote": "Xetra geschlossen, US-Regelhandel und Krypto geöffnet. BTC-EUR aktualisiert (Yahoo, 19:40:23 MEZ); Prozentbasis widersprüchlich, daher null. ETH und Aktien/Indizes mangels neuer eindeutig zeitgestempelter Werte mit ursprünglicher Kurszeit und Status erhalten. Reuters meldet weiterhin schwächere US-Technologieaktien; keine neue eindeutig belegte Warnschwelle. Mt. Gox-Transfer vom Morgen ergänzt, kein Verkauf bestätigt. Keine Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45528.88,
+      "value": 45426.77,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Nicht eindeutig belegt",
-      "asOf": "2026-12-28T17:43:17Z",
+      "asOf": "2026-12-28T18:40:23Z",
       "status": "open",
-      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/?trk=article-ssr-frontend-pulse_little-text-block",
+      "source": "https://finance-nimbus-production.finance.yahoo.com/quote/BTC-EUR/history/",
       "sourceName": "Yahoo Finance"
     },
     {
@@ -158,6 +158,14 @@
       "publishedAt": "28.12.2026, 06:25 GMT",
       "source": "https://uk.marketscreener.com/news/dax-seen-opening-higher-trade-and-geopolitics-in-focus-ce7959dbdf89fe21",
       "sourceName": "Reuters / MarketScreener",
+      "level": "info"
+    },
+    {
+      "title": "Mt. Gox zugeordnete Wallets bewegen 34.358 Bitcoin",
+      "summary": "The Block und CoinDesk berichten anhand von Arkham-Daten über Transfers im Gegenwert von rund 1,66 Mrd. USD. Empfänger und Zweck sind nicht bestätigt; kein Verkauf belegt. Meldung vom Morgen, neu im Monitor, keine neue Kurswarnung.",
+      "publishedAt": "28.12.2026, 02:01 EST",
+      "source": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+      "sourceName": "The Block / Arkham",
       "level": "info"
     },
     {
@@ -326,14 +334,6 @@
       "publishedAt": "24.12.2026, 07:00 London (GMT)",
       "source": "https://www.lse.co.uk/rns/IMB/response-to-statement-and-pusu-extension-68pv7ynhqgae46g.html",
       "sourceName": "Imperial Brands / RNS",
-      "level": "info"
-    },
-    {
-      "title": "Fed-Protokoll am Mittwoch im Fokus",
-      "summary": "Reuters berichtet über unterschiedliche Zinserwartungen nach der Dezember-Sitzung. Das kommende Protokoll kann Hinweise auf den Zinspfad 2027 liefern; keine neue Zinsentscheidung.",
-      "publishedAt": "24.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
-      "sourceName": "Reuters",
       "level": "info"
     }
   ]
