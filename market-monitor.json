@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-27T23:36:37Z",
-  "marketNote": "Montag 00:36 MEZ: Europäische und US-Aktienbörsen noch geschlossen; letzte Schlussreferenzen unverändert. Neuere BTC- und ETH-EUR-Referenzen mit belegten Kurszeiten, keine Broker-Ausführungskurse. Keine neue bestätigte außergewöhnliche Meldung oder Schwellenüberschreitung; bisherige Warnungen bleiben historisch erhalten.",
+  "checkedAt": "2026-12-28T00:36:38Z",
+  "marketNote": "Montag 01:36 MEZ: Europäische und US-Aktienbörsen noch geschlossen; bisherige Schlussreferenzen unverändert. Neuere belegte BTC- und ETH-EUR-Transaktionsreferenzen von Kraken über BitInfoCharts; keine Broker-Ausführungskurse. Prozentänderungen für diese Kurszeitpunkte nicht belegt. Keine neue bestätigte außergewöhnliche Meldung oder Schwellenüberschreitung in den recherchierten Quellen; historische Meldungen bleiben erhalten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46274,
+      "value": 45990,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-27T22:50:02Z",
+      "asOf": "2026-12-27T23:40:01Z",
       "status": "open",
-      "source": "https://bitinfocharts.com/de/markets/kraken/btc-eur-1m.html",
-      "sourceName": "BitInfoCharts / Kraken"
+      "source": "https://bitinfocharts.com/markets/kraken/btc-eur-all.html",
+      "sourceName": "BitInfoCharts / Kraken (letzter Trade)"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1471.61,
+      "value": 1488,
       "currency": "EUR",
-      "changePct": -0.06,
-      "changePeriod": "24 Stunden laut Anbieter",
-      "asOf": "2026-12-27T23:26:00Z",
+      "changePct": null,
+      "changePeriod": "Nicht belegt",
+      "asOf": "2026-12-27T23:55:01Z",
       "status": "open",
-      "source": "https://cryptoticker.io/en/price/ethereum/",
-      "sourceName": "CryptoTicker (EUR-Referenz)"
+      "source": "https://bitinfocharts.com/markets/kraken/eth-eur.html",
+      "sourceName": "BitInfoCharts / Kraken (letzter Trade)"
     },
     {
       "symbol": "DAX",
