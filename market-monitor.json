@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T15:36:40+01:00",
-  "marketNote": "Xetra und US-Regelhandel geöffnet (USA seit 15:30 MEZ), London feiertagsbedingt geschlossen. Für US-Werte liegen noch keine verifizierten regulären Kurse nach Eröffnung vor; angezeigte Werte bleiben historische Schlusskurse mit ursprünglichem Status. BTC aktualisiert, übrige Kurse mangels neuer eindeutig zeitgestempelter Daten unverändert. Reuters bestätigt bekannte Vorbörsenrisiken; keine neue belastbare Warnschwelle. Referenzkurse ggf. verzögert, keine Ausführungskurse.",
+  "checkedAt": "2026-12-28T16:36:38+01:00",
+  "marketNote": "Xetra und US-Regelhandel geöffnet, London feiertagsbedingt geschlossen. US-Indizes mit belegten Eröffnungskursen, Nvidia mit späterem regulärem Kurs. BTC aktualisiert; ETH und DAX mangels neuer eindeutig zeitgestempelter Werte unverändert. Moderna mit neuer Warnschwellenüberschreitung; Ursache offen. Referenzkurse ggf. verzögert, keine Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45426.3277,
+      "value": 45511.88,
       "currency": "EUR",
-      "changePct": -1.95,
+      "changePct": -1.77,
       "changePeriod": "Zum Vortagesschluss",
-      "asOf": "2026-12-28T14:28:43+01:00",
+      "asOf": "2026-12-28T14:59:43+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
-      "sourceName": "Tagesschau / Infront (Referenzkurs, ggf. verzögert)"
+      "sourceName": "Tagesschau / Infront"
     },
     {
       "symbol": "ETH",
@@ -46,43 +46,64 @@
       "symbol": "SPX",
       "name": "S&P 500",
       "kind": "index",
-      "value": 7430.93,
+      "value": 7395,
       "currency": "PTS",
-      "changePct": 0.7,
-      "changePeriod": "Handelstag",
-      "asOf": "2026-12-24T13:00:00-05:00",
-      "status": "closed",
-      "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
-      "sourceName": "Associated Press"
+      "changePct": -0.48,
+      "changePeriod": "Handelstag (Eröffnung)",
+      "asOf": "2026-12-28T09:30:00-05:00",
+      "status": "open",
+      "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "sourceName": "Reuters"
     },
     {
       "symbol": "IXIC",
       "name": "Nasdaq Composite",
       "kind": "index",
-      "value": 25187.15,
+      "value": 25031.822,
       "currency": "PTS",
-      "changePct": 0.6,
-      "changePeriod": "Handelstag",
-      "asOf": "2026-12-24T13:00:00-05:00",
-      "status": "closed",
-      "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
-      "sourceName": "Associated Press"
+      "changePct": -0.62,
+      "changePeriod": "Handelstag (Eröffnung)",
+      "asOf": "2026-12-28T09:30:00-05:00",
+      "status": "open",
+      "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "sourceName": "Reuters"
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia",
       "kind": "stock",
-      "value": 141.83,
+      "value": 139.07,
       "currency": "USD",
-      "changePct": 0.72,
+      "changePct": -1.95,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-24T13:00:00-05:00",
-      "status": "closed",
-      "source": "https://finance.yahoo.com/quote/NVDA/history/",
-      "sourceName": "Yahoo Finance"
+      "asOf": "2026-12-28T09:57:00-05:00",
+      "status": "open",
+      "source": "https://stockanalysis.com/stocks/nvda/history/?end=2026-11-24&period=daily&start=2026-10-01",
+      "sourceName": "Stock Analysis / Nasdaq"
+    },
+    {
+      "symbol": "MRNA",
+      "name": "Moderna",
+      "kind": "stock",
+      "value": 237.09,
+      "currency": "USD",
+      "changePct": -5.49,
+      "changePeriod": "Handelstag",
+      "asOf": "2026-12-28T09:37:40-05:00",
+      "status": "open",
+      "source": "https://finance.yahoo.com/quote/MRNA/history/?p=MRNA",
+      "sourceName": "Yahoo Finance / Nasdaq"
     }
   ],
   "news": [
+    {
+      "title": "Moderna fällt im regulären US-Handel um 5,49 %",
+      "summary": "Yahoo Finance weist 237,09 USD um 09:37:40 EST aus, gegenüber 250,86 USD am vorherigen Schluss. Ursache nicht eindeutig belegt. Beobachtung, kein Handelssignal.",
+      "publishedAt": "28.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Kurszeit 09:37:40 EST)",
+      "source": "https://finance.yahoo.com/quote/MRNA/history/?p=MRNA",
+      "sourceName": "Yahoo Finance / Nasdaq",
+      "level": "alert"
+    },
     {
       "title": "Lufthansa: Kabinenpersonal lehnt Tarifpaket ab",
       "summary": "Laut n-tv scheiterte die Urabstimmung der Gewerkschaft Ufo mit nur 33,78 % Zustimmung. Die vereinbarte Regelung für rund 20.000 Beschäftigte kann nicht wie geplant in Kraft treten. Weitere Verhandlungen und finanzielle Folgen offen; keine zeitgestempelte Kursreaktion belegt.",
@@ -92,9 +113,9 @@
       "level": "info"
     },
     {
-      "title": "US-Vorbörse: Halbleiterwerte unter Druck",
-      "summary": "Reuters meldet vorbörslich Nvidia und Intel jeweils −2,7 %, Micron −3,3 %; genaue Aktienkurszeiten fehlen. Um 06:41 EST Dow-Futures −0,39 %, S&P-500-Futures −0,55 %, Nasdaq-100-Futures −1,01 %. Bekannte Exportkontroll- und geopolitische Risiken, keine neue bestätigte Warnschwelle.",
-      "publishedAt": "28.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Futures-Kurszeit 06:41 EST)",
+      "title": "Wall Street eröffnet schwächer",
+      "summary": "Reuters meldet zur regulären Eröffnung S&P 500 −0,48 % auf 7.395 Punkte und Nasdaq Composite −0,62 % auf 25.031,822 Punkte. Bekannte Chip-Export- und geopolitische Risiken.",
+      "publishedAt": "28.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Eröffnung 09:30 EST)",
       "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
       "sourceName": "Reuters",
       "level": "info"
