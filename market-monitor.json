@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T00:36:38Z",
-  "marketNote": "Montag 01:36 MEZ: Europäische und US-Aktienbörsen noch geschlossen; bisherige Schlussreferenzen unverändert. Neuere belegte BTC- und ETH-EUR-Transaktionsreferenzen von Kraken über BitInfoCharts; keine Broker-Ausführungskurse. Prozentänderungen für diese Kurszeitpunkte nicht belegt. Keine neue bestätigte außergewöhnliche Meldung oder Schwellenüberschreitung in den recherchierten Quellen; historische Meldungen bleiben erhalten.",
+  "checkedAt": "2026-12-28T01:36:37Z",
+  "marketNote": "Montag 02:36 MEZ: Europäische und US-Aktienbörsen vor regulärem Handelsbeginn; letzte Schlussreferenzen unverändert. BTC/ETH EUR-Aggregatkurse von CoinGecko über Eleven Level FX, Kurszeit 01:07 MEZ; keine Broker-Ausführungskurse. BTC-Wochenplus über 5 %, Tagesbewegung dagegen gering. Keine neue bestätigte regulatorische Eskalation gegenüber der bereits erfassten Chip-Meldung.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45990,
+      "value": 45906,
       "currency": "EUR",
       "changePct": null,
-      "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-27T23:40:01Z",
+      "changePeriod": "EUR-Prozentänderung nicht eindeutig belegt",
+      "asOf": "2026-12-28T00:07:00Z",
       "status": "open",
-      "source": "https://bitinfocharts.com/markets/kraken/btc-eur-all.html",
-      "sourceName": "BitInfoCharts / Kraken (letzter Trade)"
+      "source": "https://11lvl.org/news/crypto/crypto-snapshot-2026-12-28/",
+      "sourceName": "Eleven Level FX / CoinGecko"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1488,
+      "value": 1473,
       "currency": "EUR",
       "changePct": null,
-      "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-27T23:55:01Z",
+      "changePeriod": "EUR-Prozentänderung nicht eindeutig belegt",
+      "asOf": "2026-12-28T00:07:00Z",
       "status": "open",
-      "source": "https://bitinfocharts.com/markets/kraken/eth-eur.html",
-      "sourceName": "BitInfoCharts / Kraken (letzter Trade)"
+      "source": "https://11lvl.org/news/crypto/crypto-snapshot-2026-12-28/",
+      "sourceName": "Eleven Level FX / CoinGecko"
     },
     {
       "symbol": "DAX",
@@ -83,6 +83,22 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin: Wochenanstieg über 5 Prozent",
+      "summary": "AlertaChart meldet anhand Binance-Daten einen Wochenabschluss von 49.282 USD (+6,1 % gegenüber Vorwoche); die 24-Stunden-Bewegung lag zum Berichtszeitpunkt bei −0,2 %. Wochenbewegung, kein neuer Kurssprung im Stundenhandel.",
+      "publishedAt": "28.12.2026, 00:25 UTC",
+      "source": "https://www.alertachart.com/news/2026-12-28-crypto-weekly-close-bitcoin-6-1-at-49-282-ethereum-2-4-95ef47",
+      "sourceName": "AlertaChart / Binance",
+      "level": "alert"
+    },
+    {
+      "title": "Bitcoin-Mining-Schwierigkeit sinkt erneut",
+      "summary": "Die automatische Anpassung am Block 981792 senkte die Mining-Schwierigkeit um 5,94 %. Das deutet auf Druck bei Minern hin, erleichtert aber den verbleibenden Betreibern die Produktion. Keine entsprechende BTC-Kursbewegung belegt.",
+      "publishedAt": "27.12.2026, 16:20 EST",
+      "source": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+      "sourceName": "The Block / Mempool",
+      "level": "info"
+    },
     {
       "title": "Trump will Chip-Exportkontrollgesetz ohne Unterschrift in Kraft treten lassen",
       "summary": "Reuters meldet am Sonntag, dass Trump das Export Controls Modernization Act of 2026 ohne seine Unterschrift Gesetz werden lassen will. Die Regelung soll Kontrollen fortgeschrittener Chips und Produktionsausrüstung verschärfen. Noch keine bestätigte Inkraftsetzung oder reguläre Aktienkursreaktion; insbesondere Nvidia beobachten.",
