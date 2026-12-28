@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T17:36:38+01:00",
-  "marketNote": "Xetra-Regelhandel inzwischen beendet; DAX-Wert ist eine ältere Intraday-Messung, kein Schlusskurs. US-Regelhandel und Krypto geöffnet, London feiertagsbedingt geschlossen. BTC nun in USD mit neuerer belegter Kurszeit; ETH und Moderna unverändert mit ursprünglicher Kurszeit und Status. US-Aktienkurse teilweise 15 Minuten verzögert. Keine neue eindeutig zeitgestempelte Warnschwellenüberschreitung belegt. Keine Ausführungskurse.",
+  "checkedAt": "2026-12-28T18:36:38+01:00",
+  "marketNote": "Xetra geschlossen; DAX-Schluss laut dts rund 26.455 Punkte (+0,6 %), exakte Kurszeit nicht ausgewiesen, daher bleibt die frühere Intraday-Messung mit Originalzeit und Status erhalten. US-Regelhandel und Krypto geöffnet; ältere Referenzkurse bleiben bei fehlender neuer eindeutiger Kurszeit erhalten. Keine Ausführungskurse. Keine neue bestätigte Warnschwelle im laufenden Handel.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -72,14 +72,14 @@
       "symbol": "NVDA",
       "name": "Nvidia",
       "kind": "stock",
-      "value": 139.48,
+      "value": 139.925,
       "currency": "USD",
-      "changePct": -1.66,
+      "changePct": -1.34,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T10:47:43-05:00",
+      "asOf": "2026-12-28T11:13:00-05:00",
       "status": "open",
-      "source": "https://massive.com/quote",
-      "sourceName": "Massive (15 Min. verzögert)"
+      "source": "https://www.schwab.wallst.com/schwab/Prospect/research/stocks/news.asp?YYY101_z5K6INmijHnPw1uFe+r9iDVblSs+1ScDR%2FvtsnuwYSEHZLaa7Pn+6Jp0RY%2FHQhIB36Anr8Kq26fnJUxrSX4Ksu5OwL2O%2FCnvFRb0adwnNJs=&symbol=NVDA&type=all",
+      "sourceName": "Schwab / Nasdaq (Referenzkurs, mögliche Verzögerung)"
     },
     {
       "symbol": "MRNA",
@@ -96,6 +96,14 @@
     }
   ],
   "news": [
+    {
+      "title": "DAX beendet Handelstag mit moderatem Plus",
+      "summary": "dts meldet zum Xetra-Schluss rund 26.455 Punkte (+0,6 % zum vorherigen Handelstag). Exakte Kurszeit nicht ausgewiesen; kein neuer zeitgestempelter Indexwert übernommen.",
+      "publishedAt": "28.12.2026, 17:51 MEZ",
+      "source": "https://www.foerde.news/news/dax-legt-zu-sorge-vor-geopolitischer-eskalation-1798474227712.html",
+      "sourceName": "dts / Förde.news",
+      "level": "info"
+    },
     {
       "title": "Moderna fällt im regulären US-Handel um 5,49 %",
       "summary": "Yahoo Finance weist 237,09 USD um 09:37:40 EST aus, gegenüber 250,86 USD am vorherigen Schluss. Ursache nicht eindeutig belegt. Beobachtung, kein Handelssignal.",
@@ -326,14 +334,6 @@
       "publishedAt": "24.12.2026 (Uhrzeit nicht belegt)",
       "source": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
       "sourceName": "Reuters",
-      "level": "info"
-    },
-    {
-      "title": "DAX: letzter Schluss vor Weihnachten",
-      "summary": "Der deutsche Leitindex ging am 23.12. mit einem Plus von 1,4 % in die Feiertagspause. Die geringe Liquidität vor Jahresende kann Kursbewegungen verstärken.",
-      "publishedAt": "23.12.2026, 17:52 MEZ",
-      "source": "https://www.finanzen.net/nachricht/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-16131509",
-      "sourceName": "Dow Jones / finanzen.net",
       "level": "info"
     }
   ]
