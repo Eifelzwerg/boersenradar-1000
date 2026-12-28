@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "2026-12-28-0730",
+  "date": "2026-12-28T07:25:41+01:00",
+  "title": "Morgenlage",
+  "body": "Tag 5/90. Asien schwach nach erneuter Bestätigung der geplanten US-Chip-Exportbeschränkungen. CoinDesk, 28.12. 05:04 MEZ, meldet BTC knapp unter 48.500 USD, rund 2% schwächer, MSCI Asien-Pazifik -0,5%, Kospi -1%, S&P-500-Futures -0,3%, Nasdaq-100-Futures -0,6%; exakte Messzeiten fehlen, Futures keine Kassakurse. https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs Dow Jones, 06:26 MEZ, bestätigt schwache asiatische Aktien: https://uk.marketscreener.com/news/asian-stocks-fall-as-u-s-chip-export-curbs-loom-update-ce7959dbdc81ff2d. KuCoin Datenstand 28.12. 01:00 MEZ: BTC 49.291 USD, ETH 1.578,22 USD; Bericht nennt rund 40% geringeres BTC/ETH-Handelsvolumen am Sonntag gegenüber Vortag, Veröffentlichungszeitzone nicht angegeben. https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026. Xetra regulär ab 09:00 MEZ, USA ab 15:30 MEZ, London heute Feiertag: https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-24-december-2026. Keine verifizierten Brokerkurse oder neuen positiven Einstiegskatalysatoren; keine Ausführung. Fed-Protokoll Mittwoch als Zinsrisiko. Keine Primärbestätigung des Gesetzestextes oder neuer Unternehmensmeldungen in diesem Lauf. Keine Finanzberatung.",
+  "signals": [
+    {
+      "id": "btc",
+      "name": "Bitcoin",
+      "status": "Warnung – kein Einstieg",
+      "score": 3,
+      "note": "CoinDesk 28.12. 05:04 MEZ: knapp unter 48.500 USD, rund 2% schwächer; genaue Kurszeit nicht genannt. Alte Zone nur historische Beobachtung, nicht aktiv. Dünne Liquidität, fallende Kurse, kein bestätigter Brokerkurs; Gegenargument mögliche Erholung. Kein Einstieg, Einsatz 0 EUR.",
+      "entry": "47.000–47.500 USD",
+      "target": "52.000 USD",
+      "stop": "44.500 USD",
+      "source": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+    },
+    {
+      "id": "nvda",
+      "name": "Nvidia",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "Neue asiatische Marktreaktion auf bereits bekannte US-Chip-Exportbeschränkungen. Dow Jones 06:26 MEZ; mögliche Umsatzrisiken, teilweise eingepreist; keine reguläre US-Kursreaktion oder Brokerkurs. Kein Einstieg, keine Shorts.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://uk.marketscreener.com/news/asian-stocks-fall-as-u-s-chip-export-curbs-loom-update-ce7959dbdc81ff2d"
+    },
+    {
+      "id": "ondo",
+      "name": "ONDO",
+      "status": "Kein Einstieg",
+      "score": 4,
+      "note": "Wirtschaftlicher Nutzen des Tokens und Handelbarkeit nicht bestätigt. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "hood",
+      "name": "Robinhood",
+      "status": "Verworfen",
+      "score": 3,
+      "note": "Kein klarer kurzfristiger Katalysator; keine Ausführung. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "coin",
+      "name": "Coinbase",
+      "status": "Warnung – kein Einstieg",
+      "score": 2,
+      "note": "Coinbase bestätigt Verlust eigener Mittel durch Softwarefehler; externe Schätzungen 80–86 Mio. USD, nicht bestätigt. Fehler laut Firma behoben, Kundenmittel unberührt. Keine Aktienreaktion wegen Feiertag/Wochenende. Kurslückenrisiko. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million (25.12. 15:30 MEZ aktualisiert)"
+    },
+    {
+      "id": "mstr",
+      "name": "Strategy",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "Bitcoin-Abhängigkeit, Finanzierungs- und Verwässerungsrisiken. Keine neue virtuelle Ausführung; die frühere Entscheidung bleibt bestehen. Historische Einschätzung, heute kein neuer belegter Einstieg. Abendprüfung: keine dokumentierte Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "Morgenbericht 25.12.2026 07:31 MEZ; Entscheidung unverändert. Keine erneute unabhängige Quellenprüfung."
+    },
+    {
+      "id": "eth",
+      "name": "Ethereum",
+      "status": "Warnung – kein Einstieg",
+      "score": 3,
+      "note": "KuCoin Datenstand 01:00 MEZ: 1.578,22 USD; CoinDesk 05:04 MEZ meldet später Schwäche bei Altcoins, keine genaue ETH-Kurszeit. Kein Einstieg.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026 ; https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+    },
+    {
+      "id": "zec",
+      "name": "Zcash",
+      "status": "Kein Einstieg",
+      "score": 3,
+      "note": "The Block meldet 20,5 Mio. USD Wochenzufluss in Zcash-ETF, veröffentlicht 27.12. 19:59 MEZ. Positiver Nachfragehinweis, aber keine verifizierte Broker-Handelbarkeit oder Ausführungszone, Rückschlagsrisiko. Kein Einstieg. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+    },
+    {
+      "id": "imb",
+      "name": "Imperial Brands",
+      "status": "Beobachten – kein Einstieg",
+      "score": 5,
+      "note": "Bedingter Vorschlag 40 GBP je Aktie, 30,2 Mrd. GBP; Vorstand grundsätzlich offen, keine verbindliche Offerte. Reuters meldet +4,9% am 24.12.; genaue Kurszeit und handelbarer EUR-Kurs fehlen. Scheitern und eingepreiste Prämie als Risiken. Frist 15.01.2027. Keine Ausführung. Historische Einschätzung fortgeschrieben, keine neue Ausführung. Nachmittags fortgeschrieben, nicht erneut vollständig geprüft. Abendprüfung: keine dokumentierte Ausführung; historische Bewertung, soweit nicht neu belegt. Morgen 28.12.: keine Ausführung; historische Entscheidung soweit nicht neu geprüft.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1 ; https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=1323-6433731-69CMFBDDOQS7OJ0T10HF1S89H2 (24.12. 08:00 MEZ); https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/26/business-20261226-1-1798233507.pdf#page=4"
+    },
+    {
+      "id": "asml",
+      "name": "ASML",
+      "status": "Warnung – kein Einstieg",
+      "score": 3,
+      "note": "Mögliche indirekte Belastung durch Exportbeschränkungen für Chipausrüstung; konkrete Auswirkungen und Kursreaktion noch unklar. Kein Einstieg, keine Shorts.",
+      "entry": "",
+      "target": "",
+      "stop": "",
+      "source": "https://uk.marketscreener.com/news/asian-stocks-fall-as-u-s-chip-export-curbs-loom-update-ce7959dbdc81ff2d"
+    }
+  ],
+  "portfolio": {
+    "value": 1000,
+    "cash": 1000,
+    "invested": 0,
+    "realized": 0,
+    "unrealized": 0,
+    "fees": 0,
+    "stockAvailable": 600,
+    "cryptoAvailable": 200,
+    "reserve": 200,
+    "openPositions": [],
+    "closedTrades": [],
+    "benchmark": "MSCI World EUR und Bitcoin EUR: zeitgleiche Ausgangskurse noch nicht verifiziert.",
+    "note": "Neun frühere GitHub-Berichte geprüft: jeweils 1.000 EUR dokumentiertes Cash, keine dokumentierten offenen oder geschlossenen Trades, keine Gebühren. Keine neue Ausführung. Abendbilanz 25.12. fehlt; keine Rekonstruktion. Letzter Bericht vom 27.12. tatsächlich zurückgelesen; am 28.12. morgens keine neue Ausführung. Kein Reset."
+  }
+}
