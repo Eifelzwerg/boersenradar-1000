@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T09:36:38Z",
-  "marketNote": "Xetra im regulären Handel; London feiertagsbedingt geschlossen. US-Regelhandel ab 15:30 MEZ; US-Kurse sind letzte Schlusskurse, keine handelbaren Live-Preise. Krypto durchgehend, Referenzkurse verzögert. ETH unverändert mangels neuer eindeutig datierter Messung. Geopolitisches Risiko durch US-Meldung zu Kuba.",
+  "checkedAt": "2026-12-28T10:36:38Z",
+  "marketNote": "Xetra im regulären Handel, London feiertagsbedingt geschlossen. US-Regelhandel ab 15:30 MEZ; US-Werte sind letzte Schlusskurse. BTC und DAX mit neueren verzögerten Referenzkursen; ETH unverändert, keine neuere eindeutig datierte Messung gefunden. dpa-AFX meldet um 10:05 MEZ BTC-Schwäche auf Bitstamp, ohne genaue Kurszeit. Keine neue eindeutig belegte Warnschwellenüberschreitung.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 44945.505,
+      "value": 45175.8747,
       "currency": "EUR",
-      "changePct": -2.99,
+      "changePct": -2.49,
       "changePeriod": "Zum Vortagesschluss",
-      "asOf": "2026-12-28T09:25:13+01:00",
+      "asOf": "2026-12-28T10:22:11+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
-      "sourceName": "Tagesschau / Infront / Crypto Finance (verzögert)"
+      "sourceName": "Tagesschau (verzögert)"
     },
     {
       "symbol": "ETH",
@@ -33,14 +33,14 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26384.22,
+      "value": 26370.21,
       "currency": "PTS",
-      "changePct": 0.3,
+      "changePct": 0.25,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T09:17:00+01:00",
+      "asOf": "2026-12-28T10:18:13+01:00",
       "status": "open",
-      "source": "https://boerse.vr-profibroker.de/marktinfos/kurse_einzelkurs_news.htn?i=159096&id=51448851&navId=neueZertifikate&offset=0&rzbk=0517&rzid=XC&suche=1&u=8171758",
-      "sourceName": "VR Profibroker"
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/204422780/",
+      "sourceName": "Tagesschau (verzögert)"
     },
     {
       "symbol": "SPX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin unter Druck nach geopolitischen Meldungen",
+      "summary": "dpa-AFX berichtet über einen BTC-Kurs von 47.643 USD auf Bitstamp am Montagmorgen, ohne exakte Kurszeit. Auch Ether schwächer. Die bereits bekannten geopolitischen und Chip-Export-Risiken werden als mögliche Faktoren genannt; keine neue Warnschwelle mit eindeutigem Bezugszeitraum belegt.",
+      "publishedAt": "28.12.2026, 10:05 MEZ",
+      "source": "https://www.comdirect.de/inf/news/detail.html?CIF_Check=true&CODE_ARTICLE=53b9ea1ae6879485",
+      "sourceName": "dpa-AFX / comdirect",
+      "level": "info"
+    },
     {
       "title": "US-Meldung zu Angriffen auf Kuba belastet US-Futures",
       "summary": "AP berichtet über die Erklärung des US-Präsidenten zu Angriffen auf Kuba; eine unmittelbare kubanische Bestätigung fehlte. S&P-500-Futures −0,6 %, Dow-Futures −0,3 % laut Bericht; genaue Kurszeiten fehlen. Keine reguläre US-Aktienkursreaktion belegt.",
