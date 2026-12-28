@@ -1,46 +1,46 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T10:36:38Z",
-  "marketNote": "Xetra im regulären Handel, London feiertagsbedingt geschlossen. US-Regelhandel ab 15:30 MEZ; US-Werte sind letzte Schlusskurse. BTC und DAX mit neueren verzögerten Referenzkursen; ETH unverändert, keine neuere eindeutig datierte Messung gefunden. dpa-AFX meldet um 10:05 MEZ BTC-Schwäche auf Bitstamp, ohne genaue Kurszeit. Keine neue eindeutig belegte Warnschwellenüberschreitung.",
+  "checkedAt": "2026-12-28T12:36:38+01:00",
+  "marketNote": "Xetra im regulären Handel, London feiertagsbedingt geschlossen. US-Regelhandel ab 15:30 MEZ; US-Kurse bleiben letzte Schlusskurse. BTC, ETH und DAX mit neueren Referenzmessungen, keine garantierten Ausführungskurse. US-Vorbörsenverluste nur als Nachricht, da genaue Aktienkurszeiten fehlen. Keine neue eindeutig belegte Warnschwellenüberschreitung.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45175.8747,
+      "value": 45188.9344,
       "currency": "EUR",
-      "changePct": -2.49,
+      "changePct": -2.47,
       "changePeriod": "Zum Vortagesschluss",
-      "asOf": "2026-12-28T10:22:11+01:00",
+      "asOf": "2026-12-28T11:07:13+01:00",
       "status": "open",
-      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/eu000a2yzk67-209320686/",
       "sourceName": "Tagesschau (verzögert)"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1455,
+      "value": 1436.99,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Nicht belegt",
-      "asOf": "2026-12-28T08:06:02Z",
+      "changePct": -3.37,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-28T11:08:00Z",
       "status": "open",
-      "source": "https://bitinfocharts.com/de/markets/binance/eth-eur.html",
-      "sourceName": "BitInfoCharts / Binance (letzter Handel; Geld/Brief abweichend)"
+      "source": "https://coinmarketcap.com/fi/converter/ethereum/eur/",
+      "sourceName": "CoinMarketCap (Referenzkurs)"
     },
     {
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26370.21,
+      "value": 26377.9,
       "currency": "PTS",
-      "changePct": 0.25,
+      "changePct": 0.27,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T10:18:13+01:00",
+      "asOf": "2026-12-28T10:29:04+01:00",
       "status": "open",
-      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/204422780/",
-      "sourceName": "Tagesschau (verzögert)"
+      "source": "https://boerse.vr-profibroker.de/marktinfos/nachrichten.htn?id=51383580&kat=markt&rzbk=0120&rzid=XC&u=8171760",
+      "sourceName": "Berliner Volksbank / Xetra (verzögert)"
     },
     {
       "symbol": "SPX",
@@ -83,6 +83,14 @@
     }
   ],
   "news": [
+    {
+      "title": "US-Vorbörse: Halbleiterwerte unter Druck",
+      "summary": "Reuters meldet vorbörslich Nvidia −2,7 %, Intel −2,8 % und Micron −3,4 % im Zusammenhang mit bekannten Exportkontrollrisiken. Exakte Aktienkurszeiten fehlen; keine regulären Kurse oder neue bestätigte Warnschwelle. S&P-500-Futures −0,45 % und Nasdaq-100-Futures −0,91 % um 05:22 EST.",
+      "publishedAt": "28.12.2026, 10:56 UTC (Aktualisierung der Reuters-Fassung bei AOL)",
+      "source": "https://www.aol.com/articles/us-stock-futures-fall-cuba-105318000.html",
+      "sourceName": "Reuters / AOL",
+      "level": "info"
+    },
     {
       "title": "Bitcoin unter Druck nach geopolitischen Meldungen",
       "summary": "dpa-AFX berichtet über einen BTC-Kurs von 47.643 USD auf Bitstamp am Montagmorgen, ohne exakte Kurszeit. Auch Ether schwächer. Die bereits bekannten geopolitischen und Chip-Export-Risiken werden als mögliche Faktoren genannt; keine neue Warnschwelle mit eindeutigem Bezugszeitraum belegt.",
