@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-28T05:36:37Z",
-  "marketNote": "Montag vor dem regulären europäischen und US-Aktienhandel. Aktien- und Indexschlusskurse bleiben mit ursprünglicher Zeit erhalten, keine aktuellen Ausführungskurse. BTC und ETH: zeitlich belegte EUR-Referenzkurse, möglicherweise verzögert, keine Brokerkurse. Reuters und AP bestätigen die bereits bekannte Belastung durch Chip-Exportpläne; keine neue bestätigte Warnschwelle bei den beobachteten Anlagen.",
+  "checkedAt": "2026-12-28T06:36:37Z",
+  "marketNote": "Montag vor dem regulären Xetra- und US-Aktienhandel. Schlusskurse mit ursprünglicher Zeit; keine aktuellen Ausführungskurse. BTC: letzter belegter Binance-Handel laut BitInfoCharts; ETH: bisheriger EUR-Referenzkurs mangels neuer eindeutig zeitlich belegter EUR-Daten. Kurse möglicherweise verzögert. Reuters bestätigt anhaltende Belastung durch bekannte Chip-Exportpläne; keine neue bestätigte Warnschwelle bei den beobachteten Anlagen.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45199.35,
+      "value": 45203,
       "currency": "EUR",
-      "changePct": -1.65,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-28T04:26:00Z",
+      "changePct": null,
+      "changePeriod": "Nicht belegt",
+      "asOf": "2026-12-28T05:30:02Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
-      "sourceName": "CoinMarketCap (Referenzkurs)"
+      "source": "https://bitinfocharts.com/markets/binance/btc-eur-all.html",
+      "sourceName": "BitInfoCharts / Binance (letzter Handel)"
     },
     {
       "symbol": "ETH",
@@ -93,7 +93,7 @@
     },
     {
       "title": "Asien und US-Futures reagieren auf bekannte Chip-Exportpläne",
-      "summary": "Reuters meldet im frühen Montagshandel einen Rückgang des KOSPI um über 1 %, der Nasdaq-Futures um 0,56 % und der S&P-Futures um 0,3 %. Erste Marktreaktion auf die bereits gemeldete Gesetzgebung, keine neue Eskalation; Futures sind keine Kassakurse.",
+      "summary": "Reuters meldet schwächere asiatische Aktien und US-Futures angesichts der bekannten Chip-Exportpläne. China droht mit Gegenmaßnahmen; konkrete neue Maßnahmen sind nicht belegt. MSCI Asien-Pazifik im Bericht −0,7 %, Bitcoin über 2 % schwächer; genaue Kurszeiten fehlen. Keine neue bestätigte Warnschwelle.",
       "publishedAt": "28.12.2026 (Uhrzeit nicht belegt)",
       "source": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
       "sourceName": "Reuters",
