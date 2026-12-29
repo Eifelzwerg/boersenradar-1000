@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T16:36:38Z",
-  "marketNote": "Recherche 29.12.2026, 17:36 MEZ. US-Regelhandel geöffnet; Xetra regulärer Handel beendet. BTC und DAX mit neueren belegten Intraday-Werten, DAX noch kein Schlusskurs. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status beibehalten; keine Live-Ausführungskurse. US-Indizes laut Reuters im Vormittagshandel leicht schwächer. Neue Beobachtung: Coinbase-Sicherheitsvorfall und IonQ-Indexaufnahme.",
+  "checkedAt": "2026-12-29T17:36:38Z",
+  "marketNote": "Recherche 29.12.2026 18:36 MEZ. Xetra beendet, US-Regelhandel geöffnet. DAX neuer belegter Wert; übrige Kurse mangels neuer eindeutig zeitgestempelter Absolutwerte mit ursprünglicher Kurszeit und Status erhalten. Reuters meldet um 11:45 EST S&P 500 −0,27 %, Nasdaq Composite −0,23 %. Keine Live-Ausführungskurse. Neuer Sicherheitsvorfall bei Google laut Reuters.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -33,13 +33,13 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26531.35,
+      "value": 26493.64,
       "currency": "PTS",
-      "changePct": 0.29,
+      "changePct": 0.15,
       "changePeriod": "gegenüber Vortag",
-      "asOf": "2026-12-29T16:54:17+01:00",
-      "status": "open",
-      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/de0008469008-204422780/",
+      "asOf": "2026-12-29T17:50:00+01:00",
+      "status": "closed",
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/204422780/",
       "sourceName": "tagesschau / Infront"
     },
     {
@@ -135,6 +135,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Google meldet Diebstahl von Gemini-Modellcode",
+      "summary": "Reuters berichtet über die Offenlegung eines Hackerangriffs mit Diebstahl von Code zweier Gemini-Modelle. Alphabet laut Bericht −1,4 %; individuelle Kurszeit und finanzielle Folgen nicht belegt. IonQ im selben Bericht +10,4 %, bereits bekannter Indexaufnahme-Katalysator. Nur Beobachtung.",
+      "publishedAt": "29.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Indexstand 11:45 EST)",
+      "source": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "sourceName": "Reuters",
+      "level": "alert"
+    },
     {
       "title": "Coinbase bestätigt Sicherheitsvorfall",
       "summary": "Coinbase bestätigt den Verlust eigener Mittel durch einen Vorfall am 25.12.; laut WSJ wird der Schaden auf rund 86 Mio. USD geschätzt, die genaue Summe ist nicht bestätigt. Kundengelder laut Unternehmen nicht betroffen. Nur Beobachtung.",
@@ -365,14 +373,6 @@
       "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
       "source": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "sourceName": "Financial Times",
-      "level": "info"
-    },
-    {
-      "title": "China schließt Untersuchungen zu US-Handelsbarrieren ab",
-      "summary": "Reuters berichtet, dass China zwei Untersuchungen abgeschlossen hat, die Ergebnisse jedoch erst später bekanntgeben will. Keine neue konkrete Gegenmaßnahme beschlossen oder veröffentlicht; Risiken für Technologie und Handel bleiben bestehen.",
-      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
-      "sourceName": "Reuters",
       "level": "info"
     }
   ]
