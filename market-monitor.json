@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T07:36:38+01:00",
-  "marketNote": "Regulärer Xetra- und US-Handel noch geschlossen; Kryptohandel geöffnet. BTC-Referenzkurs aktualisiert (tagesschau/Infront, zeitverzögert); übrige Kurse mit ursprünglicher Kurszeit und damaligem Status erhalten. Kein aktueller Ausführungspreis. ETH-EUR-Angabe ohne eindeutige Zeitzone nicht übernommen. Reuters bestätigt bereits gemeldete Ölversorgungssorgen; keine erneute Warnung. Heute regulärer Handel, Xetra ab 09:00, USA ab 15:30 MEZ. Quelle Handelskalender: https://www.cashmarket.deutsche-boerse.com/resource/blob/4481272/0b9e7b9077d51d574b42224af5f425c9/data/deutsche-Boerse-Handelskalender-2026.pdf",
+  "checkedAt": "2026-12-29T08:05:24.331Z",
+  "marketNote": "Tatsächliche Recherche 29.12.2026: BTC/EUR mit neuer belegter Kurszeit 07:50 UTC aktualisiert; Prysmian-Schlussreferenz vom 28.12. ergänzt. DAX und US-Indizes mit ihren bisherigen belegten Schlussständen, übrige Kurse mit ursprünglicher Kurszeit und damaligem Status. Xetra regulär ab 09:00 MEZ, USA ab 15:30 MEZ; Kryptowährungen rund um die Uhr. Keine neue eindeutige jüngere ETH-Zahl mit Zeit und vergleichbarer Währung gegenüber gespeichertem Wert bestätigt, kein neuer Ausführungspreis. Reuters berichtet über asiatische Erholung und Ölversorgungssorgen; die Meldungen bereits im Monitor, keine erneute Warnung. Keine neue Warnschwelle bestätigt. Quelle: https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46031.2648,
+      "value": 45595.19,
       "currency": "EUR",
-      "changePct": 0.86,
-      "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T06:48:45+01:00",
+      "changePct": -0.63,
+      "changePeriod": "gegenüber vorherigem Schluss (Twelve Data)",
+      "asOf": "2026-12-29T07:50:00Z",
       "status": "open",
-      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/eu000a2yzk67-209320686/",
-      "sourceName": "tagesschau / Infront / Crypto Finance"
+      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
+      "sourceName": "Twelve Data / Binance"
     },
     {
       "symbol": "ETH",
@@ -93,6 +93,19 @@
       "status": "open",
       "source": "https://finance.yahoo.com/quote/MRNA/history/?p=MRNA",
       "sourceName": "Yahoo Finance / Nasdaq"
+    },
+    {
+      "symbol": "PRY",
+      "name": "Prysmian (Mailand)",
+      "kind": "stock",
+      "value": 106.15,
+      "currency": "EUR",
+      "changePct": null,
+      "changePeriod": "nicht verifiziert",
+      "asOf": "2026-12-28T17:45:00+01:00",
+      "status": "closed",
+      "source": "https://www.borsaitaliana.it/borsa/azioni/dati-completi.html?isin=IT0004176001&mic=MTAA",
+      "sourceName": "Borsa Italiana / Euronext Milan"
     }
   ],
   "news": [
@@ -118,6 +131,14 @@
       "publishedAt": "29.12.2026, 07:36 IST (02:06 UTC; Aktualisierung)",
       "source": "https://www.business-standard.com/amp/markets/news/asian-shares-edge-higher-as-traders-assess-cuba-strike-china-ai-chip-curbs-126122900049_1.html",
       "sourceName": "Reuters / Business Standard",
+      "level": "info"
+    },
+    {
+      "title": "TKH bestätigt Verkauf des Glasfasergeschäfts an Prysmian",
+      "summary": "Primärquelle bestätigt Unternehmenswert von 225 Mio. EUR und erwartet rund 90 Mio. EUR einmaligen Nettogewinn bei TKH. Transaktion muss noch vollzogen werden. Bereits bekannte Meldung vom 28.12., ergänzende Primärquelle, keine neue Warnung.",
+      "publishedAt": "28.12.2026 (Uhrzeit nicht angegeben)",
+      "source": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
+      "sourceName": "TKH Group",
       "level": "info"
     },
     {
@@ -325,14 +346,6 @@
       "summary": "CoinDesk berichtet von knapp 5 % Plus in 24 Stunden und einem Anstieg von Zcash um 15 %. Geringe Feiertagsliquidität erhöht die Unsicherheit. Der genaue aktuelle Kurszeitpunkt ist nicht belegt; das Hoch ist kein Ausführungskurs.",
       "publishedAt": "25.12.2026, 12:15 MEZ (Artikelaktualisierung)",
       "source": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "sourceName": "CoinDesk",
-      "level": "alert"
-    },
-    {
-      "title": "China erwägt Ausweitung des Mining-Verbots",
-      "summary": "Ein am 22.12. zur Konsultation gestellter Entwurf könnte auch Herstellung, Lagerung und Reparatur von Mining-Geräten erfassen. Noch kein endgültiges Verbot; mögliche Folgen für globale Lieferketten.",
-      "publishedAt": "25.12.2026 (Uhrzeit nicht eindeutig)",
-      "source": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
       "sourceName": "CoinDesk",
       "level": "alert"
     }
