@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T12:36:38Z",
-  "marketNote": "Recherche 29.12.2026, 13:36 MEZ: DAX und BTC/USD mit neueren belegten Kurszeiten aktualisiert. BTC/USD-Vergleichsbasis nicht eindeutig, daher keine Prozentangabe. BTC/EUR, ETH und übrige Werte mit originaler Kurszeit und historischem Status bewahrt; keine neueren eindeutigen Notierungen verfügbar. Xetra geöffnet, US-Regelhandel ab 15:30 MEZ, Krypto durchgehend. Daten möglicherweise verzögert, geringe Jahresendliquidität. Keine neue bestätigte Warnschwelle.",
+  "checkedAt": "2026-12-29T14:36:39Z",
+  "marketNote": "Recherche 29.12.2026, 15:36 MEZ: DAX und BTC/EUR mit neueren belegten Kurszeiten aktualisiert. Xetra und US-Regelhandel geöffnet; für US-Indizes noch keine eindeutig zeitgestempelten regulären neuen Kurse gefunden. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten, nicht als aktuelle handelbare Kurse verstehen. US-Renditen über 5 % und bekannte Chip-Exportrisiken belasten Stimmung laut Reuters. Keine neue bestätigte Warnschwelle. Xetra am 30.12. verkürzt bis 14 Uhr laut DER AKTIONÄR.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45450.4113,
+      "value": 45156.3868,
       "currency": "EUR",
-      "changePct": -0.42,
+      "changePct": -1.06,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T11:28:15+01:00",
+      "asOf": "2026-12-29T14:49:15+01:00",
       "status": "open",
-      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/eu000a2yzk67-209320686/",
-      "sourceName": "tagesschau / Crypto Finance"
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
+      "sourceName": "tagesschau"
     },
     {
       "symbol": "ETH",
@@ -33,14 +33,14 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26458.86,
+      "value": 26462.08,
       "currency": "PTS",
-      "changePct": 0.02,
-      "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T12:54:37+01:00",
+      "changePct": 0.03,
+      "changePeriod": "gegenüber Vortag",
+      "asOf": "2026-12-29T14:50:13+01:00",
       "status": "open",
-      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/204422780/",
-      "sourceName": "tagesschau / Infront"
+      "source": "https://live.deutsche-boerse.com/",
+      "sourceName": "Deutsche Börse"
     },
     {
       "symbol": "SPX",
@@ -135,6 +135,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Jahresendhandel: Xetra am Mittwoch verkürzt",
+      "summary": "Am 30.12. endet Xetra laut DER AKTIONÄR um 14 Uhr MEZ; US-Regelhandel läuft normal. Heute regulärer Handel. Keine neue Kurswarnung.",
+      "publishedAt": "29.12.2026, 13:25 MEZ",
+      "source": "https://www.deraktionaer.de/artikel/indizes/boerse-an-silvester-2026-handelszeiten-im-ueberblick-morgen-verkuerzter-handel-20478488.html",
+      "sourceName": "DER AKTIONÄR",
+      "level": "info"
+    },
     {
       "title": "US-Futures leicht schwächer; US-Rendite über 5 Prozent",
       "summary": "Reuters meldet steigende zehnjährige US-Staatsanleiherenditen über 5 % und anhaltende Belastungen durch bekannte Chip-Exportpläne. Nvidia vorbörslich unverändert laut Bericht; keine eindeutig zeitgestempelte neue Warnschwelle.",
@@ -365,14 +373,6 @@
       "publishedAt": "27.12.2026 (Uhrzeit nicht eindeutig belegt)",
       "source": "https://www.streetinsider.com/Reuters/China%2Bextends%2Bbanks%2Bbulk%2Bbad%2Bloan%2Bdisposal%2Bprogramme%2Bthrough%2Bend-2026%2C%2Bsources%2Bsay/x",
       "sourceName": "Reuters / StreetInsider",
-      "level": "info"
-    },
-    {
-      "title": "SK Hynix startet Produktion neuer HBM4E-Speicherchips",
-      "summary": "Reuters berichtet über den Produktionsstart laut Unternehmen. Erste Einheiten dienen der Kundenqualifizierung; ein Lieferzeitplan fehlt. Relevanz für Nvidia und Micron durch Wettbewerb bei KI-Speicherchips, keine belegte unmittelbare Kursreaktion.",
-      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
-      "sourceName": "Reuters",
       "level": "info"
     }
   ]
