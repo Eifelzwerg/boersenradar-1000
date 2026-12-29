@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T21:36:38Z",
-  "marketNote": "Recherche 29.12.2026 22:36 MEZ. Xetra und US-Regelhandel geschlossen. S&P 500 und Nasdaq Composite mit belegten Schlussständen um 22 Uhr MEZ aktualisiert. Übrige Werte behalten Originalzeit und damaligen Status; keine neuen verifizierten Einzelkurse. Krypto durchgehend handelbar. Keine neue Schwellenwarnung aus Schlusskursen. Meldung zur geplanten Liquidation des Dogecoin-ETF neu; Primärdokument noch nicht geprüft.",
+  "checkedAt": "2026-12-29T22:36:38Z",
+  "marketNote": "Recherche 29.12.2026 23:36 MEZ. Europäischer und US-Regelhandel geschlossen; Krypto durchgehend handelbar. Keine neu belegte Warnschwelle der Schwerpunktwerte. Ältere Kurse behalten Originalzeit und damaligen Status; keine frischen eindeutig zeitgestempelten EUR-Kurse oder Aktienkurse bestätigt. Finanzen.net meldet BTC 48.265,24 USD und ETH 1.548,32 USD um 12:31 MEZ, beide rund 1,6 % unter Vortag; bestehende neuere BTC-USD-Referenz bleibt erhalten. Keine Live-Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
