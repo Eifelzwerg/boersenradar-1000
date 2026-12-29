@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T19:36:38Z",
-  "marketNote": "Recherche 29.12.2026 20:36 MEZ. Xetra geschlossen, US-Regelhandel geöffnet. BTC/EUR und Nvidia aktualisiert; übrige Kurse mit ursprünglichen Zeitstempeln und Status erhalten (Status bezieht sich auf Kurszeit). Reuters meldet S&P 500 und Nasdaq jeweils rund −0,5 % im laufenden Handel; keine exakte individuelle Kurszeit oder Absolutwerte belegt. Keine neue eindeutig belegte Warnschwelle. Daten teils verzögert, keine Ausführungskurse.",
+  "checkedAt": "2026-12-29T20:36:38Z",
+  "marketNote": "Recherche 29.12.2026 21:36 MEZ. Xetra geschlossen, US-Regelhandel bis 22 Uhr geöffnet. BTC/EUR und S&P 500 mit neueren belegten Kurszeiten aktualisiert. Übrige Werte behalten Originalzeit und Status; Daten teils verzögert. Reuters meldet weiterhin Belastungen durch KI-Risiken und Renditen. Keine neue eindeutig belegte Warnschwelle bei Schwerpunktwerten. CoinGecko-Übersicht meldet Zcash +7,64 % und Hyperliquid −6,26 % über 24 Stunden, jedoch ohne individuelle Kurszeit; keine neue bestätigte Schwellenwarnung. Keine Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 44955.522,
+      "value": 44917.6965,
       "currency": "EUR",
-      "changePct": -1.5,
+      "changePct": -1.58,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T19:43:17+01:00",
+      "asOf": "2026-12-29T20:27:19+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
       "sourceName": "tagesschau / Infront"
@@ -46,14 +46,14 @@
       "symbol": "SPX",
       "name": "S&P 500",
       "kind": "index",
-      "value": 7406.85,
+      "value": 7377.49,
       "currency": "PTS",
-      "changePct": -0.16,
-      "changePeriod": "gegenüber vorherigem Handelsschluss (Eröffnung)",
-      "asOf": "2026-12-29T09:30:00-05:00",
+      "changePct": -0.56,
+      "changePeriod": "Handelstag",
+      "asOf": "2026-12-29T19:45:00+01:00",
       "status": "open",
-      "source": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bopens%2Blower%2Bas%2BAI%2Btrade%2Bworries%2C%2Brising%2Byields%2Bhurt%2Brisk%2Bappetite/27521094.html",
-      "sourceName": "Reuters / StreetInsider"
+      "source": "https://www.kapitalmarktexperten.de/maerkte/",
+      "sourceName": "Kapitalmarktexperten (verzögert)"
     },
     {
       "symbol": "IXIC",
@@ -135,6 +135,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Kryptomarkt: Zcash und Hyperliquid mit größeren Ausschlägen",
+      "summary": "CoinGecko-Übersicht meldet Zcash +7,64 % und Hyperliquid −6,26 % über 24 Stunden. Übersichtsstand 20:05 MEZ, individuelle Kurszeiten fehlen; keine bestätigte neue Schwellenwarnung.",
+      "publishedAt": "29.12.2026 (Übersichtsstand 20:05 MEZ; Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.kapitalmarktexperten.de/maerkte/",
+      "sourceName": "Kapitalmarktexperten / CoinGecko",
+      "level": "info"
+    },
     {
       "title": "US-Aktien im laufenden Handel schwächer",
       "summary": "Reuters meldet rund 0,5 % Rückgang bei S&P 500 und Nasdaq sowie zehnjährige US-Renditen von 5,06 %. Bekannte KI- und Exportkontrollrisiken belasten. Individuelle Kurszeiten fehlen; keine neue Warnschwelle.",
@@ -365,14 +373,6 @@
       "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
       "source": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
       "sourceName": "The Block",
-      "level": "info"
-    },
-    {
-      "title": "Kreditabsicherung für KI-Finanzierungen verteuert sich",
-      "summary": "Financial Times berichtet über gestiegene Kreditausfallversicherungsprämien im Jahresverlauf bei KI-Infrastrukturfinanzierern. Hohe Investitionen und Verschuldung bleiben Risiken; keine neue Tageskursreaktion belegt.",
-      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "sourceName": "Financial Times",
       "level": "info"
     }
   ]
