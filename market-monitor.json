@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T08:36:38Z",
-  "marketNote": "Recherche 29.12.2026: ETH/EUR und STOXX 600 mit belegten Kurszeiten ergänzt. BTC/EUR bleibt beim letzten belegten EUR-Wert; neuere USD-Referenz nicht direkt vergleichbar. DAX, US-Indizes und Einzelaktien mangels neuer eindeutig zeitgestempelter Werte unverändert, historische Statusangaben gelten zur jeweiligen Kurszeit. Xetra regulär geöffnet, US-Regelhandel ab 15:30 MEZ, Krypto durchgehend. Keine neue Warnschwelle bestätigt. Prozentangabe ETH wegen widersprüchlicher Vergleichsbasis nicht übernommen.",
+  "checkedAt": "2026-12-29T09:36:38Z",
+  "marketNote": "Recherche 29.12.2026: DAX mit neuer Xetra-Notierung 09:16 MEZ aktualisiert. BTC/USD-Referenz 48.580,90 um 09:31 MEZ laut VR-ProfiBroker; BTC/EUR und ETH/EUR mangels neuer eindeutig zeitgestempelter EUR-Werte unverändert. US-Regelhandel ab 15:30 MEZ, Xetra geöffnet, Krypto durchgehend. Übrige Kurse mit ursprünglichen Zeiten und historischem Status bewahrt. Keine neue Warnschwelle der Schwerpunktwerte bestätigt.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -33,14 +33,14 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26454.58,
+      "value": 26519.48,
       "currency": "PTS",
-      "changePct": 0.57,
+      "changePct": 0.25,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T17:50:00+01:00",
-      "status": "closed",
-      "source": "https://www.boerse-stuttgart.de/de-de/produkte/indizes/846900-dax/",
-      "sourceName": "Börse Stuttgart / Xetra"
+      "asOf": "2026-12-29T09:16:26+01:00",
+      "status": "open",
+      "source": "https://boerse.vr-profibroker.de/marktinfos/nachrichten.htn?kat=ANLEIHEN&offset=10&rzbk=2648&rzid=XC&u=8171826",
+      "sourceName": "VR-ProfiBroker / Xetra"
     },
     {
       "symbol": "SPX",
@@ -122,6 +122,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin bleibt unter 49.000 USD",
+      "summary": "Investing.com berichtet über schwache Spotnachfrage und ETF-Abflüsse. Kein neuer Schwellenalarm; EUR-Kurs mangels eindeutiger neuer Kurszeit unverändert.",
+      "publishedAt": "29.12.2026 (Aktualisierung 03:53, Zeitzone nicht ausgewiesen)",
+      "source": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745",
+      "sourceName": "Investing.com",
+      "level": "info"
+    },
     {
       "title": "Europäische Aktien starten leicht höher",
       "summary": "STOXX 600 um 08:06 GMT bei 663,13 Punkten (+0,2 %). Energie- und Technologiewerte legen zu, Reiseaktien schwächer. Bekannte geopolitische Risiken bleiben bestehen.",
@@ -352,14 +360,6 @@
       "publishedAt": "26.12.2026 (Kurszeit 14:49 MEZ; Berichtsuhrzeit nicht belegt)",
       "source": "https://twelvedata.com/markets/558517/crypto/binance/btc-usd/historical-data",
       "sourceName": "Twelve Data / Binance",
-      "level": "info"
-    },
-    {
-      "title": "Wochenende nach dem Optionsverfall",
-      "summary": "VNEconomics meldete am 26.12. einen Rückgang des BTC/USDT-Handelsvolumens an Binance gegenüber dem Vortag. Eine nachhaltige Erholung bleibt ungewiss; die rund um Weihnachten geringere Liquidität ist ein Risiko.",
-      "publishedAt": "26.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://vneconomics.com/en/tin-tai-san-so-ngay-2026-12-26/",
-      "sourceName": "VNEconomics",
       "level": "info"
     }
   ]
