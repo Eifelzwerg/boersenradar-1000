@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T14:36:39Z",
-  "marketNote": "Recherche 29.12.2026, 15:36 MEZ: DAX und BTC/EUR mit neueren belegten Kurszeiten aktualisiert. Xetra und US-Regelhandel geöffnet; für US-Indizes noch keine eindeutig zeitgestempelten regulären neuen Kurse gefunden. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten, nicht als aktuelle handelbare Kurse verstehen. US-Renditen über 5 % und bekannte Chip-Exportrisiken belasten Stimmung laut Reuters. Keine neue bestätigte Warnschwelle. Xetra am 30.12. verkürzt bis 14 Uhr laut DER AKTIONÄR.",
+  "checkedAt": "2026-12-29T15:36:38Z",
+  "marketNote": "Recherche 29.12.2026, 16:36 MEZ: US-Regelhandel und Xetra geöffnet. S&P 500 und Nasdaq Composite mit belegten Eröffnungsständen aktualisiert; keine Live-Ticks. Übrige Kurse mangels neuer eindeutig zeitgestempelter Werte unverändert mit ursprünglicher Kurszeit und Status. Steigende US-Renditen und bekannte Chip-Exportrisiken belasten die Stimmung. Keine neue bestätigte Warnschwelle.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -46,27 +46,27 @@
       "symbol": "SPX",
       "name": "S&P 500",
       "kind": "index",
-      "value": 7418.97,
+      "value": 7406.85,
       "currency": "PTS",
       "changePct": -0.16,
-      "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T16:00:00-05:00",
-      "status": "closed",
-      "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
-      "sourceName": "Reuters / AP (Schlussstand)"
+      "changePeriod": "gegenüber vorherigem Handelsschluss (Eröffnung)",
+      "asOf": "2026-12-29T09:30:00-05:00",
+      "status": "open",
+      "source": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bopens%2Blower%2Bas%2BAI%2Btrade%2Bworries%2C%2Brising%2Byields%2Bhurt%2Brisk%2Bappetite/27521094.html",
+      "sourceName": "Reuters / StreetInsider"
     },
     {
       "symbol": "IXIC",
       "name": "Nasdaq Composite",
       "kind": "index",
-      "value": 25090.63,
+      "value": 25056.538,
       "currency": "PTS",
-      "changePct": -0.38,
-      "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T16:00:00-05:00",
-      "status": "closed",
-      "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
-      "sourceName": "Reuters / AP (Schlussstand)"
+      "changePct": -0.14,
+      "changePeriod": "gegenüber vorherigem Handelsschluss (Eröffnung)",
+      "asOf": "2026-12-29T09:30:00-05:00",
+      "status": "open",
+      "source": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bopens%2Blower%2Bas%2BAI%2Btrade%2Bworries%2C%2Brising%2Byields%2Bhurt%2Brisk%2Bappetite/27521094.html",
+      "sourceName": "Reuters / StreetInsider"
     },
     {
       "symbol": "NVDA",
@@ -135,6 +135,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Wall Street eröffnet leicht schwächer",
+      "summary": "Reuters meldet zur Eröffnung S&P 500 −0,16 % und Nasdaq Composite −0,14 %. Steigende Anleiherenditen und bekannte Chip-Exportpläne belasten die Stimmung. Keine neue Warnschwelle.",
+      "publishedAt": "29.12.2026, 09:34 EST",
+      "source": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bopens%2Blower%2Bas%2BAI%2Btrade%2Bworries%2C%2Brising%2Byields%2Bhurt%2Brisk%2Bappetite/27521094.html",
+      "sourceName": "Reuters / StreetInsider",
+      "level": "info"
+    },
     {
       "title": "Jahresendhandel: Xetra am Mittwoch verkürzt",
       "summary": "Am 30.12. endet Xetra laut DER AKTIONÄR um 14 Uhr MEZ; US-Regelhandel läuft normal. Heute regulärer Handel. Keine neue Kurswarnung.",
@@ -365,14 +373,6 @@
       "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
       "source": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0",
       "sourceName": "MarketWatch / FactSet",
-      "level": "info"
-    },
-    {
-      "title": "Chinas Industriegewinnwachstum verlangsamt sich",
-      "summary": "Reuters meldet für Januar bis November einen Gewinnanstieg von 14,8 % nach 16 % für Januar bis Oktober laut chinesischem Statistikamt. Schwache Nachfrage bleibt ein Risiko für exportorientierte Unternehmen; keine neue Aktienkursreaktion am Sonntag.",
-      "publishedAt": "27.12.2026 (Uhrzeit nicht eindeutig belegt)",
-      "source": "https://www.streetinsider.com/Reuters/China%2Bextends%2Bbanks%2Bbulk%2Bbad%2Bloan%2Bdisposal%2Bprogramme%2Bthrough%2Bend-2026%2C%2Bsources%2Bsay/x",
-      "sourceName": "Reuters / StreetInsider",
       "level": "info"
     }
   ]
