@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T10:36:39Z",
-  "marketNote": "Recherche 29.12.2026, 11:36 MEZ: BTC/USD um 09:41 MEZ bei 48.673,88 USD (−0,76 % gegenüber Vortageskurs). EUR-Kurse und übrige Schwerpunktwerte mangels neuer eindeutig zeitgestempelter Notierungen mit ursprünglichen Kurszeiten und historischem Status bewahrt. Xetra geöffnet, US-Regelhandel ab 15:30 MEZ, Krypto durchgehend. Keine neue bestätigte Warnschwelle der Schwerpunktwerte. Quellen berichten unterschiedliche ETF-Flusszeiträume.",
+  "checkedAt": "2026-12-29T11:36:38Z",
+  "marketNote": "Recherche 29.12.2026, 12:36 MEZ: DAX und BTC/EUR mit neueren zeitgestempelten Notierungen von tagesschau/Infront aktualisiert; Daten können verzögert sein. Xetra geöffnet, US-Regelhandel ab 15:30 MEZ, Krypto durchgehend. Übrige Werte mit originaler Kurszeit und historischem Status bewahrt, insbesondere US-Schlussstände und ältere Einzelaktien. Keine neue bestätigte Warnschwelle. Geringe Jahresendliquidität; keine Echtzeitgarantie.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45595.19,
+      "value": 45450.4113,
       "currency": "EUR",
-      "changePct": -0.63,
-      "changePeriod": "gegenüber vorherigem Schluss (Twelve Data)",
-      "asOf": "2026-12-29T07:50:00Z",
+      "changePct": -0.42,
+      "changePeriod": "gegenüber Vortagesschluss",
+      "asOf": "2026-12-29T11:28:15+01:00",
       "status": "open",
-      "source": "https://twelvedata.com/markets/846875/crypto/binance/btc-eur/historical-data",
-      "sourceName": "Twelve Data / Binance"
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/eu000a2yzk67-209320686/",
+      "sourceName": "tagesschau / Crypto Finance"
     },
     {
       "symbol": "ETH",
@@ -33,14 +33,14 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26519.48,
+      "value": 26489.4,
       "currency": "PTS",
-      "changePct": 0.25,
-      "changePeriod": "Handelstag",
-      "asOf": "2026-12-29T09:16:26+01:00",
+      "changePct": 0.13,
+      "changePeriod": "gegenüber Vortagesschluss",
+      "asOf": "2026-12-29T11:05:16+01:00",
       "status": "open",
-      "source": "https://boerse.vr-profibroker.de/marktinfos/nachrichten.htn?kat=ANLEIHEN&offset=10&rzbk=2648&rzid=XC&u=8171826",
-      "sourceName": "VR-ProfiBroker / Xetra"
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/204422780/",
+      "sourceName": "tagesschau / Infront"
     },
     {
       "symbol": "SPX",
@@ -135,6 +135,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Nordex erhält zwei Aufträge in Spanien",
+      "summary": "RTTNews berichtet über zwei Windkraftaufträge mit insgesamt rund 165 MW; Aktie im Bericht +1,4 %. Individuelle Kurszeit fehlt, keine neue Warnschwelle.",
+      "publishedAt": "29.12.2026, 10:41:16 (Zeitzone nicht ausgewiesen)",
+      "source": "https://www.finanzen.ch/nachrichten/aktien/european-shares-struggle-for-direction-in-lackluster-trade-1036855183",
+      "sourceName": "RTTNews / finanzen.ch",
+      "level": "info"
+    },
     {
       "title": "Bitcoin: ETF-Zuflüsse und Fed-Protokoll im Fokus",
       "summary": "Finanzen.net meldet unter Berufung auf SoSoValue rund 148 Mio. USD Nettozuflüsse bei US-Spot-Bitcoin-ETFs am Montag. Das Fed-Protokoll wird am 30.12. um 20 Uhr MEZ erwartet. BTC/USD −0,76 % gegenüber Vortageskurs um 09:41 MEZ.",
@@ -366,14 +374,6 @@
       "source": "https://www.thetimes.com/uk/crime/article/kinahan-cartel-nvidia-ai-chips-trchp7p7b",
       "sourceName": "The Times",
       "level": "alert"
-    },
-    {
-      "title": "Coinbase: Sicherheitsvorfall am Weihnachtstag",
-      "summary": "Coinbase bestätigte laut PANews einen behobenen Plattformfehler und den Abfluss eigener Unternehmensmittel. Kundengelder seien nicht betroffen. Externe Schadensschätzungen sind nicht bestätigt. Keine reguläre Aktienkursreaktion am Wochenende; bereits im Nachmittagsbericht behandelt.",
-      "publishedAt": "26.12.2026 (Uhrzeit nicht belegt; Ereignis 25.12.)",
-      "source": "https://panews.io/articles/01a2b013-8a39-7703-93b1-4d8b93160997",
-      "sourceName": "PANews",
-      "level": "info"
     }
   ]
 }
