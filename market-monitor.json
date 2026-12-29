@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T17:36:38Z",
-  "marketNote": "Recherche 29.12.2026 18:36 MEZ. Xetra beendet, US-Regelhandel geöffnet. DAX neuer belegter Wert; übrige Kurse mangels neuer eindeutig zeitgestempelter Absolutwerte mit ursprünglicher Kurszeit und Status erhalten. Reuters meldet um 11:45 EST S&P 500 −0,27 %, Nasdaq Composite −0,23 %. Keine Live-Ausführungskurse. Neuer Sicherheitsvorfall bei Google laut Reuters.",
+  "checkedAt": "2026-12-29T18:36:39Z",
+  "marketNote": "Recherche 29.12.2026 19:36 MEZ. Xetra geschlossen, US-Regelhandel geöffnet. BTC/EUR und Nvidia (Nasdaq, USD statt älterem Stuttgart-EUR-Kurs) aktualisiert; übrige Werte mit ursprünglicher Kurszeit und Status erhalten. Reuters zuletzt 11:45 EST: S&P 500 −0,27 %, Nasdaq Composite −0,23 %. Keine neu belegte Warnschwelle gegenüber letzter Prüfung. Kursdaten teils deutlich verzögert, keine Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45166.6716,
+      "value": 45346.6743,
       "currency": "EUR",
-      "changePct": -1.04,
+      "changePct": -0.64,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T16:37:47+01:00",
+      "asOf": "2026-12-29T18:27:47+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
-      "sourceName": "tagesschau"
+      "sourceName": "tagesschau / Infront"
     },
     {
       "symbol": "ETH",
@@ -70,16 +70,16 @@
     },
     {
       "symbol": "NVDA",
-      "name": "Nvidia (Börse Stuttgart)",
+      "name": "Nvidia (Nasdaq)",
       "kind": "stock",
-      "value": 133.28,
-      "currency": "EUR",
-      "changePct": 0.94,
-      "changePeriod": "Handelstag",
-      "asOf": "2026-12-28T21:56:38+01:00",
-      "status": "closed",
-      "source": "https://de.marketscreener.com/kurs/aktie/NVIDIA-CORPORATION-57355629/kurse/57355630",
-      "sourceName": "MarketScreener / Börse Stuttgart"
+      "value": 141.08,
+      "currency": "USD",
+      "changePct": -0.54,
+      "changePeriod": "gegenüber vorherigem Handelsschluss",
+      "asOf": "2026-12-29T11:46:00-05:00",
+      "status": "open",
+      "source": "https://stockanalysis.com/stocks/nvda/history/?end=2026-11-23&p=custom&start=2026-11-20",
+      "sourceName": "Stock Analysis / Nasdaq"
     },
     {
       "symbol": "MRNA",
