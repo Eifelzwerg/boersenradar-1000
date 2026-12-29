@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T18:36:39Z",
-  "marketNote": "Recherche 29.12.2026 19:36 MEZ. Xetra geschlossen, US-Regelhandel geöffnet. BTC/EUR und Nvidia (Nasdaq, USD statt älterem Stuttgart-EUR-Kurs) aktualisiert; übrige Werte mit ursprünglicher Kurszeit und Status erhalten. Reuters zuletzt 11:45 EST: S&P 500 −0,27 %, Nasdaq Composite −0,23 %. Keine neu belegte Warnschwelle gegenüber letzter Prüfung. Kursdaten teils deutlich verzögert, keine Ausführungskurse.",
+  "checkedAt": "2026-12-29T19:36:38Z",
+  "marketNote": "Recherche 29.12.2026 20:36 MEZ. Xetra geschlossen, US-Regelhandel geöffnet. BTC/EUR und Nvidia aktualisiert; übrige Kurse mit ursprünglichen Zeitstempeln und Status erhalten (Status bezieht sich auf Kurszeit). Reuters meldet S&P 500 und Nasdaq jeweils rund −0,5 % im laufenden Handel; keine exakte individuelle Kurszeit oder Absolutwerte belegt. Keine neue eindeutig belegte Warnschwelle. Daten teils verzögert, keine Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45346.6743,
+      "value": 44955.522,
       "currency": "EUR",
-      "changePct": -0.64,
+      "changePct": -1.5,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T18:27:47+01:00",
+      "asOf": "2026-12-29T19:43:17+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
       "sourceName": "tagesschau / Infront"
@@ -72,13 +72,13 @@
       "symbol": "NVDA",
       "name": "Nvidia (Nasdaq)",
       "kind": "stock",
-      "value": 141.08,
+      "value": 139.72,
       "currency": "USD",
-      "changePct": -0.54,
+      "changePct": -1.5,
       "changePeriod": "gegenüber vorherigem Handelsschluss",
-      "asOf": "2026-12-29T11:46:00-05:00",
+      "asOf": "2026-12-29T14:21:00-05:00",
       "status": "open",
-      "source": "https://stockanalysis.com/stocks/nvda/history/?end=2026-11-23&p=custom&start=2026-11-20",
+      "source": "https://stockanalysis.com/stocks/nvda/history/?trk=article-ssr-frontend-pulse_little-text-block",
       "sourceName": "Stock Analysis / Nasdaq"
     },
     {
@@ -135,6 +135,14 @@
     }
   ],
   "news": [
+    {
+      "title": "US-Aktien im laufenden Handel schwächer",
+      "summary": "Reuters meldet rund 0,5 % Rückgang bei S&P 500 und Nasdaq sowie zehnjährige US-Renditen von 5,06 %. Bekannte KI- und Exportkontrollrisiken belasten. Individuelle Kurszeiten fehlen; keine neue Warnschwelle.",
+      "publishedAt": "29.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
     {
       "title": "Google meldet Diebstahl von Gemini-Modellcode",
       "summary": "Reuters berichtet über die Offenlegung eines Hackerangriffs mit Diebstahl von Code zweier Gemini-Modelle. Alphabet laut Bericht −1,4 %; individuelle Kurszeit und finanzielle Folgen nicht belegt. IonQ im selben Bericht +10,4 %, bereits bekannter Indexaufnahme-Katalysator. Nur Beobachtung.",
@@ -222,14 +230,6 @@
       "source": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
       "sourceName": "CoinDesk",
       "level": "info"
-    },
-    {
-      "title": "Weitere Tankerangriffe in der Straße von Hormus",
-      "summary": "Reuters meldet zwei weitere betroffene Tanker und steigende Ölpreise (US-Rohöl +1,3 %, Brent +1,2 %). Mögliche Auswirkungen auf Energie- und Transportaktien; genaue Kurszeiten und weitere Folgen offen. Nur Beobachtung.",
-      "publishedAt": "29.12.2026 (Veröffentlichungsuhrzeit nicht eindeutig belegt)",
-      "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
-      "sourceName": "Reuters",
-      "level": "alert"
     },
     {
       "title": "Asiatische Aktien erholen sich leicht",
