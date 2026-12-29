@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T20:36:38Z",
-  "marketNote": "Recherche 29.12.2026 21:36 MEZ. Xetra geschlossen, US-Regelhandel bis 22 Uhr geöffnet. BTC/EUR und S&P 500 mit neueren belegten Kurszeiten aktualisiert. Übrige Werte behalten Originalzeit und Status; Daten teils verzögert. Reuters meldet weiterhin Belastungen durch KI-Risiken und Renditen. Keine neue eindeutig belegte Warnschwelle bei Schwerpunktwerten. CoinGecko-Übersicht meldet Zcash +7,64 % und Hyperliquid −6,26 % über 24 Stunden, jedoch ohne individuelle Kurszeit; keine neue bestätigte Schwellenwarnung. Keine Ausführungskurse.",
+  "checkedAt": "2026-12-29T21:36:38Z",
+  "marketNote": "Recherche 29.12.2026 22:36 MEZ. Xetra und US-Regelhandel geschlossen. S&P 500 und Nasdaq Composite mit belegten Schlussständen um 22 Uhr MEZ aktualisiert. Übrige Werte behalten Originalzeit und damaligen Status; keine neuen verifizierten Einzelkurse. Krypto durchgehend handelbar. Keine neue Schwellenwarnung aus Schlusskursen. Meldung zur geplanten Liquidation des Dogecoin-ETF neu; Primärdokument noch nicht geprüft.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -46,27 +46,27 @@
       "symbol": "SPX",
       "name": "S&P 500",
       "kind": "index",
-      "value": 7377.49,
+      "value": 7393.4,
       "currency": "PTS",
-      "changePct": -0.56,
-      "changePeriod": "Handelstag",
-      "asOf": "2026-12-29T19:45:00+01:00",
-      "status": "open",
-      "source": "https://www.kapitalmarktexperten.de/maerkte/",
-      "sourceName": "Kapitalmarktexperten (verzögert)"
+      "changePct": -0.34,
+      "changePeriod": "gegenüber vorherigem Handelsschluss",
+      "asOf": "2026-12-29T22:00:00+01:00",
+      "status": "closed",
+      "source": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b",
+      "sourceName": "Wall Street Journal"
     },
     {
       "symbol": "IXIC",
       "name": "Nasdaq Composite",
       "kind": "index",
-      "value": 25056.538,
+      "value": 24936.33,
       "currency": "PTS",
-      "changePct": -0.14,
-      "changePeriod": "gegenüber vorherigem Handelsschluss (Eröffnung)",
-      "asOf": "2026-12-29T09:30:00-05:00",
-      "status": "open",
-      "source": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bopens%2Blower%2Bas%2BAI%2Btrade%2Bworries%2C%2Brising%2Byields%2Bhurt%2Brisk%2Bappetite/27521094.html",
-      "sourceName": "Reuters / StreetInsider"
+      "changePct": -0.61,
+      "changePeriod": "gegenüber vorherigem Handelsschluss",
+      "asOf": "2026-12-29T22:00:00+01:00",
+      "status": "closed",
+      "source": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b",
+      "sourceName": "Wall Street Journal"
     },
     {
       "symbol": "NVDA",
@@ -135,6 +135,22 @@
     }
   ],
   "news": [
+    {
+      "title": "21Shares Dogecoin-ETF: geplante Liquidation",
+      "summary": "Quantisnow meldet unter Verweis auf SEC-Formular 424B3 eine geplante Liquidation des TDOG mit letztem Handelstag 28.01.2027. Primärdokument noch nicht geprüft; keine belegte DOGE-Kursreaktion.",
+      "publishedAt": "29.12.2026, 16:24:09 EST",
+      "source": "https://quantisnow.com/insight/sec-form-424b3-filed-by-21shares-dogecoin-etf-6842609",
+      "sourceName": "Quantisnow",
+      "level": "info"
+    },
+    {
+      "title": "US-Regelhandel endet schwächer",
+      "summary": "S&P 500 −0,34 %, Nasdaq Composite −0,61 %. Höhere Renditen und schwache Technologieaktien belasten. Keine neue Schwellenwarnung.",
+      "publishedAt": "29.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Schlussstand 22:00 MEZ)",
+      "source": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b",
+      "sourceName": "Wall Street Journal",
+      "level": "info"
+    },
     {
       "title": "Kryptomarkt: Zcash und Hyperliquid mit größeren Ausschlägen",
       "summary": "CoinGecko-Übersicht meldet Zcash +7,64 % und Hyperliquid −6,26 % über 24 Stunden. Übersichtsstand 20:05 MEZ, individuelle Kurszeiten fehlen; keine bestätigte neue Schwellenwarnung.",
@@ -357,22 +373,6 @@
       "publishedAt": "27.12.2026, 16:20 EST",
       "source": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
       "sourceName": "The Block / Mempool",
-      "level": "info"
-    },
-    {
-      "title": "Trump will Chip-Exportkontrollgesetz ohne Unterschrift in Kraft treten lassen",
-      "summary": "Reuters meldet am Sonntag, dass Trump das Export Controls Modernization Act of 2026 ohne seine Unterschrift Gesetz werden lassen will. Die Regelung soll Kontrollen fortgeschrittener Chips und Produktionsausrüstung verschärfen. Noch keine bestätigte Inkraftsetzung oder reguläre Aktienkursreaktion; insbesondere Nvidia beobachten.",
-      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-      "sourceName": "Reuters",
-      "level": "alert"
-    },
-    {
-      "title": "Zcash-Fonds mit höheren Wochenzuflüssen als Bitcoin-ETFs",
-      "summary": "The Block berichtet auf Basis von SoSoValue über 20,5 Mio. USD Nettozuflüsse beim Grayscale-Zcash-Fonds gegenüber 7,4 Mio. USD bei Bitcoin-ETFs in der verkürzten Weihnachtswoche. Keine neue Tageskursreaktion belegt.",
-      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-      "sourceName": "The Block",
       "level": "info"
     }
   ]
