@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T04:36:38+01:00",
-  "marketNote": "Regulärer europäischer und US-Aktienhandel geschlossen; Krypto durchgehend geöffnet. BTC und ETH mit neueren EUR-Referenzkursen; keine garantierten Ausführungskurse. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Historische Intraday-Werte sind nicht aktuell handelbar. Reuters bestätigt die bereits erfassten US-Schlussbewegungen und leichte Erholung in Asien. Keine neue eindeutig belegte Warnschwelle der Schwerpunktwerte. Ältere Warnungen sind keine neuen Alarme.",
+  "checkedAt": "2026-12-29T05:36:39+01:00",
+  "marketNote": "Regulärer europäischer und US-Aktienhandel geschlossen; Krypto geöffnet. BTC mit neuerem EUR-Referenzkurs von tagesschau/Infront; ETH unverändert, da die neu gefundene Kursanzeige keine explizite Zeitzone nennt. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Historische Intraday-Werte sind nicht aktuell handelbar. Keine neue eindeutig belegte Warnschwelle der Schwerpunktwerte; bekannte Asien-Erholung und Chip-Export-Risiken erneut berichtet. Ältere Warnungen sind keine neuen Alarme.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45850.021,
+      "value": 46001.0278,
       "currency": "EUR",
-      "changePct": 0.46,
+      "changePct": 0.79,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T03:45:43+01:00",
+      "asOf": "2026-12-29T04:48:15+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/eu000a2yzk67-209320686/",
       "sourceName": "tagesschau / Infront / Crypto Finance"
