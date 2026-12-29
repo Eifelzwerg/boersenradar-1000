@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T08:05:24.331Z",
-  "marketNote": "Tatsächliche Recherche 29.12.2026: BTC/EUR mit neuer belegter Kurszeit 07:50 UTC aktualisiert; Prysmian-Schlussreferenz vom 28.12. ergänzt. DAX und US-Indizes mit ihren bisherigen belegten Schlussständen, übrige Kurse mit ursprünglicher Kurszeit und damaligem Status. Xetra regulär ab 09:00 MEZ, USA ab 15:30 MEZ; Kryptowährungen rund um die Uhr. Keine neue eindeutige jüngere ETH-Zahl mit Zeit und vergleichbarer Währung gegenüber gespeichertem Wert bestätigt, kein neuer Ausführungspreis. Reuters berichtet über asiatische Erholung und Ölversorgungssorgen; die Meldungen bereits im Monitor, keine erneute Warnung. Keine neue Warnschwelle bestätigt. Quelle: https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+  "checkedAt": "2026-12-29T08:36:38Z",
+  "marketNote": "Recherche 29.12.2026: ETH/EUR und STOXX 600 mit belegten Kurszeiten ergänzt. BTC/EUR bleibt beim letzten belegten EUR-Wert; neuere USD-Referenz nicht direkt vergleichbar. DAX, US-Indizes und Einzelaktien mangels neuer eindeutig zeitgestempelter Werte unverändert, historische Statusangaben gelten zur jeweiligen Kurszeit. Xetra regulär geöffnet, US-Regelhandel ab 15:30 MEZ, Krypto durchgehend. Keine neue Warnschwelle bestätigt. Prozentangabe ETH wegen widersprüchlicher Vergleichsbasis nicht übernommen.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1581.5,
-      "currency": "USD",
-      "changePct": 1.1,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-29T04:00:00Z",
+      "value": 1449.47,
+      "currency": "EUR",
+      "changePct": null,
+      "changePeriod": "Vergleichsbasis nicht eindeutig",
+      "asOf": "2026-12-29T08:09:09Z",
       "status": "open",
-      "source": "https://www.top100cex.com/crypto-market-today",
-      "sourceName": "Top100CEX / CoinGecko (Referenzkurs)"
+      "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "DAX",
@@ -106,9 +106,30 @@
       "status": "closed",
       "source": "https://www.borsaitaliana.it/borsa/azioni/dati-completi.html?isin=IT0004176001&mic=MTAA",
       "sourceName": "Borsa Italiana / Euronext Milan"
+    },
+    {
+      "symbol": "STOXX600",
+      "name": "STOXX Europe 600",
+      "kind": "index",
+      "value": 663.13,
+      "currency": "PTS",
+      "changePct": 0.2,
+      "changePeriod": "Handelstag",
+      "asOf": "2026-12-29T08:06:00Z",
+      "status": "open",
+      "source": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
+      "sourceName": "Reuters"
     }
   ],
   "news": [
+    {
+      "title": "Europäische Aktien starten leicht höher",
+      "summary": "STOXX 600 um 08:06 GMT bei 663,13 Punkten (+0,2 %). Energie- und Technologiewerte legen zu, Reiseaktien schwächer. Bekannte geopolitische Risiken bleiben bestehen.",
+      "publishedAt": "29.12.2026 (Berichtsuhrzeit nicht belegt; Indexkurs 08:06 GMT)",
+      "source": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
     {
       "title": "Zcash führt Erholung am Kryptomarkt an",
       "summary": "CoinDesk meldet Zcash rund 828 USD und +5 %, Bitcoin rund 49.200 USD und +1 %. Vergleichszeitraum und individuelle Kurszeit nicht eindeutig ausgewiesen; keine neue Schwellenwarnung. Nachfrage laut zitiertem Analysten weiterhin schwach.",
@@ -340,14 +361,6 @@
       "source": "https://vneconomics.com/en/tin-tai-san-so-ngay-2026-12-26/",
       "sourceName": "VNEconomics",
       "level": "info"
-    },
-    {
-      "title": "Bitcoin erreicht Zweiwochenhoch über 50.600 USD",
-      "summary": "CoinDesk berichtet von knapp 5 % Plus in 24 Stunden und einem Anstieg von Zcash um 15 %. Geringe Feiertagsliquidität erhöht die Unsicherheit. Der genaue aktuelle Kurszeitpunkt ist nicht belegt; das Hoch ist kein Ausführungskurs.",
-      "publishedAt": "25.12.2026, 12:15 MEZ (Artikelaktualisierung)",
-      "source": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "sourceName": "CoinDesk",
-      "level": "alert"
     }
   ]
 }
