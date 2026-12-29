@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T09:36:38Z",
-  "marketNote": "Recherche 29.12.2026: DAX mit neuer Xetra-Notierung 09:16 MEZ aktualisiert. BTC/USD-Referenz 48.580,90 um 09:31 MEZ laut VR-ProfiBroker; BTC/EUR und ETH/EUR mangels neuer eindeutig zeitgestempelter EUR-Werte unverändert. US-Regelhandel ab 15:30 MEZ, Xetra geöffnet, Krypto durchgehend. Übrige Kurse mit ursprünglichen Zeiten und historischem Status bewahrt. Keine neue Warnschwelle der Schwerpunktwerte bestätigt.",
+  "checkedAt": "2026-12-29T10:36:39Z",
+  "marketNote": "Recherche 29.12.2026, 11:36 MEZ: BTC/USD um 09:41 MEZ bei 48.673,88 USD (−0,76 % gegenüber Vortageskurs). EUR-Kurse und übrige Schwerpunktwerte mangels neuer eindeutig zeitgestempelter Notierungen mit ursprünglichen Kurszeiten und historischem Status bewahrt. Xetra geöffnet, US-Regelhandel ab 15:30 MEZ, Krypto durchgehend. Keine neue bestätigte Warnschwelle der Schwerpunktwerte. Quellen berichten unterschiedliche ETF-Flusszeiträume.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -119,9 +119,30 @@
       "status": "open",
       "source": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
       "sourceName": "Reuters"
+    },
+    {
+      "symbol": "BTCUSD",
+      "name": "Bitcoin (USD-Referenz)",
+      "kind": "crypto",
+      "value": 48673.88,
+      "currency": "USD",
+      "changePct": -0.76,
+      "changePeriod": "gegenüber Vortageskurs",
+      "asOf": "2026-12-29T09:41:00+01:00",
+      "status": "open",
+      "source": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-bei-48-700-us-dollar-etf-zufluesse-und-fed-protokoll-im-fokus-00-16136216",
+      "sourceName": "finanzen.net"
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin: ETF-Zuflüsse und Fed-Protokoll im Fokus",
+      "summary": "Finanzen.net meldet unter Berufung auf SoSoValue rund 148 Mio. USD Nettozuflüsse bei US-Spot-Bitcoin-ETFs am Montag. Das Fed-Protokoll wird am 30.12. um 20 Uhr MEZ erwartet. BTC/USD −0,76 % gegenüber Vortageskurs um 09:41 MEZ.",
+      "publishedAt": "29.12.2026, 09:45 MEZ",
+      "source": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-bei-48-700-us-dollar-etf-zufluesse-und-fed-protokoll-im-fokus-00-16136216",
+      "sourceName": "finanzen.net / SoSoValue",
+      "level": "info"
+    },
     {
       "title": "Bitcoin bleibt unter 49.000 USD",
       "summary": "Investing.com berichtet über schwache Spotnachfrage und ETF-Abflüsse. Kein neuer Schwellenalarm; EUR-Kurs mangels eindeutiger neuer Kurszeit unverändert.",
@@ -352,14 +373,6 @@
       "publishedAt": "26.12.2026 (Uhrzeit nicht belegt; Ereignis 25.12.)",
       "source": "https://panews.io/articles/01a2b013-8a39-7703-93b1-4d8b93160997",
       "sourceName": "PANews",
-      "level": "info"
-    },
-    {
-      "title": "Bitcoin nach dem Weihnachts-Optionsverfall schwächer",
-      "summary": "Am 25.12. schloss der BTC/USD-Referenzmarkt bei 49.907,12 USD; am 26.12. um 14:49 MEZ lag der Kurs bei 49.369,66 USD (−1,08 % zum vorherigen Schluss). Der Markt bleibt am Wochenende anfällig für Schwankungen. Ein ursächlicher Zusammenhang mit dem Optionsverfall ist nicht gesichert.",
-      "publishedAt": "26.12.2026 (Kurszeit 14:49 MEZ; Berichtsuhrzeit nicht belegt)",
-      "source": "https://twelvedata.com/markets/558517/crypto/binance/btc-usd/historical-data",
-      "sourceName": "Twelve Data / Binance",
       "level": "info"
     }
   ]
