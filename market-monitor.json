@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T00:36:39+01:00",
-  "marketNote": "Regulärer europäischer und US-Aktienhandel geschlossen; Krypto durchgehend geöffnet. BTC und ETH mit neuerem USD-Referenzstand, keine neueren eindeutig belegten EUR-Kurse gefunden. Nvidia jetzt EUR-Referenz der Börse Stuttgart, nicht direkt mit früherem USD-Kurs vergleichbar. Übrige Kurse mit ursprünglicher Messzeit und Status erhalten. Keine neuen eindeutig belegten außergewöhnlichen Ereignisse oder Warnschwellen; ältere Meldungen bleiben erhalten. Keine Live-Ausführungskurse.",
+  "checkedAt": "2026-12-29T02:36:37+01:00",
+  "marketNote": "Regulärer europäischer und US-Aktienhandel geschlossen; Krypto durchgehend geöffnet. BTC und ETH mit neueren EUR-Referenzwerten, unterschiedlichen Vergleichszeiträumen und möglicher Datenverzögerung; keine Ausführungskurse. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Keine neue außergewöhnliche Bewegung der Schwerpunktwerte oder eindeutig neue materielle Meldung verifiziert. Ältere Warnungen sind keine neuen Alarme.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 48706,
-      "currency": "USD",
-      "changePct": -2.1,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-28T21:15:00Z",
+      "value": 45901.8599,
+      "currency": "EUR",
+      "changePct": 0.6,
+      "changePeriod": "gegenüber Vortagesschluss",
+      "asOf": "2026-12-29T01:00:15+01:00",
       "status": "open",
-      "source": "https://altverdict.com/wrap/2026-12-29/",
-      "sourceName": "AltVerdict (öffentlicher Preisfeed, Referenzwert)"
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
+      "sourceName": "tagesschau / Infront / Crypto Finance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1558,
-      "currency": "USD",
-      "changePct": -1.9,
+      "value": 1472.62,
+      "currency": "EUR",
+      "changePct": -0.02,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-28T21:15:00Z",
+      "asOf": "2026-12-29T00:17:00Z",
       "status": "open",
-      "source": "https://altverdict.com/wrap/2026-12-29/",
-      "sourceName": "AltVerdict (öffentlicher Preisfeed, Referenzwert)"
+      "source": "https://coinmarketcap.com/de/converter/ethereum/eur/",
+      "sourceName": "CoinMarketCap (Referenz-Umrechnungskurs)"
     },
     {
       "symbol": "DAX",
