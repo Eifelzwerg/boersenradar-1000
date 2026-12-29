@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T05:36:39+01:00",
-  "marketNote": "Regulärer europäischer und US-Aktienhandel geschlossen; Krypto geöffnet. BTC mit neuerem EUR-Referenzkurs von tagesschau/Infront; ETH unverändert, da die neu gefundene Kursanzeige keine explizite Zeitzone nennt. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Historische Intraday-Werte sind nicht aktuell handelbar. Keine neue eindeutig belegte Warnschwelle der Schwerpunktwerte; bekannte Asien-Erholung und Chip-Export-Risiken erneut berichtet. Ältere Warnungen sind keine neuen Alarme.",
+  "checkedAt": "2026-12-29T06:36:38+01:00",
+  "marketNote": "Regulärer europäischer und US-Aktienhandel noch geschlossen, Kryptowährungen geöffnet. BTC mit neuerem EUR-Referenzkurs von tagesschau/Infront. ETH mit neuerem USD-Referenzstand von CoinGecko über Top100CEX, da kein neuerer eindeutig zeitgestempelter EUR-Kurs vorliegt. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten; historische Intraday-Werte sind nicht aktuell handelbar. CoinDesk meldet Zcash +5 %, jedoch ohne eindeutigen Vergleichszeitraum oder Tickzeit, daher keine neue Schwellenwarnung. Reuters meldet weitere Tankerangriffe in der Straße von Hormus; mögliche Auswirkungen auf Energie und Transport, keine neue bestätigte Aktienkursreaktion.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46001.0278,
+      "value": 46134.1342,
       "currency": "EUR",
-      "changePct": 0.79,
+      "changePct": 1.08,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T04:48:15+01:00",
+      "asOf": "2026-12-29T05:46:43+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/eu000a2yzk67-209320686/",
       "sourceName": "tagesschau / Infront / Crypto Finance"
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1474.38,
-      "currency": "EUR",
-      "changePct": 0.85,
+      "value": 1581.5,
+      "currency": "USD",
+      "changePct": 1.1,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-29T02:42:00Z",
+      "asOf": "2026-12-29T04:00:00Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/de/converter/ethereum/eur/",
-      "sourceName": "CoinMarketCap (Referenz-Umrechnungskurs)"
+      "source": "https://www.top100cex.com/crypto-market-today",
+      "sourceName": "Top100CEX / CoinGecko (Referenzkurs)"
     },
     {
       "symbol": "DAX",
@@ -96,6 +96,22 @@
     }
   ],
   "news": [
+    {
+      "title": "Zcash führt Erholung am Kryptomarkt an",
+      "summary": "CoinDesk meldet Zcash rund 828 USD und +5 %, Bitcoin rund 49.200 USD und +1 %. Vergleichszeitraum und individuelle Kurszeit nicht eindeutig ausgewiesen; keine neue Schwellenwarnung. Nachfrage laut zitiertem Analysten weiterhin schwach.",
+      "publishedAt": "29.12.2026, 00:10 EST",
+      "source": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "sourceName": "CoinDesk",
+      "level": "info"
+    },
+    {
+      "title": "Weitere Tankerangriffe in der Straße von Hormus",
+      "summary": "Reuters meldet zwei weitere betroffene Tanker und steigende Ölpreise (US-Rohöl +1,3 %, Brent +1,2 %). Mögliche Auswirkungen auf Energie- und Transportaktien; genaue Kurszeiten und weitere Folgen offen. Nur Beobachtung.",
+      "publishedAt": "29.12.2026 (Veröffentlichungsuhrzeit nicht eindeutig belegt)",
+      "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+      "sourceName": "Reuters",
+      "level": "alert"
+    },
     {
       "title": "Asiatische Aktien erholen sich leicht",
       "summary": "Reuters berichtet über eine leichte Erholung in Asien bei ausbleibender unmittelbarer kubanischer Gegenreaktion. Chip-Exportbeschränkungen bleiben ein bekanntes Risiko. Keine neue Warnschwelle der Schwerpunktwerte belegt.",
@@ -319,22 +335,6 @@
       "source": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
       "sourceName": "CoinDesk",
       "level": "alert"
-    },
-    {
-      "title": "Bitcoin: großer Optionsverfall am Feiertag",
-      "summary": "Rund 9,2 Mrd. USD an Bitcoin-Optionen sollten heute auf Deribit ablaufen. Geringe Feiertagsliquidität und mögliche Kurslücken bei Krypto-Aktien am nächsten Handelstag verdienen Aufmerksamkeit. Die tatsächliche Marktreaktion ist nicht verifiziert.",
-      "publishedAt": "25.12.2026 (Uhrzeit nicht eindeutig)",
-      "source": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/",
-      "sourceName": "investingLive",
-      "level": "alert"
-    },
-    {
-      "title": "Chip-Exportbeschränkungen bleiben Risiko für Halbleiter",
-      "summary": "Reuters berichtet über mögliche chinesische Gegenmaßnahmen gegen US-Beschränkungen für fortgeschrittene KI-Chips trotz verlängertem Handelsfrieden. Keine bestätigte neue Gegenmaßnahme; US-Börsen heute geschlossen.",
-      "publishedAt": "24.12.2026 (Uhrzeit nicht eindeutig)",
-      "source": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
-      "sourceName": "Reuters",
-      "level": "info"
     }
   ]
 }
