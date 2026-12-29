@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T06:36:38+01:00",
-  "marketNote": "Regulärer europäischer und US-Aktienhandel noch geschlossen, Kryptowährungen geöffnet. BTC mit neuerem EUR-Referenzkurs von tagesschau/Infront. ETH mit neuerem USD-Referenzstand von CoinGecko über Top100CEX, da kein neuerer eindeutig zeitgestempelter EUR-Kurs vorliegt. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten; historische Intraday-Werte sind nicht aktuell handelbar. CoinDesk meldet Zcash +5 %, jedoch ohne eindeutigen Vergleichszeitraum oder Tickzeit, daher keine neue Schwellenwarnung. Reuters meldet weitere Tankerangriffe in der Straße von Hormus; mögliche Auswirkungen auf Energie und Transport, keine neue bestätigte Aktienkursreaktion.",
+  "checkedAt": "2026-12-29T07:36:38+01:00",
+  "marketNote": "Regulärer Xetra- und US-Handel noch geschlossen; Kryptohandel geöffnet. BTC-Referenzkurs aktualisiert (tagesschau/Infront, zeitverzögert); übrige Kurse mit ursprünglicher Kurszeit und damaligem Status erhalten. Kein aktueller Ausführungspreis. ETH-EUR-Angabe ohne eindeutige Zeitzone nicht übernommen. Reuters bestätigt bereits gemeldete Ölversorgungssorgen; keine erneute Warnung. Heute regulärer Handel, Xetra ab 09:00, USA ab 15:30 MEZ. Quelle Handelskalender: https://www.cashmarket.deutsche-boerse.com/resource/blob/4481272/0b9e7b9077d51d574b42224af5f425c9/data/deutsche-Boerse-Handelskalender-2026.pdf",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46134.1342,
+      "value": 46031.2648,
       "currency": "EUR",
-      "changePct": 1.08,
+      "changePct": 0.86,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T05:46:43+01:00",
+      "asOf": "2026-12-29T06:48:45+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/eu000a2yzk67-209320686/",
       "sourceName": "tagesschau / Infront / Crypto Finance"
