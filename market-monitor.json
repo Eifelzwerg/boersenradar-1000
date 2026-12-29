@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T11:36:38Z",
-  "marketNote": "Recherche 29.12.2026, 12:36 MEZ: DAX und BTC/EUR mit neueren zeitgestempelten Notierungen von tagesschau/Infront aktualisiert; Daten können verzögert sein. Xetra geöffnet, US-Regelhandel ab 15:30 MEZ, Krypto durchgehend. Übrige Werte mit originaler Kurszeit und historischem Status bewahrt, insbesondere US-Schlussstände und ältere Einzelaktien. Keine neue bestätigte Warnschwelle. Geringe Jahresendliquidität; keine Echtzeitgarantie.",
+  "checkedAt": "2026-12-29T12:36:38Z",
+  "marketNote": "Recherche 29.12.2026, 13:36 MEZ: DAX und BTC/USD mit neueren belegten Kurszeiten aktualisiert. BTC/USD-Vergleichsbasis nicht eindeutig, daher keine Prozentangabe. BTC/EUR, ETH und übrige Werte mit originaler Kurszeit und historischem Status bewahrt; keine neueren eindeutigen Notierungen verfügbar. Xetra geöffnet, US-Regelhandel ab 15:30 MEZ, Krypto durchgehend. Daten möglicherweise verzögert, geringe Jahresendliquidität. Keine neue bestätigte Warnschwelle.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -33,11 +33,11 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26489.4,
+      "value": 26458.86,
       "currency": "PTS",
-      "changePct": 0.13,
+      "changePct": 0.02,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T11:05:16+01:00",
+      "asOf": "2026-12-29T12:54:37+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/204422780/",
       "sourceName": "tagesschau / Infront"
@@ -124,17 +124,25 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 48673.88,
+      "value": 48334.51,
       "currency": "USD",
-      "changePct": -0.76,
-      "changePeriod": "gegenüber Vortageskurs",
-      "asOf": "2026-12-29T09:41:00+01:00",
+      "changePct": null,
+      "changePeriod": "Vergleichsbasis nicht eindeutig",
+      "asOf": "2026-12-29T11:46:43Z",
       "status": "open",
-      "source": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-bei-48-700-us-dollar-etf-zufluesse-und-fed-protokoll-im-fokus-00-16136216",
-      "sourceName": "finanzen.net"
+      "source": "https://de.finance.yahoo.com/quote/BTC-USD/history/",
+      "sourceName": "Yahoo Finance"
     }
   ],
   "news": [
+    {
+      "title": "US-Futures leicht schwächer; US-Rendite über 5 Prozent",
+      "summary": "Reuters meldet steigende zehnjährige US-Staatsanleiherenditen über 5 % und anhaltende Belastungen durch bekannte Chip-Exportpläne. Nvidia vorbörslich unverändert laut Bericht; keine eindeutig zeitgestempelte neue Warnschwelle.",
+      "publishedAt": "29.12.2026, 06:26 (Zeitzone der Veröffentlichung nicht ausgewiesen)",
+      "source": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+      "sourceName": "Reuters / Investing.com",
+      "level": "info"
+    },
     {
       "title": "Nordex erhält zwei Aufträge in Spanien",
       "summary": "RTTNews berichtet über zwei Windkraftaufträge mit insgesamt rund 165 MW; Aktie im Bericht +1,4 %. Individuelle Kurszeit fehlt, keine neue Warnschwelle.",
@@ -366,14 +374,6 @@
       "source": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
       "sourceName": "Reuters",
       "level": "info"
-    },
-    {
-      "title": "Nvidia untersucht Vorwürfe zu Chip-Vertriebswegen",
-      "summary": "The Times berichtet, dass Nvidia eine interne Untersuchung zu möglichen Bestechungsfällen im Chipvertrieb eingeleitet hat. Die unabhängigen Direktoren hätten einen ehemaligen US-Staatsanwalt mit der Untersuchung beauftragt. Die zugrunde liegenden Vorwürfe sind nicht bewiesen; keine bestätigte Schadenshöhe oder Kursreaktion.",
-      "publishedAt": "26.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.thetimes.com/uk/crime/article/kinahan-cartel-nvidia-ai-chips-trchp7p7b",
-      "sourceName": "The Times",
-      "level": "alert"
     }
   ]
 }
