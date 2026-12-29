@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T15:36:38Z",
-  "marketNote": "Recherche 29.12.2026, 16:36 MEZ: US-Regelhandel und Xetra geöffnet. S&P 500 und Nasdaq Composite mit belegten Eröffnungsständen aktualisiert; keine Live-Ticks. Übrige Kurse mangels neuer eindeutig zeitgestempelter Werte unverändert mit ursprünglicher Kurszeit und Status. Steigende US-Renditen und bekannte Chip-Exportrisiken belasten die Stimmung. Keine neue bestätigte Warnschwelle.",
+  "checkedAt": "2026-12-29T16:36:38Z",
+  "marketNote": "Recherche 29.12.2026, 17:36 MEZ. US-Regelhandel geöffnet; Xetra regulärer Handel beendet. BTC und DAX mit neueren belegten Intraday-Werten, DAX noch kein Schlusskurs. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status beibehalten; keine Live-Ausführungskurse. US-Indizes laut Reuters im Vormittagshandel leicht schwächer. Neue Beobachtung: Coinbase-Sicherheitsvorfall und IonQ-Indexaufnahme.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45156.3868,
+      "value": 45166.6716,
       "currency": "EUR",
-      "changePct": -1.06,
+      "changePct": -1.04,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T14:49:15+01:00",
+      "asOf": "2026-12-29T16:37:47+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
       "sourceName": "tagesschau"
@@ -33,14 +33,14 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26462.08,
+      "value": 26531.35,
       "currency": "PTS",
-      "changePct": 0.03,
+      "changePct": 0.29,
       "changePeriod": "gegenüber Vortag",
-      "asOf": "2026-12-29T14:50:13+01:00",
+      "asOf": "2026-12-29T16:54:17+01:00",
       "status": "open",
-      "source": "https://live.deutsche-boerse.com/",
-      "sourceName": "Deutsche Börse"
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/de0008469008-204422780/",
+      "sourceName": "tagesschau / Infront"
     },
     {
       "symbol": "SPX",
@@ -135,6 +135,22 @@
     }
   ],
   "news": [
+    {
+      "title": "Coinbase bestätigt Sicherheitsvorfall",
+      "summary": "Coinbase bestätigt den Verlust eigener Mittel durch einen Vorfall am 25.12.; laut WSJ wird der Schaden auf rund 86 Mio. USD geschätzt, die genaue Summe ist nicht bestätigt. Kundengelder laut Unternehmen nicht betroffen. Nur Beobachtung.",
+      "publishedAt": "29.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06",
+      "sourceName": "Wall Street Journal",
+      "level": "alert"
+    },
+    {
+      "title": "IonQ steigt nach angekündigter Indexaufnahme",
+      "summary": "Reuters meldet rund 14,5 % Kursgewinn im US-Vormittagshandel nach angekündigter Aufnahme in den S&P MidCap 400. Exakte Kurszeit fehlt; kein neuer Kursdatensatz. Nur Beobachtung.",
+      "publishedAt": "29.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "sourceName": "Reuters",
+      "level": "alert"
+    },
     {
       "title": "Wall Street eröffnet leicht schwächer",
       "summary": "Reuters meldet zur Eröffnung S&P 500 −0,16 % und Nasdaq Composite −0,14 %. Steigende Anleiherenditen und bekannte Chip-Exportpläne belasten die Stimmung. Keine neue Warnschwelle.",
@@ -357,22 +373,6 @@
       "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
       "source": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
       "sourceName": "Reuters",
-      "level": "info"
-    },
-    {
-      "title": "US-Value-Aktien übertreffen Wachstumsaktien im Jahresverlauf",
-      "summary": "Financial Times berichtet über einen Anstieg des Russell 1000 Value um 21,8 % gegenüber einem Rückgang des Growth-Index um 4,5 % im bisherigen Jahresverlauf. Rückblick, keine neue Tagesbewegung.",
-      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc",
-      "sourceName": "Financial Times",
-      "level": "info"
-    },
-    {
-      "title": "Gewinnwachstum im S&P 500 stark von KI-Chipherstellern abhängig",
-      "summary": "MarketWatch berichtet über FactSet-Prognosen, wonach das erwartete Gewinnwachstum 2027 ohne Nvidia und Micron deutlich geringer ausfällt (9,5 % statt 16,4 %). Prognosen, keine realisierten Gewinne oder neue Kursreaktion.",
-      "publishedAt": "27.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0",
-      "sourceName": "MarketWatch / FactSet",
       "level": "info"
     }
   ]
