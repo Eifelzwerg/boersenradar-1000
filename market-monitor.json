@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T02:36:37+01:00",
-  "marketNote": "Regulärer europäischer und US-Aktienhandel geschlossen; Krypto durchgehend geöffnet. BTC und ETH mit neueren EUR-Referenzwerten, unterschiedlichen Vergleichszeiträumen und möglicher Datenverzögerung; keine Ausführungskurse. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Keine neue außergewöhnliche Bewegung der Schwerpunktwerte oder eindeutig neue materielle Meldung verifiziert. Ältere Warnungen sind keine neuen Alarme.",
+  "checkedAt": "2026-12-29T03:36:38+01:00",
+  "marketNote": "Regulärer europäischer und US-Aktienhandel geschlossen; Krypto durchgehend geöffnet. BTC-EUR mit neuerem zeitgestempeltem Referenzwert; ETH-EUR und übrige Kurse mangels eindeutig neuerer vergleichbarer Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Historische Intraday-Werte sind keine aktuellen Ausführungskurse. Keine neue außergewöhnliche Bewegung der Schwerpunktwerte verifiziert. Ältere Warnungen sind keine neuen Alarme.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45901.8599,
+      "value": 45969.6528,
       "currency": "EUR",
-      "changePct": 0.6,
+      "changePct": 0.72,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T01:00:15+01:00",
+      "asOf": "2026-12-29T02:14:45+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
       "sourceName": "tagesschau / Infront / Crypto Finance"
@@ -96,6 +96,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Asiatische Aktien erholen sich leicht",
+      "summary": "Reuters berichtet über eine leichte Erholung in Asien bei ausbleibender unmittelbarer kubanischer Gegenreaktion. Chip-Exportbeschränkungen bleiben ein bekanntes Risiko. Keine neue Warnschwelle der Schwerpunktwerte belegt.",
+      "publishedAt": "29.12.2026, 07:36 IST (02:06 UTC; Aktualisierung)",
+      "source": "https://www.business-standard.com/amp/markets/news/asian-shares-edge-higher-as-traders-assess-cuba-strike-china-ai-chip-curbs-126122900049_1.html",
+      "sourceName": "Reuters / Business Standard",
+      "level": "info"
+    },
     {
       "title": "Seltene-Erden-Aktien steigen angesichts möglicher Handelsbeschränkungen",
       "summary": "Reuters berichtet über Kursgewinne bei Seltene-Erden-Unternehmen aufgrund möglicher chinesischer Gegenmaßnahmen. Nexqual meldet USA Rare Earth bei 6,96 USD (+14,11 % zum vorherigen Handelstag) mit Datenstand 19:08 UTC; individuelle Tickzeit nicht ausgewiesen. Keine bestätigte neue Exportbeschränkung. Nur Beobachtung.",
@@ -326,14 +334,6 @@
       "publishedAt": "24.12.2026 (Uhrzeit nicht eindeutig)",
       "source": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
       "sourceName": "Reuters",
-      "level": "info"
-    },
-    {
-      "title": "US-Börsen mit Gewinnen in die Weihnachtspause",
-      "summary": "Der S&P 500 und Nasdaq schlossen am 24.12. höher. Am 25.12. findet kein regulärer US-Aktienhandel statt. Das ist keine neue Kaufempfehlung.",
-      "publishedAt": "24.12.2026, 19:26 MEZ",
-      "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
-      "sourceName": "Associated Press",
       "level": "info"
     }
   ]
