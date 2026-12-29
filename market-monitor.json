@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T22:36:38Z",
-  "marketNote": "Recherche 29.12.2026 23:36 MEZ. Europäischer und US-Regelhandel geschlossen; Krypto durchgehend handelbar. Keine neu belegte Warnschwelle der Schwerpunktwerte. Ältere Kurse behalten Originalzeit und damaligen Status; keine frischen eindeutig zeitgestempelten EUR-Kurse oder Aktienkurse bestätigt. Finanzen.net meldet BTC 48.265,24 USD und ETH 1.548,32 USD um 12:31 MEZ, beide rund 1,6 % unter Vortag; bestehende neuere BTC-USD-Referenz bleibt erhalten. Keine Live-Ausführungskurse.",
+  "checkedAt": "2026-12-29T23:36:38Z",
+  "marketNote": "Recherche 30.12.2026 00:36 MEZ. Europa und US-Regelhandel geschlossen; Krypto handelbar. BTC-EUR aktualisiert (Infront); BTC-USD aus CoinMarketCap mit ausgewiesenem Datenstand, ohne nicht eindeutig USD-bezogene Prozentänderung. ETH-EUR und übrige Kurse behalten Originalzeit und damaligen Status, da keine eindeutig neueren Kurszeiten mit hinreichend belegter Zeitzone vorliegen. Reuters bestätigt US-Schlussstände. AP meldet Moderna +6,9 % und Okta +5 % zum abgeschlossenen Handel; keine neue Live-Warnung. Keine Live-Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 44917.6965,
+      "value": 45331.8443,
       "currency": "EUR",
-      "changePct": -1.58,
+      "changePct": -0.68,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T20:27:19+01:00",
+      "asOf": "2026-12-29T23:30:17+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
       "sourceName": "tagesschau / Infront"
@@ -124,17 +124,25 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 48334.51,
+      "value": 48218.88,
       "currency": "USD",
       "changePct": null,
-      "changePeriod": "Vergleichsbasis nicht eindeutig",
-      "asOf": "2026-12-29T11:46:43Z",
+      "changePeriod": "USD-Vergleichsbasis nicht eindeutig",
+      "asOf": "2026-12-29T22:22:00Z",
       "status": "open",
-      "source": "https://de.finance.yahoo.com/quote/BTC-USD/history/",
-      "sourceName": "Yahoo Finance"
+      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
+      "sourceName": "CoinMarketCap"
     }
   ],
   "news": [
+    {
+      "title": "US-Schluss: Moderna und Okta gegen den Markttrend",
+      "summary": "AP meldet Moderna +6,9 % und Okta +5 % im abgeschlossenen US-Handel. Keine individuellen Kurszeiten oder neuen Auslöser eindeutig belegt; keine neue Live-Warnung.",
+      "publishedAt": "29.12.2026 (US-Handelsschluss; Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
+      "sourceName": "Associated Press",
+      "level": "info"
+    },
     {
       "title": "21Shares Dogecoin-ETF: geplante Liquidation",
       "summary": "Quantisnow meldet unter Verweis auf SEC-Formular 424B3 eine geplante Liquidation des TDOG mit letztem Handelstag 28.01.2027. Primärdokument noch nicht geprüft; keine belegte DOGE-Kursreaktion.",
@@ -365,14 +373,6 @@
       "publishedAt": "28.12.2026 (Uhrzeit nicht belegt)",
       "source": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
       "sourceName": "Reuters",
-      "level": "info"
-    },
-    {
-      "title": "Bitcoin-Mining-Schwierigkeit sinkt erneut",
-      "summary": "Die automatische Anpassung am Block 981792 senkte die Mining-Schwierigkeit um 5,94 %. Das deutet auf Druck bei Minern hin, erleichtert aber den verbleibenden Betreibern die Produktion. Keine entsprechende BTC-Kursbewegung belegt.",
-      "publishedAt": "27.12.2026, 16:20 EST",
-      "source": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-      "sourceName": "The Block / Mempool",
       "level": "info"
     }
   ]
