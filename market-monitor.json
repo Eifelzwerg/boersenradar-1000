@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T15:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 15:36 MEZ. Xetra-Jahresendhandel beendet; gespeicherter DAX-Intradaykurs ist kein Schlusskurs. US-Regelhandel seit 15:30 Uhr, noch keine eindeutig zeitgestempelten neuen US-Kurse belegt. BTC/EUR und ETH/EUR aktualisiert, widersprüchliche Prozentbasis ausgelassen. Übrige Kurszeiten und Status unverändert; ältere Werte nicht live. Fed-Protokoll 20 Uhr erwartet. Neuer Unternehmensverkauf Stellantis/Samsung SDI.",
+  "checkedAt": "2026-12-30T16:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 16:36 MEZ. Xetra-Jahreshandel beendet; DAX gemeldeter Schlussstand laut dpa-AFX um 14:25 MEZ, keine Live-Notierung. US-Indizes mit Eröffnungsständen 15:30 MEZ, nicht live. BTC und ETH aktualisiert, Prozentbasis widersprüchlich. Nvidia und übrige Werte mangels neuer eindeutig belegter Kurszeiten unverändert. Fed-Protokoll 20 Uhr erwartet. Keine neue bestätigte Warnschwelle.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45760.25,
+      "value": 46009.2,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T13:27:09Z",
+      "asOf": "2026-12-30T14:49:12Z",
       "status": "open",
-      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/?trk=article-ssr-frontend-pulse_little-text-block",
+      "source": "https://uk.finance.yahoo.com/quote/BTC-EUR/history/",
       "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1483.7,
+      "value": 1489.89,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T13:30:40Z",
+      "asOf": "2026-12-30T14:36:07Z",
       "status": "open",
       "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
       "sourceName": "Yahoo Finance"
@@ -33,40 +33,40 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26570.1,
+      "value": 26585.06,
       "currency": "PTS",
-      "changePct": 0.29,
+      "changePct": 0.35,
       "changePeriod": "gegenüber Vortag",
-      "asOf": "2026-12-30T12:38:05+01:00",
-      "status": "open",
-      "source": "https://www.boerse-stuttgart.de/de-de/produkte/indizes/846900-dax/",
-      "sourceName": "Börse Stuttgart / Xetra"
+      "asOf": "2026-12-30T14:25:00+01:00",
+      "status": "closed",
+      "source": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027",
+      "sourceName": "AktienCheck / dpa-AFX (gemeldeter Schlussstand)"
     },
     {
       "symbol": "SPX",
       "name": "S&P 500",
       "kind": "index",
-      "value": 7393.4,
+      "value": 7397.32,
       "currency": "PTS",
-      "changePct": -0.34,
-      "changePeriod": "gegenüber vorherigem Handelsschluss",
-      "asOf": "2026-12-29T22:00:00+01:00",
-      "status": "closed",
-      "source": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b",
-      "sourceName": "Wall Street Journal"
+      "changePct": 0.05,
+      "changePeriod": "gegenüber vorherigem Schluss",
+      "asOf": "2026-12-30T09:30:00-05:00",
+      "status": "open",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-open-higher-143353264.html",
+      "sourceName": "Reuters / Yahoo Finance"
     },
     {
       "symbol": "IXIC",
       "name": "Nasdaq Composite",
       "kind": "index",
-      "value": 24936.33,
+      "value": 24973.02,
       "currency": "PTS",
-      "changePct": -0.61,
-      "changePeriod": "gegenüber vorherigem Handelsschluss",
-      "asOf": "2026-12-29T22:00:00+01:00",
-      "status": "closed",
-      "source": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b",
-      "sourceName": "Wall Street Journal"
+      "changePct": 0.15,
+      "changePeriod": "gegenüber vorherigem Schluss",
+      "asOf": "2026-12-30T09:30:00-05:00",
+      "status": "open",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-open-higher-143353264.html",
+      "sourceName": "Reuters / Yahoo Finance"
     },
     {
       "symbol": "NVDA",
@@ -148,6 +148,14 @@
     }
   ],
   "news": [
+    {
+      "title": "DAX beendet Börsenjahr mit 8,6 Prozent Plus",
+      "summary": "Gemeldeter Jahresschluss 26.585,06 Punkte (+0,35 % zum Vortag). Xetra bleibt bis 4. Januar geschlossen. Keine neue Schwellenwarnung.",
+      "publishedAt": "30.12.2026, 15:24 MEZ (Bericht)",
+      "source": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027",
+      "sourceName": "AktienCheck / dpa-AFX",
+      "level": "info"
+    },
     {
       "title": "Stellantis verkauft Beteiligung an US-Batterie-Joint-Venture",
       "summary": "Stellantis bestätigt Vereinbarung zur Übertragung seiner 49%-Beteiligung an StarPlus Energy an Samsung SDI. Medien nennen 812 Mio. USD; Vollzug steht aus, keine zeitgestempelte Kursreaktion belegt. Nur Beobachtung.",
@@ -379,14 +387,6 @@
       "source": "https://finance.yahoo.com/quote/MRNA/history/?p=MRNA",
       "sourceName": "Yahoo Finance / Nasdaq",
       "level": "alert"
-    },
-    {
-      "title": "Lufthansa: Kabinenpersonal lehnt Tarifpaket ab",
-      "summary": "Laut n-tv scheiterte die Urabstimmung der Gewerkschaft Ufo mit nur 33,78 % Zustimmung. Die vereinbarte Regelung für rund 20.000 Beschäftigte kann nicht wie geplant in Kraft treten. Weitere Verhandlungen und finanzielle Folgen offen; keine zeitgestempelte Kursreaktion belegt.",
-      "publishedAt": "28.12.2026, 13:55 MEZ",
-      "source": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Montag-28-Dezember-2026-id31682548.html",
-      "sourceName": "n-tv / Ufo / Lufthansa",
-      "level": "info"
     }
   ]
 }
