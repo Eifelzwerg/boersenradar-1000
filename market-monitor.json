@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T14:36:37+01:00",
-  "marketNote": "Recherche 30.12.2026 14:36 MEZ. Xetra-Jahresendhandel beendet, Schlussauktion ab 14 Uhr; letzter gespeicherter DAX-Wert ist ein Intradaykurs, kein Schlusskurs. US-Regelhandel ab 15:30 Uhr. BTC/EUR und BTC/USD mit neueren Yahoo-Kurszeiten aktualisiert; widersprüchliche Prozentbasis nicht übernommen. Andere Kurse mit ursprünglichen Zeiten und Status erhalten. Keine neue bestätigte Schwellenwarnung. Fed-Protokoll um 20 Uhr erwartet.",
+  "checkedAt": "2026-12-30T15:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 15:36 MEZ. Xetra-Jahresendhandel beendet; gespeicherter DAX-Intradaykurs ist kein Schlusskurs. US-Regelhandel seit 15:30 Uhr, noch keine eindeutig zeitgestempelten neuen US-Kurse belegt. BTC/EUR und ETH/EUR aktualisiert, widersprüchliche Prozentbasis ausgelassen. Übrige Kurszeiten und Status unverändert; ältere Werte nicht live. Fed-Protokoll 20 Uhr erwartet. Neuer Unternehmensverkauf Stellantis/Samsung SDI.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45889.14,
+      "value": 45760.25,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T12:23:27Z",
+      "asOf": "2026-12-30T13:27:09Z",
       "status": "open",
-      "source": "https://de.finance.yahoo.com/quote/BTC-EUR/history/",
+      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/?trk=article-ssr-frontend-pulse_little-text-block",
       "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1485.41,
+      "value": 1483.7,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T08:54:43Z",
+      "asOf": "2026-12-30T13:30:40Z",
       "status": "open",
       "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
       "sourceName": "Yahoo Finance"
@@ -148,6 +148,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Stellantis verkauft Beteiligung an US-Batterie-Joint-Venture",
+      "summary": "Stellantis bestätigt Vereinbarung zur Übertragung seiner 49%-Beteiligung an StarPlus Energy an Samsung SDI. Medien nennen 812 Mio. USD; Vollzug steht aus, keine zeitgestempelte Kursreaktion belegt. Nur Beobachtung.",
+      "publishedAt": "30.12.2026 (Uhrzeit nicht angegeben)",
+      "source": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi",
+      "sourceName": "Stellantis",
+      "level": "alert"
+    },
     {
       "title": "Cybersecurity-Aktien vorbörslich höher",
       "summary": "Reuters meldet CrowdStrike und Palo Alto Networks jeweils +3,7 %, Fortinet +3,8 % nach dem bereits bekannten Google-Sicherheitsvorfall. Individuelle Kurszeiten und genaue Vergleichsbasis fehlen; keine bestätigte neue Schwellenwarnung. US-Futures wenig verändert.",
@@ -378,14 +386,6 @@
       "publishedAt": "28.12.2026, 13:55 MEZ",
       "source": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Montag-28-Dezember-2026-id31682548.html",
       "sourceName": "n-tv / Ufo / Lufthansa",
-      "level": "info"
-    },
-    {
-      "title": "Wall Street schließt leicht schwächer",
-      "summary": "Reuters meldet zum regulären Schluss S&P 500 −0,16 % und Nasdaq Composite −0,38 %. Halbleiter erholten sich von frühen Verlusten; Krypto-Aktien blieben schwach. Bekannte geopolitische und Chip-Export-Risiken. Keine neue Warnung aus Schlusskursen.",
-      "publishedAt": "28.12.2026 (Aktualisierungsuhrzeit nicht belegt; Börsenschluss 16:00 EST)",
-      "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
-      "sourceName": "Reuters",
       "level": "info"
     }
   ]
