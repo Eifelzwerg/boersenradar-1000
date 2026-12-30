@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T04:36:37Z",
-  "marketNote": "Recherche 30.12.2026 05:36 MEZ. Europäischer und US-Regelhandel geschlossen; Krypto handelbar. BTC/EUR aktualisiert anhand tagesschau/Infront, USD-Referenzen anhand Coinbase-Spot-Tagesabschluss laut Goodman Macro. Übrige Werte behalten Originalzeit und damaligen Status, keine Livekurse. Keine neue bestätigte Schwellenwarnung. Reuters meldet schwächere asiatische Aktien vor dem Fed-Protokoll. Ein unbestätigter Sicherheitsverdacht bei Brasil Bitcoin wird nicht als Tatsache übernommen.",
+  "checkedAt": "2026-12-30T06:36:37+01:00",
+  "marketNote": "Recherche 30.12.2026 06:36 MEZ. Europäischer und US-Regelhandel noch geschlossen, Krypto handelbar. BTC/EUR aktualisiert; übrige Kurse mangels eindeutig neuer Spot-Kurszeit mit Originalzeit und damaligem Status beibehalten, keine Livekurse. Neu im Monitor: gerichtliche Aussetzung der Einzelaktien-Perpetual-Zulassung in den USA; keine neue bestätigte Kurs-Schwellenwarnung. Fed-Protokoll heute erwartet.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45295.1279,
+      "value": 45108.8677,
       "currency": "EUR",
-      "changePct": 0.09,
+      "changePct": -0.32,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-30T04:43:19+01:00",
+      "asOf": "2026-12-30T05:31:47+01:00",
       "status": "open",
-      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/eu000a2yzk67-209320686/",
       "sourceName": "tagesschau / Infront"
     },
     {
@@ -163,6 +163,14 @@
       "source": "https://chartthread.com/support-and-resistance/2026-12-30/",
       "sourceName": "Chartthread / Binance",
       "level": "info"
+    },
+    {
+      "title": "US-Gericht stoppt vorläufig Zulassung von Einzelaktien-Perpetuals",
+      "summary": "Reuters und Bloomberg berichten über eine gerichtliche Aussetzung der CFTC-Zulassung für Kalshi, Coinbase und Bitnomial. Sieben Tage zur Umsetzung; CFTC kündigt Berufung an. Yahoo Finance meldete am Dienstag rund 3 % Minus bei Coinbase ohne individuelle Kurszeit. Keine neue Live-Kurswarnung; regulatorisches Ereignis neu im Monitor, finanzielle Folgen offen.",
+      "publishedAt": "29.12.2026, 20:09 UTC (Reuters über MarketScreener, 04:09 HKT am 30.12.)",
+      "source": "https://hk.marketscreener.com/news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-ce7959d8dd8df126",
+      "sourceName": "Reuters / MarketScreener",
+      "level": "alert"
     },
     {
       "title": "US-Schluss: Moderna und Okta gegen den Markttrend",
@@ -378,14 +386,6 @@
       "publishedAt": "28.12.2026, 06:25 GMT",
       "source": "https://uk.marketscreener.com/news/dax-seen-opening-higher-trade-and-geopolitics-in-focus-ce7959dbdf89fe21",
       "sourceName": "Reuters / MarketScreener",
-      "level": "info"
-    },
-    {
-      "title": "Mt. Gox zugeordnete Wallets bewegen 34.358 Bitcoin",
-      "summary": "The Block und CoinDesk berichten anhand von Arkham-Daten über Transfers im Gegenwert von rund 1,66 Mrd. USD. Empfänger und Zweck sind nicht bestätigt; kein Verkauf belegt. Meldung vom Morgen, neu im Monitor, keine neue Kurswarnung.",
-      "publishedAt": "28.12.2026, 02:01 EST",
-      "source": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-      "sourceName": "The Block / Arkham",
       "level": "info"
     }
   ]
