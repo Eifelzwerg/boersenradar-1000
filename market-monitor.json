@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T08:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 08:36 MEZ. BTC/USD aktualisiert (Altus Trader, Referenzkurs); übrige Werte mit ursprünglicher Kurszeit und damaligem Status beibehalten. Europäischer und US-Regelhandel noch geschlossen. Xetra verkürzt bis 14 Uhr, Fed-Protokoll 20 Uhr MEZ. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten.",
+  "checkedAt": "2026-12-30T09:36:40+01:00",
+  "marketNote": "Recherche 30.12.2026 09:36 MEZ. BTC/EUR, BTC/USD und ETH/EUR mit neueren zeitgestempelten Referenzkursen aktualisiert; widersprüchliche Prozentangaben bei Yahoo nicht übernommen. Xetra im Regelhandel, Schlussauktion ab 14 Uhr (https://live.deutsche-boerse.com/handelszeiten). Kein neuer eindeutig zeitgestempelter regulärer DAX-Kurs gefunden; US-Regelhandel noch geschlossen. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Keine neue bestätigte Schwellenwarnung in den gefundenen Daten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45802.31,
+      "value": 45694.864,
       "currency": "EUR",
-      "changePct": 1.3,
-      "changePeriod": "gegenüber vorherigem Tagesschluss",
-      "asOf": "2026-12-30T05:18:00Z",
+      "changePct": 0.97,
+      "changePeriod": "gegenüber Vortag laut Kursanzeige",
+      "asOf": "2026-12-30T08:37:19+01:00",
       "status": "open",
-      "source": "https://twelvedata.com/markets/744981/crypto/coinbase-pro/btc-eur/historical-data",
-      "sourceName": "Twelve Data / Coinbase Pro"
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
+      "sourceName": "tagesschau / Infront / Crypto Finance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1449.47,
+      "value": 1451.43,
       "currency": "EUR",
       "changePct": null,
-      "changePeriod": "Vergleichsbasis nicht eindeutig",
-      "asOf": "2026-12-29T08:09:09Z",
+      "changePeriod": "Vergleichsbasis widersprüchlich",
+      "asOf": "2026-12-30T04:40:45Z",
       "status": "open",
-      "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
+      "source": "https://de.finance.yahoo.com/quote/ETH-EUR/history/",
       "sourceName": "Yahoo Finance"
     },
     {
@@ -124,14 +124,14 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 48692.63,
+      "value": 48524.44,
       "currency": "USD",
-      "changePct": 1.28,
-      "changePeriod": "gegenüber letztem Tagesschluss",
-      "asOf": "2026-12-30T06:00:00Z",
+      "changePct": null,
+      "changePeriod": "Vergleichsbasis widersprüchlich",
+      "asOf": "2026-12-30T07:18:42Z",
       "status": "open",
-      "source": "https://rangeofmarkets.com/analysis/btcusd-analysis-2026-12-30",
-      "sourceName": "RangeOfMarkets / Altus Trader"
+      "source": "https://de.finance.yahoo.com/quote/BTC-USD/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETHUSD",
