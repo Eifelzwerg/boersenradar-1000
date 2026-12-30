@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T03:36:38Z",
-  "marketNote": "Recherche 30.12.2026 04:36 MEZ. Europäischer und US-Regelhandel geschlossen, Krypto handelbar. Keine neueren eindeutig belegten EUR/USD-Kurse in dieser Recherche. Yieldwell meldet zum 30.12. 01:53 UTC Bitcoin −1,62 % über 24 Stunden in GBP; keine Übernahme als EUR/USD. Frühere Kurszeiten und Status unverändert; keine Livekurse. Keine neue Schwellenwarnung bei den Schwerpunktwerten. Quelle: https://yieldwell.co.uk/market-report/ .",
+  "checkedAt": "2026-12-30T04:36:37Z",
+  "marketNote": "Recherche 30.12.2026 05:36 MEZ. Europäischer und US-Regelhandel geschlossen; Krypto handelbar. BTC/EUR aktualisiert anhand tagesschau/Infront, USD-Referenzen anhand Coinbase-Spot-Tagesabschluss laut Goodman Macro. Übrige Werte behalten Originalzeit und damaligen Status, keine Livekurse. Keine neue bestätigte Schwellenwarnung. Reuters meldet schwächere asiatische Aktien vor dem Fed-Protokoll. Ein unbestätigter Sicherheitsverdacht bei Brasil Bitcoin wird nicht als Tatsache übernommen.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45331.8443,
+      "value": 45295.1279,
       "currency": "EUR",
-      "changePct": -0.68,
+      "changePct": 0.09,
       "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2026-12-29T23:30:17+01:00",
+      "asOf": "2026-12-30T04:43:19+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
       "sourceName": "tagesschau / Infront"
@@ -124,17 +124,38 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 48133.45,
+      "value": 48029.25,
       "currency": "USD",
-      "changePct": -1.79,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-29T23:01:00Z",
+      "changePct": -1.91,
+      "changePeriod": "UTC-Tag",
+      "asOf": "2026-12-30T00:00:00Z",
       "status": "open",
-      "source": "https://www.hotcoin.com/en_US/blog/crypto-daily-market-report-dec-30/",
-      "sourceName": "Hotcoin / CoinPaprika"
+      "source": "https://www.goodman-macro.com/en/articles/20261230-crypto-watch/",
+      "sourceName": "Goodman Macro / Coinbase USD Spot"
+    },
+    {
+      "symbol": "ETHUSD",
+      "name": "Ethereum (USD-Referenz)",
+      "kind": "crypto",
+      "value": 1535.93,
+      "currency": "USD",
+      "changePct": -2.35,
+      "changePeriod": "UTC-Tag",
+      "asOf": "2026-12-30T00:00:00Z",
+      "status": "open",
+      "source": "https://www.goodman-macro.com/en/articles/20261230-crypto-watch/",
+      "sourceName": "Goodman Macro / Coinbase USD Spot"
     }
   ],
   "news": [
+    {
+      "title": "Asiens Aktien schwächer vor Fed-Protokoll",
+      "summary": "Reuters meldet im frühen Asienhandel MSCI Asien-Pazifik ex Japan −0,55 %, Nikkei −0,23 % und Kospi −1,3 %. Bekannte Cyber- und Chiprisiken belasten; individuelle Kurszeiten fehlen. Keine neue Schwellenwarnung.",
+      "publishedAt": "30.12.2026 (Veröffentlichungsuhrzeit nicht eindeutig belegt)",
+      "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
     {
       "title": "Krypto-Tageswechsel: Bitcoin und Ether schwächer",
       "summary": "Chartthread meldet Binance-Spot-Tagesabschluss um 00:00 UTC: BTC 48.074,98 USDT (−1,90 %), ETH 1.537,75 USDT (−2,15 %), Zcash +5,77 %, Hyperliquid −5,86 % über 24 Stunden. Letztere Bewegungen bereits zuvor beobachtet; keine erneute Warnung. USDT nicht als USD oder EUR übernommen.",
@@ -366,14 +387,6 @@
       "source": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
       "sourceName": "The Block / Arkham",
       "level": "info"
-    },
-    {
-      "title": "Bitcoin: Wochenanstieg über 5 Prozent",
-      "summary": "AlertaChart meldet anhand Binance-Daten einen Wochenabschluss von 49.282 USD (+6,1 % gegenüber Vorwoche); die 24-Stunden-Bewegung lag zum Berichtszeitpunkt bei −0,2 %. Wochenbewegung, kein neuer Kurssprung im Stundenhandel.",
-      "publishedAt": "28.12.2026, 00:25 UTC",
-      "source": "https://www.alertachart.com/news/2026-12-28-crypto-weekly-close-bitcoin-6-1-at-49-282-ethereum-2-4-95ef47",
-      "sourceName": "AlertaChart / Binance",
-      "level": "alert"
     }
   ]
 }
