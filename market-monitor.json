@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T02:36:38Z",
-  "marketNote": "Recherche 30.12.2026 03:36 MEZ. Europäischer und US-Regelhandel geschlossen; Krypto handelbar. Keine neueren eindeutig zeitgestempelten EUR-Kurse gefunden. Hotcoin/CoinPaprika meldet zum 29.12. 23:01 UTC BTC 48133,45 USD (−1,79 %/24h), ETH 1538,32 USD (−2,29 %/24h). Keine neue Warnschwelle der Schwerpunktwerte. Ältere Kurse behalten Originalzeit und Status; diese sind keine Livekurse.",
+  "checkedAt": "2026-12-30T03:36:38Z",
+  "marketNote": "Recherche 30.12.2026 04:36 MEZ. Europäischer und US-Regelhandel geschlossen, Krypto handelbar. Keine neueren eindeutig belegten EUR/USD-Kurse in dieser Recherche. Yieldwell meldet zum 30.12. 01:53 UTC Bitcoin −1,62 % über 24 Stunden in GBP; keine Übernahme als EUR/USD. Frühere Kurszeiten und Status unverändert; keine Livekurse. Keine neue Schwellenwarnung bei den Schwerpunktwerten. Quelle: https://yieldwell.co.uk/market-report/ .",
   "quotes": [
     {
       "symbol": "BTC",
