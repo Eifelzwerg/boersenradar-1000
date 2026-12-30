@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T20:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 20:36 MEZ. Xetra-Jahreshandel beendet; US-Regelhandel bis 22 Uhr. Fed-Protokoll veröffentlicht, US-Aktien laut MarketWatch unter Druck. Keine neueren eindeutig zeitgestempelten Schwerpunktkurse gefunden; Originalwerte und historischer Status bleiben erhalten, keine Live-Ausführungskurse. Keine bestätigte neue Schwellenwarnung. Marktreaktion: https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-up-dow-sp500-flat-tech-stronger-treasury-yield-up-fed-minutes",
+  "checkedAt": "2026-12-30T21:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 21:36 MEZ. Xetra geschlossen; US-Regelhandel bis 22 Uhr. AP meldet S&P 500 −1,3 %, Nasdaq −1,5 % ohne eindeutige Einzelkurszeit. BTC aktualisiert (CoinMarketCap, aggregierter Referenzkurs, kein Ausführungskurs); übrige Werte mit ursprünglicher Kurszeit und historischem Status beibehalten. Keine neue bestätigte Kursschwellenwarnung. https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46068.84,
+      "value": 45482.07,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T16:36:02Z",
+      "changePct": 1.18,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-30T19:34:00Z",
       "status": "open",
-      "source": "https://uk.finance.yahoo.com/quote/BTC-EUR/history/",
-      "sourceName": "Yahoo Finance"
+      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
+      "sourceName": "CoinMarketCap"
     },
     {
       "symbol": "ETH",
@@ -148,6 +148,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Snap: Vergleich mit US-Bundesstaaten bis zu 500 Mio. USD",
+      "summary": "SEC-Pflichtmeldung bestätigt rund 350 Mio. USD für derzeit teilnehmende Gebiete einschließlich Nevada, maximal 500 Mio. USD bei weiteren Beitritten. Gerichtliche Genehmigungen erforderlich; Quartalsprognose laut Snap unverändert. Keine verifizierte Kursreaktion mit Kurszeit. Nur Beobachtung.",
+      "publishedAt": "30.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm",
+      "sourceName": "SEC / Snap 8-K",
+      "level": "alert"
+    },
     {
       "title": "Fed-Protokoll: Inflationssorgen und weitere Zinserhöhungen im Fokus",
       "summary": "MarketScreener berichtet über eine deutliche Neigung zu weiteren Zinserhöhungen. MarketWatch meldet nach Veröffentlichung einen Rückgang des Dow um mehr als 500 Punkte sowie Verluste bei S&P 500 und Nasdaq. Exakte Kurszeiten und Prozentwerte der Schwerpunktindizes fehlen; keine bestätigte neue Schwellenwarnung. Primärprotokoll nicht verifiziert.",
@@ -378,14 +386,6 @@
       "publishedAt": "29.12.2026, 07:36 IST (02:06 UTC; Aktualisierung)",
       "source": "https://www.business-standard.com/amp/markets/news/asian-shares-edge-higher-as-traders-assess-cuba-strike-china-ai-chip-curbs-126122900049_1.html",
       "sourceName": "Reuters / Business Standard",
-      "level": "info"
-    },
-    {
-      "title": "TKH bestätigt Verkauf des Glasfasergeschäfts an Prysmian",
-      "summary": "Primärquelle bestätigt Unternehmenswert von 225 Mio. EUR und erwartet rund 90 Mio. EUR einmaligen Nettogewinn bei TKH. Transaktion muss noch vollzogen werden. Bereits bekannte Meldung vom 28.12., ergänzende Primärquelle, keine neue Warnung.",
-      "publishedAt": "28.12.2026 (Uhrzeit nicht angegeben)",
-      "source": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
-      "sourceName": "TKH Group",
       "level": "info"
     }
   ]
