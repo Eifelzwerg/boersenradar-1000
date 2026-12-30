@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T16:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 16:36 MEZ. Xetra-Jahreshandel beendet; DAX gemeldeter Schlussstand laut dpa-AFX um 14:25 MEZ, keine Live-Notierung. US-Indizes mit Eröffnungsständen 15:30 MEZ, nicht live. BTC und ETH aktualisiert, Prozentbasis widersprüchlich. Nvidia und übrige Werte mangels neuer eindeutig belegter Kurszeiten unverändert. Fed-Protokoll 20 Uhr erwartet. Keine neue bestätigte Warnschwelle.",
+  "checkedAt": "2026-12-30T17:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 17:36 MEZ. Xetra-Jahreshandel beendet; US-Regelhandel läuft, bisherige Index-Eröffnungsstände sind nicht live. AP meldet schwächere US-Indizes, ohne eindeutige individuelle Kurszeit. Cointelegraph meldet BTC über 49.000 USD und +1,5 % am Tag um 15:00 UTC, ohne exakten Preis; keine Überschreibung der bisherigen Spotkurse. Keine eindeutig neu belegten exakten Kurswerte; Originalzeiten und Status erhalten. Fed-Protokoll um 20 Uhr erwartet.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -148,6 +148,14 @@
     }
   ],
   "news": [
+    {
+      "title": "US-Handel vor Fed-Protokoll schwächer",
+      "summary": "AP meldet S&P 500 und Dow jeweils rund −0,4 %, Nasdaq −0,5 %, zehnjährige US-Rendite 5,07 %. Trump Media laut Bericht −8,4 % nach gerichtlicher Entscheidung zur vorzeitigen Weitergabe von Social-Media-Beiträgen; individuelle Kurszeit fehlt, daher keine bestätigte neue Live-Schwellenwarnung. Nur Beobachtung.",
+      "publishedAt": "30.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
+      "sourceName": "Associated Press",
+      "level": "info"
+    },
     {
       "title": "DAX beendet Börsenjahr mit 8,6 Prozent Plus",
       "summary": "Gemeldeter Jahresschluss 26.585,06 Punkte (+0,35 % zum Vortag). Xetra bleibt bis 4. Januar geschlossen. Keine neue Schwellenwarnung.",
@@ -379,14 +387,6 @@
       "source": "https://www.foerde.news/news/dax-legt-zu-sorge-vor-geopolitischer-eskalation-1798474227712.html",
       "sourceName": "dts / Förde.news",
       "level": "info"
-    },
-    {
-      "title": "Moderna fällt im regulären US-Handel um 5,49 %",
-      "summary": "Yahoo Finance weist 237,09 USD um 09:37:40 EST aus, gegenüber 250,86 USD am vorherigen Schluss. Ursache nicht eindeutig belegt. Beobachtung, kein Handelssignal.",
-      "publishedAt": "28.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Kurszeit 09:37:40 EST)",
-      "source": "https://finance.yahoo.com/quote/MRNA/history/?p=MRNA",
-      "sourceName": "Yahoo Finance / Nasdaq",
-      "level": "alert"
     }
   ]
 }
