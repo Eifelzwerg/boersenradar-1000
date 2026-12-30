@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T11:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 11:36 MEZ. BTC/EUR mit neuer belegter Kurszeit aktualisiert. Andere Kurse mangels eindeutig neuer zeitgestempelter Werte unverändert, Status bezieht sich auf ursprüngliche Kurszeit. Xetra verkürzt bis 14 Uhr, US-Regelhandel ab 15:30 Uhr. Reuters berichtet über leicht steigende Weltaktien und anhaltende KI- und Zinsrisiken; keine neue bestätigte Schwellenwarnung. Fed-Protokoll heute 20 Uhr MEZ.",
+  "checkedAt": "2026-12-30T12:36:37+01:00",
+  "marketNote": "Recherche 30.12.2026 12:36 MEZ. DAX und BTC/USD mit neueren belegten Kurszeiten aktualisiert. BTC/USD Prozentbasis widersprüchlich, daher null. Übrige Werte und ursprüngliche Status mangels neuer eindeutig zeitgestempelter Daten erhalten. Xetra verkürzt bis 14 Uhr, US-Regelhandel ab 15:30 Uhr; US-Schlusskurse nicht live handelbar. Reuters meldet leicht steigende Weltaktien und STOXX 600 +0,4 % ohne eindeutige individuelle Kurszeit; bekannte Zins- und KI-Risiken. Keine neue bestätigte Warnschwelle. Quelle: https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
   "quotes": [
     {
       "symbol": "BTC",
@@ -33,11 +33,11 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26578.67,
+      "value": 26590.01,
       "currency": "PTS",
-      "changePct": 0.32,
+      "changePct": 0.36,
       "changePeriod": "gegenüber Vortag",
-      "asOf": "2026-12-30T09:16:49+01:00",
+      "asOf": "2026-12-30T11:18:20+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/dax-index-846900/",
       "sourceName": "tagesschau / Infront"
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 48670.98,
+      "value": 48601.52,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T08:48:03Z",
+      "asOf": "2026-12-30T10:23:46Z",
       "status": "open",
       "source": "https://de.finance.yahoo.com/quote/BTC-USD/history/",
       "sourceName": "Yahoo Finance"
