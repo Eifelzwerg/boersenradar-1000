@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T23:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 23:36 MEZ. Xetra und US-Regelhandel geschlossen; Krypto offen. S&P 500 und Nasdaq Composite Schlussstände erneut bestätigt (StockTitan/CNBC); keine neue Schwellenwarnung. BTC und ETH mit neueren Yahoo-Finance-Kurszeiten; Prozentangaben wegen nicht eindeutiger Vergleichsbasis nicht übernommen. Übrige Werte mit originaler Kurszeit und historischem Status unverändert. Xetra am 31.12. geschlossen, US-Regelhandel regulär. Schlusskurse keine Ausführungskurse. Quellen: https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026 ; https://cashmarket.deutsche-boerse.com/cash-en/Stay-Informed/circulars-newsletters/deutsche-boerse-circulars/Final-trading-session-2026-5668166",
+  "checkedAt": "2026-12-31T00:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 00:36 MEZ. Xetra heute geschlossen; US-Regelhandel derzeit geschlossen, heute regulär vorgesehen. Krypto offen. Nvidia-Schlusskurs aktualisiert; S&P 500 und Nasdaq-Schlussstände bestätigt. BTC/ETH EUR mangels neuer eindeutig zeitgestempelter Werte unverändert. Historische Statusangaben bleiben erhalten; Schlusskurse keine Ausführungskurse. Zcash mit neuer zeitgestempelter 24h-Bewegung über Warnschwelle, bereits zuvor beobachtete Rally, nun stärker.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -72,14 +72,14 @@
       "symbol": "NVDA",
       "name": "Nvidia (Nasdaq)",
       "kind": "stock",
-      "value": 140.11,
+      "value": 136.67,
       "currency": "USD",
-      "changePct": -1.23,
+      "changePct": -2.46,
       "changePeriod": "gegenüber vorherigem Handelsschluss",
-      "asOf": "2026-12-29T22:00:00+01:00",
+      "asOf": "2026-12-30T22:00:00+01:00",
       "status": "closed",
-      "source": "https://www.investing.com/equities/nvidia-corp-historical-data?symbol=NVDA",
-      "sourceName": "Investing.com / Nasdaq"
+      "source": "https://stockanalysis.com/stocks/nvda/history/?t=daily",
+      "sourceName": "Stock Analysis / Nasdaq"
     },
     {
       "symbol": "MRNA",
@@ -145,9 +145,38 @@
       "status": "open",
       "source": "https://www.goodman-macro.com/en/articles/20261230-crypto-watch/",
       "sourceName": "Goodman Macro / Coinbase USD Spot"
+    },
+    {
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "kind": "crypto",
+      "value": 949.59,
+      "currency": "USD",
+      "changePct": 10.5,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-30T21:17:00Z",
+      "status": "open",
+      "source": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/",
+      "sourceName": "The Motley Fool / CoinGecko"
     }
   ],
   "news": [
+    {
+      "title": "Zcash: 24-Stunden-Anstieg auf 10,5 Prozent",
+      "summary": "CoinGecko-Daten über Motley Fool: 949,59 USD um 21:17 UTC; +10,5 % über 24 Stunden. Verstärkung der bereits beobachteten Rally, kein neuer fundamentaler Auslöser belegt. Nur Beobachtung.",
+      "publishedAt": "30.12.2026, 17:17 EST",
+      "source": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/",
+      "sourceName": "The Motley Fool / CoinGecko",
+      "level": "alert"
+    },
+    {
+      "title": "21Shares: Liquidation dreier US-Krypto-ETFs",
+      "summary": "Decrypt berichtet unter Verweis auf eine Pflichtmeldung über TDOG, TETH und TSOL: letzter Handelstag 28.01.2027, Liquidation 04.02.2027. Erweiterung der bekannten Dogecoin-Meldung; Primärdokument nicht separat geprüft.",
+      "publishedAt": "30.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "sourceName": "Decrypt",
+      "level": "info"
+    },
     {
       "title": "US-Handelsschluss: Aktien schwächer, Cybersecurity gegen den Trend",
       "summary": "AP meldet S&P 500 und Nasdaq Composite jeweils rund −0,8 %, Nvidia −2,5 %, Okta +4,8 %, CrowdStrike +3,4 %, Fortinet +3,3 %, Snap +5,7 % und Trump Media −11,2 %. Bekannte Katalysatoren; abgeschlossener Handel, keine neue Live-Schwellenwarnung.",
@@ -261,14 +290,6 @@
       "level": "info"
     },
     {
-      "title": "21Shares Dogecoin-ETF: geplante Liquidation",
-      "summary": "Quantisnow meldet unter Verweis auf SEC-Formular 424B3 eine geplante Liquidation des TDOG mit letztem Handelstag 28.01.2027. Primärdokument noch nicht geprüft; keine belegte DOGE-Kursreaktion.",
-      "publishedAt": "29.12.2026, 16:24:09 EST",
-      "source": "https://quantisnow.com/insight/sec-form-424b3-filed-by-21shares-dogecoin-etf-6842609",
-      "sourceName": "Quantisnow",
-      "level": "info"
-    },
-    {
       "title": "US-Regelhandel endet schwächer",
       "summary": "S&P 500 −0,34 %, Nasdaq Composite −0,61 %. Höhere Renditen und schwache Technologieaktien belasten. Keine neue Schwellenwarnung.",
       "publishedAt": "29.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Schlussstand 22:00 MEZ)",
@@ -378,14 +399,6 @@
       "publishedAt": "29.12.2026, 00:10 EST",
       "source": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
       "sourceName": "CoinDesk",
-      "level": "info"
-    },
-    {
-      "title": "Asiatische Aktien erholen sich leicht",
-      "summary": "Reuters berichtet über eine leichte Erholung in Asien bei ausbleibender unmittelbarer kubanischer Gegenreaktion. Chip-Exportbeschränkungen bleiben ein bekanntes Risiko. Keine neue Warnschwelle der Schwerpunktwerte belegt.",
-      "publishedAt": "29.12.2026, 07:36 IST (02:06 UTC; Aktualisierung)",
-      "source": "https://www.business-standard.com/amp/markets/news/asian-shares-edge-higher-as-traders-assess-cuba-strike-china-ai-chip-curbs-126122900049_1.html",
-      "sourceName": "Reuters / Business Standard",
       "level": "info"
     }
   ]
