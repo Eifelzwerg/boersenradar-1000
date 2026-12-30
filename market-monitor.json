@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T12:36:37+01:00",
-  "marketNote": "Recherche 30.12.2026 12:36 MEZ. DAX und BTC/USD mit neueren belegten Kurszeiten aktualisiert. BTC/USD Prozentbasis widersprüchlich, daher null. Übrige Werte und ursprüngliche Status mangels neuer eindeutig zeitgestempelter Daten erhalten. Xetra verkürzt bis 14 Uhr, US-Regelhandel ab 15:30 Uhr; US-Schlusskurse nicht live handelbar. Reuters meldet leicht steigende Weltaktien und STOXX 600 +0,4 % ohne eindeutige individuelle Kurszeit; bekannte Zins- und KI-Risiken. Keine neue bestätigte Warnschwelle. Quelle: https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+  "checkedAt": "2026-12-30T13:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 13:36 MEZ. BTC/EUR und DAX mit neueren belegten Kurszeiten aktualisiert. Übrige Werte mit ursprünglichen Zeiten und Status erhalten; keine neuen eindeutig zeitgestempelten Kurse. Xetra bis 14 Uhr, US-Regelhandel ab 15:30 Uhr. Reuters meldet vorbörsliche Gewinne bei Cybersecurity-Aktien, individuelle Kurszeiten fehlen; keine bestätigte neue Schwellenwarnung. Schlusskurse sind keine Livekurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45812.8819,
+      "value": 45943.5204,
       "currency": "EUR",
-      "changePct": 1.24,
+      "changePct": 1.52,
       "changePeriod": "gegenüber Vortag laut Kursanzeige",
-      "asOf": "2026-12-30T10:24:49+01:00",
+      "asOf": "2026-12-30T12:09:49+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
       "sourceName": "tagesschau / Infront"
@@ -33,14 +33,14 @@
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26590.01,
+      "value": 26570.1,
       "currency": "PTS",
-      "changePct": 0.36,
+      "changePct": 0.29,
       "changePeriod": "gegenüber Vortag",
-      "asOf": "2026-12-30T11:18:20+01:00",
+      "asOf": "2026-12-30T12:38:05+01:00",
       "status": "open",
-      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/dax-index-846900/",
-      "sourceName": "tagesschau / Infront"
+      "source": "https://www.boerse-stuttgart.de/de-de/produkte/indizes/846900-dax/",
+      "sourceName": "Börse Stuttgart / Xetra"
     },
     {
       "symbol": "SPX",
@@ -148,6 +148,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Cybersecurity-Aktien vorbörslich höher",
+      "summary": "Reuters meldet CrowdStrike und Palo Alto Networks jeweils +3,7 %, Fortinet +3,8 % nach dem bereits bekannten Google-Sicherheitsvorfall. Individuelle Kurszeiten und genaue Vergleichsbasis fehlen; keine bestätigte neue Schwellenwarnung. US-Futures wenig verändert.",
+      "publishedAt": "30.12.2026 (Veröffentlichungsuhrzeit nicht eindeutig belegt)",
+      "source": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
     {
       "title": "Reckitt vereinbart Vergleich in US-Säuglingsnahrungsverfahren",
       "summary": "Reuters meldet eine Vereinbarung über bis zu 425 Mio. USD zur Beilegung von mehr als 15.000 Ansprüchen. Aktie laut Bericht rund 2 % höher; individuelle Kurszeit fehlt. Materielles neues Rechtsereignis, nur Beobachtung.",
@@ -378,14 +386,6 @@
       "publishedAt": "28.12.2026 (Aktualisierungsuhrzeit nicht belegt; Börsenschluss 16:00 EST)",
       "source": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
       "sourceName": "Reuters",
-      "level": "info"
-    },
-    {
-      "title": "Bitcoin unter Druck nach geopolitischen Meldungen",
-      "summary": "dpa-AFX berichtet über einen BTC-Kurs von 47.643 USD auf Bitstamp am Montagmorgen, ohne exakte Kurszeit. Auch Ether schwächer. Die bereits bekannten geopolitischen und Chip-Export-Risiken werden als mögliche Faktoren genannt; keine neue Warnschwelle mit eindeutigem Bezugszeitraum belegt.",
-      "publishedAt": "28.12.2026, 10:05 MEZ",
-      "source": "https://www.comdirect.de/inf/news/detail.html?CIF_Check=true&CODE_ARTICLE=53b9ea1ae6879485",
-      "sourceName": "dpa-AFX / comdirect",
       "level": "info"
     }
   ]
