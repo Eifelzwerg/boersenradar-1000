@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T07:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 07:36 MEZ. BTC/EUR aktualisiert; übrige Werte mit ursprünglicher Kurszeit und damaligem Status beibehalten, keine Livekurse. Europäischer und US-Regelhandel noch geschlossen; Xetra heute verkürzt bis 14 Uhr MEZ, Fed-Protokoll 20 Uhr MEZ. Keine neue bestätigte Schwellenwarnung.",
+  "checkedAt": "2026-12-30T08:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 08:36 MEZ. BTC/USD aktualisiert (Altus Trader, Referenzkurs); übrige Werte mit ursprünglicher Kurszeit und damaligem Status beibehalten. Europäischer und US-Regelhandel noch geschlossen. Xetra verkürzt bis 14 Uhr, Fed-Protokoll 20 Uhr MEZ. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,14 +124,14 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 48029.25,
+      "value": 48692.63,
       "currency": "USD",
-      "changePct": -1.91,
-      "changePeriod": "UTC-Tag",
-      "asOf": "2026-12-30T00:00:00Z",
+      "changePct": 1.28,
+      "changePeriod": "gegenüber letztem Tagesschluss",
+      "asOf": "2026-12-30T06:00:00Z",
       "status": "open",
-      "source": "https://www.goodman-macro.com/en/articles/20261230-crypto-watch/",
-      "sourceName": "Goodman Macro / Coinbase USD Spot"
+      "source": "https://rangeofmarkets.com/analysis/btcusd-analysis-2026-12-30",
+      "sourceName": "RangeOfMarkets / Altus Trader"
     },
     {
       "symbol": "ETHUSD",
@@ -148,6 +148,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin: langfristige Verschlüsselungsrisiken im Fokus",
+      "summary": "Financial Times berichtet über Diskussionen zu quantenresistenter Kryptografie und mögliche Upgrade-Vorschläge bis Ende Januar. Kein bestätigter Angriff auf Bitcoin; keine neue zeitgestempelte Schwellenbewegung.",
+      "publishedAt": "30.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
+      "sourceName": "Financial Times",
+      "level": "info"
+    },
     {
       "title": "Jahresendhandel und Konjunkturtermine",
       "summary": "Deutsche Börse/dpa-AFX nennt EZB-Geldmenge um 10 Uhr, Chicago PMI um 15:45 Uhr und Fed-Protokoll um 20 Uhr MEZ. Keine neue Unternehmenswarnung.",
@@ -379,14 +387,6 @@
       "source": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe",
       "sourceName": "Associated Press",
       "level": "alert"
-    },
-    {
-      "title": "Europas Technologieaktien schwächer; Prysmian plant Glasfaser-Zukauf",
-      "summary": "Reuters meldet STOXX 600 bei 659,18 Punkten (+0,09 %) um 08:19 GMT, Technologiebranche −0,6 %, ASML −1,7 %. Prysmian kündigt Erwerb des Glasfasergeschäfts von TKH für einen Unternehmenswert von 225 Mio. EUR an; Abschluss im ersten Halbjahr 2027 erwartet, Aktie −0,2 %. Keine neue Warnschwelle belegt.",
-      "publishedAt": "28.12.2026 (Berichtsuhrzeit nicht belegt; Indexkurs 08:19 GMT)",
-      "source": "https://www.reuters.com/markets/europe/european-shares-muted-energy-gains-offset-tech-losses-2026-12-28/",
-      "sourceName": "Reuters",
-      "level": "info"
     }
   ]
 }
