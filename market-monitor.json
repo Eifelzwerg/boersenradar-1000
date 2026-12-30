@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T09:36:40+01:00",
-  "marketNote": "Recherche 30.12.2026 09:36 MEZ. BTC/EUR, BTC/USD und ETH/EUR mit neueren zeitgestempelten Referenzkursen aktualisiert; widersprüchliche Prozentangaben bei Yahoo nicht übernommen. Xetra im Regelhandel, Schlussauktion ab 14 Uhr (https://live.deutsche-boerse.com/handelszeiten). Kein neuer eindeutig zeitgestempelter regulärer DAX-Kurs gefunden; US-Regelhandel noch geschlossen. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Keine neue bestätigte Schwellenwarnung in den gefundenen Daten.",
+  "checkedAt": "2026-12-30T10:36:39+01:00",
+  "marketNote": "Recherche 30.12.2026 10:36 MEZ. DAX, ETH/EUR und BTC/USD mit neueren zeitgestempelten Referenzkursen aktualisiert. Yahoo-Prozentangaben wegen widersprüchlicher Vergleichsbasis nicht übernommen. Xetra verkürzter Handel bis 14 Uhr, US-Regelhandel noch geschlossen. Übrige Kurse behalten Originalzeit und damaligen Status; keine neuen eindeutig belegten Kursschwellen. Reckitt-Vergleich als neues materielles Ereignis erfasst.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -20,26 +20,26 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1451.43,
+      "value": 1485.41,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T04:40:45Z",
+      "asOf": "2026-12-30T08:54:43Z",
       "status": "open",
-      "source": "https://de.finance.yahoo.com/quote/ETH-EUR/history/",
+      "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
       "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "DAX",
       "name": "DAX",
       "kind": "index",
-      "value": 26493.64,
+      "value": 26578.67,
       "currency": "PTS",
-      "changePct": 0.15,
+      "changePct": 0.32,
       "changePeriod": "gegenüber Vortag",
-      "asOf": "2026-12-29T17:50:00+01:00",
-      "status": "closed",
-      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/204422780/",
+      "asOf": "2026-12-30T09:16:49+01:00",
+      "status": "open",
+      "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/dax-index-846900/",
       "sourceName": "tagesschau / Infront"
     },
     {
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 48524.44,
+      "value": 48670.98,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T07:18:42Z",
+      "asOf": "2026-12-30T08:48:03Z",
       "status": "open",
       "source": "https://de.finance.yahoo.com/quote/BTC-USD/history/",
       "sourceName": "Yahoo Finance"
@@ -148,6 +148,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Reckitt vereinbart Vergleich in US-Säuglingsnahrungsverfahren",
+      "summary": "Reuters meldet eine Vereinbarung über bis zu 425 Mio. USD zur Beilegung von mehr als 15.000 Ansprüchen. Aktie laut Bericht rund 2 % höher; individuelle Kurszeit fehlt. Materielles neues Rechtsereignis, nur Beobachtung.",
+      "publishedAt": "30.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
+      "sourceName": "Reuters",
+      "level": "alert"
+    },
     {
       "title": "Bitcoin: langfristige Verschlüsselungsrisiken im Fokus",
       "summary": "Financial Times berichtet über Diskussionen zu quantenresistenter Kryptografie und mögliche Upgrade-Vorschläge bis Ende Januar. Kein bestätigter Angriff auf Bitcoin; keine neue zeitgestempelte Schwellenbewegung.",
@@ -379,14 +387,6 @@
       "source": "https://www.comdirect.de/inf/news/detail.html?CIF_Check=true&CODE_ARTICLE=53b9ea1ae6879485",
       "sourceName": "dpa-AFX / comdirect",
       "level": "info"
-    },
-    {
-      "title": "US-Meldung zu Angriffen auf Kuba belastet US-Futures",
-      "summary": "AP berichtet über die Erklärung des US-Präsidenten zu Angriffen auf Kuba; eine unmittelbare kubanische Bestätigung fehlte. S&P-500-Futures −0,6 %, Dow-Futures −0,3 % laut Bericht; genaue Kurszeiten fehlen. Keine reguläre US-Aktienkursreaktion belegt.",
-      "publishedAt": "28.12.2026 (Uhrzeit nicht eindeutig belegt)",
-      "source": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe",
-      "sourceName": "Associated Press",
-      "level": "alert"
     }
   ]
 }
