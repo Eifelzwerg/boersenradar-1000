@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T22:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 22:36 MEZ. Xetra und US-Regelhandel geschlossen; Krypto grundsätzlich offen. AP bestätigt S&P 500 und Nasdaq Composite jeweils rund −0,8 % zum Schluss; Nvidia −2,5 % ohne absoluten Schlusskurs. Cybersecurity-Aktien und Snap mit Tagesgewinnen über 3 %, jedoch bereits abgeschlossener Handel und bekannte Katalysatoren, keine neue Live-Warnung. Übrige Kurse einschließlich BTC/ETH EUR mangels neuer eindeutig belegter Kurszeiten unverändert; Status bezeichnet historischen Kurszeitpunkt, nicht aktuellen Marktstatus. Schlusskurse sind keine Ausführungskurse.",
+  "checkedAt": "2026-12-30T23:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 23:36 MEZ. Xetra und US-Regelhandel geschlossen; Krypto offen. S&P 500 und Nasdaq Composite Schlussstände erneut bestätigt (StockTitan/CNBC); keine neue Schwellenwarnung. BTC und ETH mit neueren Yahoo-Finance-Kurszeiten; Prozentangaben wegen nicht eindeutiger Vergleichsbasis nicht übernommen. Übrige Werte mit originaler Kurszeit und historischem Status unverändert. Xetra am 31.12. geschlossen, US-Regelhandel regulär. Schlusskurse keine Ausführungskurse. Quellen: https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026 ; https://cashmarket.deutsche-boerse.com/cash-en/Stay-Informed/circulars-newsletters/deutsche-boerse-circulars/Final-trading-session-2026-5668166",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45482.07,
+      "value": 46079.81,
       "currency": "EUR",
-      "changePct": 1.18,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-30T19:34:00Z",
+      "changePct": null,
+      "changePeriod": "Vergleichsbasis nicht eindeutig",
+      "asOf": "2026-12-30T21:31:08Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
-      "sourceName": "CoinMarketCap"
+      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1475.95,
+      "value": 1465.71,
       "currency": "EUR",
       "changePct": null,
-      "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T17:05:20Z",
+      "changePeriod": "Vergleichsbasis nicht eindeutig",
+      "asOf": "2026-12-30T19:28:45Z",
       "status": "open",
       "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
       "sourceName": "Yahoo Finance"
