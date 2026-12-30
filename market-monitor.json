@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T23:36:38Z",
-  "marketNote": "Recherche 30.12.2026 00:36 MEZ. Europa und US-Regelhandel geschlossen; Krypto handelbar. BTC-EUR aktualisiert (Infront); BTC-USD aus CoinMarketCap mit ausgewiesenem Datenstand, ohne nicht eindeutig USD-bezogene Prozentänderung. ETH-EUR und übrige Kurse behalten Originalzeit und damaligen Status, da keine eindeutig neueren Kurszeiten mit hinreichend belegter Zeitzone vorliegen. Reuters bestätigt US-Schlussstände. AP meldet Moderna +6,9 % und Okta +5 % zum abgeschlossenen Handel; keine neue Live-Warnung. Keine Live-Ausführungskurse.",
+  "checkedAt": "2026-12-30T00:36:38Z",
+  "marketNote": "Recherche 30.12.2026 01:36 MEZ. Europäischer und US-Regelhandel geschlossen; Krypto handelbar. Nvidia-Regelschluss laut Investing.com und Public übereinstimmend 140,11 USD; nachbörslich laut Public 140,06 USD um 22:30 MEZ, nicht als regulärer Schlusskurs verwendet. RadarFlow meldet BTC und ETH in USD mit Übersichtsstand 00:15 MEZ, ohne individuelle Tickzeit; EUR-Kurse und übrige nicht eindeutig aktualisierbare Werte behalten Originalzeit und damaligen Status. Reuters und AP bestätigen US-Indexschlussstände. Keine neue eindeutig belegte Warnschwelle. Keine Live-Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -72,14 +72,14 @@
       "symbol": "NVDA",
       "name": "Nvidia (Nasdaq)",
       "kind": "stock",
-      "value": 139.72,
+      "value": 140.11,
       "currency": "USD",
-      "changePct": -1.5,
+      "changePct": -1.23,
       "changePeriod": "gegenüber vorherigem Handelsschluss",
-      "asOf": "2026-12-29T14:21:00-05:00",
-      "status": "open",
-      "source": "https://stockanalysis.com/stocks/nvda/history/?trk=article-ssr-frontend-pulse_little-text-block",
-      "sourceName": "Stock Analysis / Nasdaq"
+      "asOf": "2026-12-29T22:00:00+01:00",
+      "status": "closed",
+      "source": "https://www.investing.com/equities/nvidia-corp-historical-data?symbol=NVDA",
+      "sourceName": "Investing.com / Nasdaq"
     },
     {
       "symbol": "MRNA",
