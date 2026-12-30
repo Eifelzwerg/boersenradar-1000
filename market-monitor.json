@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T19:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 19:36 MEZ. Xetra-Jahreshandel beendet; US-Regelhandel läuft bis 22 Uhr, Fed-Protokoll um 20 Uhr erwartet. Reuters meldet schwächere US-Aktien vor dem Protokoll. Neu im Monitor: ASML-Großauftrag laut regulatorischer Mitteilung von SK Hynix, über Reuters belegt. Keine neueren eindeutig zeitgestempelten Kurse der Schwerpunktwerte gefunden; Originalwerte und Status bleiben erhalten, keine Live-Ausführungskurse. Keine neue bestätigte Kursschwellenwarnung.",
+  "checkedAt": "2026-12-30T20:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 20:36 MEZ. Xetra-Jahreshandel beendet; US-Regelhandel bis 22 Uhr. Fed-Protokoll veröffentlicht, US-Aktien laut MarketWatch unter Druck. Keine neueren eindeutig zeitgestempelten Schwerpunktkurse gefunden; Originalwerte und historischer Status bleiben erhalten, keine Live-Ausführungskurse. Keine bestätigte neue Schwellenwarnung. Marktreaktion: https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-up-dow-sp500-flat-tech-stronger-treasury-yield-up-fed-minutes",
   "quotes": [
     {
       "symbol": "BTC",
@@ -148,6 +148,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Fed-Protokoll: Inflationssorgen und weitere Zinserhöhungen im Fokus",
+      "summary": "MarketScreener berichtet über eine deutliche Neigung zu weiteren Zinserhöhungen. MarketWatch meldet nach Veröffentlichung einen Rückgang des Dow um mehr als 500 Punkte sowie Verluste bei S&P 500 und Nasdaq. Exakte Kurszeiten und Prozentwerte der Schwerpunktindizes fehlen; keine bestätigte neue Schwellenwarnung. Primärprotokoll nicht verifiziert.",
+      "publishedAt": "30.12.2026 (nach Veröffentlichung des Fed-Protokolls um 20:00 MEZ; Artikeluhrzeit nicht belegt)",
+      "source": "https://www.marketscreener.com/news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern-ce7959d8d08cf422",
+      "sourceName": "MarketScreener",
+      "level": "info"
+    },
     {
       "title": "SK Hynix plant ASML-Großauftrag über 6,53 Milliarden Euro",
       "summary": "Reuters berichtet unter Berufung auf eine regulatorische Mitteilung von SK Hynix über den Erwerb von DUV-Lithografieanlagen bis 2028. Vertragswert kann sich durch Liefer- und Zahlungsbedingungen ändern. Keine eindeutig zeitgestempelte ASML-Kursreaktion belegt. Meldung vom Vormittag, erstmals im Monitor; nur Beobachtung.",
@@ -379,14 +387,6 @@
       "source": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
       "sourceName": "TKH Group",
       "level": "info"
-    },
-    {
-      "title": "Seltene-Erden-Aktien steigen angesichts möglicher Handelsbeschränkungen",
-      "summary": "Reuters berichtet über Kursgewinne bei Seltene-Erden-Unternehmen aufgrund möglicher chinesischer Gegenmaßnahmen. Nexqual meldet USA Rare Earth bei 6,96 USD (+14,11 % zum vorherigen Handelstag) mit Datenstand 19:08 UTC; individuelle Tickzeit nicht ausgewiesen. Keine bestätigte neue Exportbeschränkung. Nur Beobachtung.",
-      "publishedAt": "28.12.2026 (Reuters-Veröffentlichungsuhrzeit nicht belegt; Nexqual-Datenstand 19:08 UTC)",
-      "source": "https://nexqual.com/discover/movers",
-      "sourceName": "Nexqual / Reuters",
-      "level": "alert"
     }
   ]
 }
