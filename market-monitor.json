@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T21:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 21:36 MEZ. Xetra geschlossen; US-Regelhandel bis 22 Uhr. AP meldet S&P 500 −1,3 %, Nasdaq −1,5 % ohne eindeutige Einzelkurszeit. BTC aktualisiert (CoinMarketCap, aggregierter Referenzkurs, kein Ausführungskurs); übrige Werte mit ursprünglicher Kurszeit und historischem Status beibehalten. Keine neue bestätigte Kursschwellenwarnung. https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
+  "checkedAt": "2026-12-30T22:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 22:36 MEZ. Xetra und US-Regelhandel geschlossen; Krypto grundsätzlich offen. AP bestätigt S&P 500 und Nasdaq Composite jeweils rund −0,8 % zum Schluss; Nvidia −2,5 % ohne absoluten Schlusskurs. Cybersecurity-Aktien und Snap mit Tagesgewinnen über 3 %, jedoch bereits abgeschlossener Handel und bekannte Katalysatoren, keine neue Live-Warnung. Übrige Kurse einschließlich BTC/ETH EUR mangels neuer eindeutig belegter Kurszeiten unverändert; Status bezeichnet historischen Kurszeitpunkt, nicht aktuellen Marktstatus. Schlusskurse sind keine Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -46,27 +46,27 @@
       "symbol": "SPX",
       "name": "S&P 500",
       "kind": "index",
-      "value": 7397.32,
+      "value": 7331.44,
       "currency": "PTS",
-      "changePct": 0.05,
-      "changePeriod": "gegenüber vorherigem Schluss",
-      "asOf": "2026-12-30T09:30:00-05:00",
-      "status": "open",
-      "source": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-open-higher-143353264.html",
-      "sourceName": "Reuters / Yahoo Finance"
+      "changePct": -0.8,
+      "changePeriod": "gegenüber Vortag (gerundet)",
+      "asOf": "2026-12-30T22:00:00+01:00",
+      "status": "closed",
+      "source": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
+      "sourceName": "Associated Press (Schlussstand)"
     },
     {
       "symbol": "IXIC",
       "name": "Nasdaq Composite",
       "kind": "index",
-      "value": 24973.02,
+      "value": 24729.82,
       "currency": "PTS",
-      "changePct": 0.15,
-      "changePeriod": "gegenüber vorherigem Schluss",
-      "asOf": "2026-12-30T09:30:00-05:00",
-      "status": "open",
-      "source": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-open-higher-143353264.html",
-      "sourceName": "Reuters / Yahoo Finance"
+      "changePct": -0.8,
+      "changePeriod": "gegenüber Vortag (gerundet)",
+      "asOf": "2026-12-30T22:00:00+01:00",
+      "status": "closed",
+      "source": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
+      "sourceName": "Associated Press (Schlussstand)"
     },
     {
       "symbol": "NVDA",
@@ -149,6 +149,14 @@
   ],
   "news": [
     {
+      "title": "US-Handelsschluss: Aktien schwächer, Cybersecurity gegen den Trend",
+      "summary": "AP meldet S&P 500 und Nasdaq Composite jeweils rund −0,8 %, Nvidia −2,5 %, Okta +4,8 %, CrowdStrike +3,4 %, Fortinet +3,3 %, Snap +5,7 % und Trump Media −11,2 %. Bekannte Katalysatoren; abgeschlossener Handel, keine neue Live-Schwellenwarnung.",
+      "publishedAt": "30.12.2026 (Schlussbericht nach 22:00 MEZ; Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
+      "sourceName": "Associated Press",
+      "level": "info"
+    },
+    {
       "title": "Snap: Vergleich mit US-Bundesstaaten bis zu 500 Mio. USD",
       "summary": "SEC-Pflichtmeldung bestätigt rund 350 Mio. USD für derzeit teilnehmende Gebiete einschließlich Nevada, maximal 500 Mio. USD bei weiteren Beitritten. Gerichtliche Genehmigungen erforderlich; Quartalsprognose laut Snap unverändert. Keine verifizierte Kursreaktion mit Kurszeit. Nur Beobachtung.",
       "publishedAt": "30.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
@@ -178,14 +186,6 @@
       "publishedAt": "30.12.2026 (aktualisierter Mittagsbericht; Veröffentlichungsuhrzeit nicht belegt)",
       "source": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
       "sourceName": "Reuters",
-      "level": "info"
-    },
-    {
-      "title": "US-Handel vor Fed-Protokoll schwächer",
-      "summary": "AP meldet S&P 500 und Dow jeweils rund −0,4 %, Nasdaq −0,5 %, zehnjährige US-Rendite 5,07 %. Trump Media laut Bericht −8,4 % nach gerichtlicher Entscheidung zur vorzeitigen Weitergabe von Social-Media-Beiträgen; individuelle Kurszeit fehlt, daher keine bestätigte neue Live-Schwellenwarnung. Nur Beobachtung.",
-      "publishedAt": "30.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
-      "source": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
-      "sourceName": "Associated Press",
       "level": "info"
     },
     {
