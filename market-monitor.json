@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T18:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 18:36 MEZ. Xetra-Jahreshandel beendet, US-Regelhandel läuft; Fed-Protokoll um 20 Uhr erwartet. Reuters meldet schwächere US-Indizes und Nvidia −2,2 % ohne exakte Einzelkurszeiten. BTC und ETH mit neueren Yahoo-Referenzkursen; Prozentbasis widersprüchlich, daher null. Übrige Kurse mit Originalzeiten und Status erhalten; historische Statusangaben sind keine Live-Handelsstatus.",
+  "checkedAt": "2026-12-30T19:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 19:36 MEZ. Xetra-Jahreshandel beendet; US-Regelhandel läuft bis 22 Uhr, Fed-Protokoll um 20 Uhr erwartet. Reuters meldet schwächere US-Aktien vor dem Protokoll. Neu im Monitor: ASML-Großauftrag laut regulatorischer Mitteilung von SK Hynix, über Reuters belegt. Keine neueren eindeutig zeitgestempelten Kurse der Schwerpunktwerte gefunden; Originalwerte und Status bleiben erhalten, keine Live-Ausführungskurse. Keine neue bestätigte Kursschwellenwarnung.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -148,6 +148,14 @@
     }
   ],
   "news": [
+    {
+      "title": "SK Hynix plant ASML-Großauftrag über 6,53 Milliarden Euro",
+      "summary": "Reuters berichtet unter Berufung auf eine regulatorische Mitteilung von SK Hynix über den Erwerb von DUV-Lithografieanlagen bis 2028. Vertragswert kann sich durch Liefer- und Zahlungsbedingungen ändern. Keine eindeutig zeitgestempelte ASML-Kursreaktion belegt. Meldung vom Vormittag, erstmals im Monitor; nur Beobachtung.",
+      "publishedAt": "30.12.2026, 03:30 EST (Reuters über MarketScreener)",
+      "source": "https://www.marketscreener.com/news/south-korea-s-sk-hynix-to-buy-duv-scanners-from-asml-for-6-9-billion-ce7959d8df8ff721",
+      "sourceName": "Reuters / MarketScreener",
+      "level": "alert"
+    },
     {
       "title": "US-Mittagshandel: KI-Erholung verpufft, Abbott profitiert von Erstattung",
       "summary": "Reuters meldet S&P 500 −0,64 %, Nasdaq −0,72 %, Nvidia −2,2 %, CrowdStrike und Palo Alto über +4,5 %. Abbott laut Reuters +4 % nach höherer Medicare-Erstattung für einen Darmkrebs-Früherkennungstest. Einzelkurszeiten fehlen; keine bestätigte Live-Schwellenwarnung. Erstattungsentscheidung bislang nur über Reuters belegt; nur Beobachtung.",
@@ -379,14 +387,6 @@
       "source": "https://nexqual.com/discover/movers",
       "sourceName": "Nexqual / Reuters",
       "level": "alert"
-    },
-    {
-      "title": "DAX beendet Handelstag mit moderatem Plus",
-      "summary": "dts meldet zum Xetra-Schluss rund 26.455 Punkte (+0,6 % zum vorherigen Handelstag). Exakte Kurszeit nicht ausgewiesen; kein neuer zeitgestempelter Indexwert übernommen.",
-      "publishedAt": "28.12.2026, 17:51 MEZ",
-      "source": "https://www.foerde.news/news/dax-legt-zu-sorge-vor-geopolitischer-eskalation-1798474227712.html",
-      "sourceName": "dts / Förde.news",
-      "level": "info"
     }
   ]
 }
