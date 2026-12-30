@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T17:36:38+01:00",
-  "marketNote": "Recherche 30.12.2026 17:36 MEZ. Xetra-Jahreshandel beendet; US-Regelhandel läuft, bisherige Index-Eröffnungsstände sind nicht live. AP meldet schwächere US-Indizes, ohne eindeutige individuelle Kurszeit. Cointelegraph meldet BTC über 49.000 USD und +1,5 % am Tag um 15:00 UTC, ohne exakten Preis; keine Überschreibung der bisherigen Spotkurse. Keine eindeutig neu belegten exakten Kurswerte; Originalzeiten und Status erhalten. Fed-Protokoll um 20 Uhr erwartet.",
+  "checkedAt": "2026-12-30T18:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 18:36 MEZ. Xetra-Jahreshandel beendet, US-Regelhandel läuft; Fed-Protokoll um 20 Uhr erwartet. Reuters meldet schwächere US-Indizes und Nvidia −2,2 % ohne exakte Einzelkurszeiten. BTC und ETH mit neueren Yahoo-Referenzkursen; Prozentbasis widersprüchlich, daher null. Übrige Kurse mit Originalzeiten und Status erhalten; historische Statusangaben sind keine Live-Handelsstatus.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46009.2,
+      "value": 46068.84,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T14:49:12Z",
+      "asOf": "2026-12-30T16:36:02Z",
       "status": "open",
       "source": "https://uk.finance.yahoo.com/quote/BTC-EUR/history/",
       "sourceName": "Yahoo Finance"
@@ -20,11 +20,11 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1489.89,
+      "value": 1475.95,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T14:36:07Z",
+      "asOf": "2026-12-30T17:05:20Z",
       "status": "open",
       "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
       "sourceName": "Yahoo Finance"
@@ -149,6 +149,14 @@
   ],
   "news": [
     {
+      "title": "US-Mittagshandel: KI-Erholung verpufft, Abbott profitiert von Erstattung",
+      "summary": "Reuters meldet S&P 500 −0,64 %, Nasdaq −0,72 %, Nvidia −2,2 %, CrowdStrike und Palo Alto über +4,5 %. Abbott laut Reuters +4 % nach höherer Medicare-Erstattung für einen Darmkrebs-Früherkennungstest. Einzelkurszeiten fehlen; keine bestätigte Live-Schwellenwarnung. Erstattungsentscheidung bislang nur über Reuters belegt; nur Beobachtung.",
+      "publishedAt": "30.12.2026 (aktualisierter Mittagsbericht; Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
+    {
       "title": "US-Handel vor Fed-Protokoll schwächer",
       "summary": "AP meldet S&P 500 und Dow jeweils rund −0,4 %, Nasdaq −0,5 %, zehnjährige US-Rendite 5,07 %. Trump Media laut Bericht −8,4 % nach gerichtlicher Entscheidung zur vorzeitigen Weitergabe von Social-Media-Beiträgen; individuelle Kurszeit fehlt, daher keine bestätigte neue Live-Schwellenwarnung. Nur Beobachtung.",
       "publishedAt": "30.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
@@ -171,14 +179,6 @@
       "source": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi",
       "sourceName": "Stellantis",
       "level": "alert"
-    },
-    {
-      "title": "Cybersecurity-Aktien vorbörslich höher",
-      "summary": "Reuters meldet CrowdStrike und Palo Alto Networks jeweils +3,7 %, Fortinet +3,8 % nach dem bereits bekannten Google-Sicherheitsvorfall. Individuelle Kurszeiten und genaue Vergleichsbasis fehlen; keine bestätigte neue Schwellenwarnung. US-Futures wenig verändert.",
-      "publishedAt": "30.12.2026 (Veröffentlichungsuhrzeit nicht eindeutig belegt)",
-      "source": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
-      "sourceName": "Reuters",
-      "level": "info"
     },
     {
       "title": "Reckitt vereinbart Vergleich in US-Säuglingsnahrungsverfahren",
