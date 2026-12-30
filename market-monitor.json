@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T10:36:39+01:00",
-  "marketNote": "Recherche 30.12.2026 10:36 MEZ. DAX, ETH/EUR und BTC/USD mit neueren zeitgestempelten Referenzkursen aktualisiert. Yahoo-Prozentangaben wegen widersprüchlicher Vergleichsbasis nicht übernommen. Xetra verkürzter Handel bis 14 Uhr, US-Regelhandel noch geschlossen. Übrige Kurse behalten Originalzeit und damaligen Status; keine neuen eindeutig belegten Kursschwellen. Reckitt-Vergleich als neues materielles Ereignis erfasst.",
+  "checkedAt": "2026-12-30T11:36:38+01:00",
+  "marketNote": "Recherche 30.12.2026 11:36 MEZ. BTC/EUR mit neuer belegter Kurszeit aktualisiert. Andere Kurse mangels eindeutig neuer zeitgestempelter Werte unverändert, Status bezieht sich auf ursprüngliche Kurszeit. Xetra verkürzt bis 14 Uhr, US-Regelhandel ab 15:30 Uhr. Reuters berichtet über leicht steigende Weltaktien und anhaltende KI- und Zinsrisiken; keine neue bestätigte Schwellenwarnung. Fed-Protokoll heute 20 Uhr MEZ.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 45694.864,
+      "value": 45812.8819,
       "currency": "EUR",
-      "changePct": 0.97,
+      "changePct": 1.24,
       "changePeriod": "gegenüber Vortag laut Kursanzeige",
-      "asOf": "2026-12-30T08:37:19+01:00",
+      "asOf": "2026-12-30T10:24:49+01:00",
       "status": "open",
       "source": "https://www.tagesschau.de/wirtschaft/boersenkurse/209320686/",
-      "sourceName": "tagesschau / Infront / Crypto Finance"
+      "sourceName": "tagesschau / Infront"
     },
     {
       "symbol": "ETH",
