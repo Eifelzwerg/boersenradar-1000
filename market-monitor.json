@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T00:36:38Z",
-  "marketNote": "Recherche 30.12.2026 01:36 MEZ. Europäischer und US-Regelhandel geschlossen; Krypto handelbar. Nvidia-Regelschluss laut Investing.com und Public übereinstimmend 140,11 USD; nachbörslich laut Public 140,06 USD um 22:30 MEZ, nicht als regulärer Schlusskurs verwendet. RadarFlow meldet BTC und ETH in USD mit Übersichtsstand 00:15 MEZ, ohne individuelle Tickzeit; EUR-Kurse und übrige nicht eindeutig aktualisierbare Werte behalten Originalzeit und damaligen Status. Reuters und AP bestätigen US-Indexschlussstände. Keine neue eindeutig belegte Warnschwelle. Keine Live-Ausführungskurse.",
+  "checkedAt": "2026-12-30T01:36:38Z",
+  "marketNote": "Recherche 30.12.2026 02:36 MEZ. Europäischer und US-Regelhandel geschlossen; Krypto handelbar. Neue Binance-Spot-Tageskerzen in USDT (nicht USD/EUR) zeigen BTC −1,90 %, ETH −2,15 %, Zcash +5,77 % und Hyperliquid −5,86 % zum 00:00 UTC Tageswechsel. Zcash und Hyperliquid bereits im vorherigen Monitor erwähnt. Keine neue eindeutige Warnung der Schwerpunktwerte. Vorhandene EUR/USD-Kurse und Aktien-/Indexwerte behalten mangels neuer eindeutig vergleichbarer Daten ihre Originalzeit und damaligen Status.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -135,6 +135,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Krypto-Tageswechsel: Bitcoin und Ether schwächer",
+      "summary": "Chartthread meldet Binance-Spot-Tagesabschluss um 00:00 UTC: BTC 48.074,98 USDT (−1,90 %), ETH 1.537,75 USDT (−2,15 %), Zcash +5,77 %, Hyperliquid −5,86 % über 24 Stunden. Letztere Bewegungen bereits zuvor beobachtet; keine erneute Warnung. USDT nicht als USD oder EUR übernommen.",
+      "publishedAt": "30.12.2026 (Datenstand 00:00 UTC; Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://chartthread.com/support-and-resistance/2026-12-30/",
+      "sourceName": "Chartthread / Binance",
+      "level": "info"
+    },
     {
       "title": "US-Schluss: Moderna und Okta gegen den Markttrend",
       "summary": "AP meldet Moderna +6,9 % und Okta +5 % im abgeschlossenen US-Handel. Keine individuellen Kurszeiten oder neuen Auslöser eindeutig belegt; keine neue Live-Warnung.",
@@ -366,14 +374,6 @@
       "source": "https://www.alertachart.com/news/2026-12-28-crypto-weekly-close-bitcoin-6-1-at-49-282-ethereum-2-4-95ef47",
       "sourceName": "AlertaChart / Binance",
       "level": "alert"
-    },
-    {
-      "title": "Asien und US-Futures reagieren auf bekannte Chip-Exportpläne",
-      "summary": "Reuters meldet schwächere asiatische Aktien und US-Futures angesichts der bekannten Chip-Exportpläne. China droht mit Gegenmaßnahmen; konkrete neue Maßnahmen sind nicht belegt. MSCI Asien-Pazifik im Bericht −0,7 %, Bitcoin über 2 % schwächer; genaue Kurszeiten fehlen. Keine neue bestätigte Warnschwelle.",
-      "publishedAt": "28.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
-      "sourceName": "Reuters",
-      "level": "info"
     }
   ]
 }
