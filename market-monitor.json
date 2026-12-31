@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T01:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 01:36 MEZ. Xetra heute geschlossen, US-Regelhandel derzeit geschlossen und heute regulär vorgesehen (15:30–22:00 MEZ). Krypto offen. AP bestätigt die bereits erfassten US-Schlussverluste. Neue Kryptoübersichten ohne eindeutige individuelle Kurszeit bzw. widersprüchliche Tagesdaten wurden nicht als Kurse übernommen. Alle bisherigen Kurswerte, Originalzeiten und Status bleiben erhalten. Keine neue eindeutig belegte Schwellenwarnung. Quellen: https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad ; https://admiralmarkets.com/de/analysen/traders-blog/bitcoin-ausblick-28-31-dezember-2026 ; https://cryptodailywatch.me/ ; https://finance.yahoo.com/quote/BTC-EUR/history/ . Schlusskurse sind keine aktuellen Ausführungskurse.",
+  "checkedAt": "2026-12-31T02:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 02:36 MEZ. Xetra heute geschlossen; US-Regelhandel derzeit geschlossen, heute regulär vorgesehen. Krypto offen. USD-Referenzen aus CoinGecko-Snapshot aktualisiert; EUR-Werte und übrige Kurse mangels neuer eindeutig belegter Kurszeiten unverändert. Binance-Spot-Tagesabschluss mit Schwellenüberschreitung bei BTC und ETH; späterer CoinGecko-Snapshot unter 5 %. USDT nicht als USD übernommen. Schlusskurse keine aktuellen Ausführungskurse. Keine neuen bestätigten Unternehmensmeldungen in dieser Recherche.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,27 +124,27 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 48628.49,
+      "value": 50047,
       "currency": "USD",
-      "changePct": null,
-      "changePeriod": "Vergleichsbasis widersprüchlich",
-      "asOf": "2026-12-30T12:59:16Z",
+      "changePct": 4.34,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-31T00:18:53Z",
       "status": "open",
-      "source": "https://de.finance.yahoo.com/quote/BTC-USD/history/",
-      "sourceName": "Yahoo Finance"
+      "source": "https://bitcoinmanang.com/news/market-snapshot-2026123100",
+      "sourceName": "BTC Manang / CoinGecko (Snapshot)"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1535.93,
+      "value": 1598.58,
       "currency": "USD",
-      "changePct": -2.35,
-      "changePeriod": "UTC-Tag",
-      "asOf": "2026-12-30T00:00:00Z",
+      "changePct": 4.07,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-31T00:18:53Z",
       "status": "open",
-      "source": "https://www.goodman-macro.com/en/articles/20261230-crypto-watch/",
-      "sourceName": "Goodman Macro / Coinbase USD Spot"
+      "source": "https://bitcoinmanang.com/news/market-snapshot-2026123100",
+      "sourceName": "BTC Manang / CoinGecko (Snapshot)"
     },
     {
       "symbol": "ZEC",
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin und Ethereum überschreiten 5%-Schwelle im Binance-Spot-Tagesabschluss",
+      "summary": "Chartthread meldet zum 31.12. 00:00 UTC BTC/USDT +5,46 %, ETH/USDT +5,11 % über 24 Stunden; ZEC +13,01 % (bekannte Rally). CoinGecko-Snapshot um 00:18:53 UTC dagegen BTC/USD +4,34 %, ETH/USD +4,07 %. Unterschiedliche Handelsplätze und Zeitpunkte; USDT nicht als USD übernommen. Nur Beobachtung.",
+      "publishedAt": "31.12.2026 (Datenstand 00:00 UTC; Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://chartthread.com/support-and-resistance/2026-12-31/",
+      "sourceName": "Chartthread / Binance Spot",
+      "level": "alert"
+    },
     {
       "title": "Zcash: 24-Stunden-Anstieg auf 10,5 Prozent",
       "summary": "CoinGecko-Daten über Motley Fool: 949,59 USD um 21:17 UTC; +10,5 % über 24 Stunden. Verstärkung der bereits beobachteten Rally, kein neuer fundamentaler Auslöser belegt. Nur Beobachtung.",
@@ -391,14 +399,6 @@
       "publishedAt": "29.12.2026 (Berichtsuhrzeit nicht belegt; Indexkurs 08:06 GMT)",
       "source": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
       "sourceName": "Reuters",
-      "level": "info"
-    },
-    {
-      "title": "Zcash führt Erholung am Kryptomarkt an",
-      "summary": "CoinDesk meldet Zcash rund 828 USD und +5 %, Bitcoin rund 49.200 USD und +1 %. Vergleichszeitraum und individuelle Kurszeit nicht eindeutig ausgewiesen; keine neue Schwellenwarnung. Nachfrage laut zitiertem Analysten weiterhin schwach.",
-      "publishedAt": "29.12.2026, 00:10 EST",
-      "source": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-      "sourceName": "CoinDesk",
       "level": "info"
     }
   ]
