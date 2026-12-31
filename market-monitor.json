@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T14:36:37+01:00",
-  "marketNote": "Recherche 31.12.2026 14:36 MEZ. Xetra geschlossen, US-Regelhandel ab 15:30 MEZ, Europa teilweise verkürzt, Krypto offen. Keine neueren eindeutig zeitgestempelten Kurse der Schwerpunktwerte gefunden; sämtliche bisherigen Kurszeiten und damaligen Status erhalten. US-Futures schwächer, Öl und Kupfer steigen laut AP; individuelle Kurszeiten fehlen. Bekannte Krypto-Erholung, keine erneute Schwellenwarnung.",
+  "checkedAt": "2026-12-31T15:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 15:36 MEZ. US-Regelhandel seit 15:30 MEZ, Xetra geschlossen, Europa teilweise verkürzt, Krypto offen. BTC und ETH aktualisiert (CoinMarketCap, verzögerte Referenzkurse); keine eindeutig neueren US-Aktien- oder Indexkurse belegt, bisherige Kurszeiten und damalige Status erhalten. Öl- und Kupferbewegungen bereits gemeldet; keine neue bestätigte Schwellenwarnung.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 48213.96,
+      "value": 48098.38,
       "currency": "EUR",
-      "changePct": 4.99,
+      "changePct": 4.96,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T11:17:00Z",
+      "asOf": "2026-12-31T13:19:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
       "sourceName": "CoinMarketCap"
@@ -20,11 +20,11 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1546.44,
+      "value": 1544.36,
       "currency": "EUR",
-      "changePct": 3.55,
+      "changePct": 4.07,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T11:28:00Z",
+      "asOf": "2026-12-31T13:28:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/converter/ethereum/eur/",
       "sourceName": "CoinMarketCap"
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 51051.29,
+      "value": 50881.02,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "nicht verifiziert",
-      "asOf": "2026-12-31T11:17:00Z",
+      "asOf": "2026-12-31T13:19:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
       "sourceName": "CoinMarketCap"
@@ -137,11 +137,11 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1638.09,
+      "value": 1633.69,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "nicht verifiziert",
-      "asOf": "2026-12-31T11:23:00Z",
+      "asOf": "2026-12-31T13:28:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/de/converter/ethereum/eur/",
       "sourceName": "CoinMarketCap"
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "US-Arbeitsmarkt: Erstanträge leicht gestiegen",
+      "summary": "Reuters meldet 188.000 Erstanträge auf Arbeitslosenhilfe. US-Futures vor Handelsbeginn schwächer; bekannte Öl-, Kupfer- und Zinsrisiken bleiben im Fokus. Keine neue bestätigte Schwellenwarnung.",
+      "publishedAt": "31.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
     {
       "title": "US-Vorbörse: Öl steigt, neue US-Beschränkung chinesischer Fahrzeuge",
       "summary": "Associated Press berichtet über ein unterzeichnetes US-Gesetz, das chinesische Fahrzeuge für mindestens 15 Jahre vom US-Markt ausschließt. Ford und GM laut Bericht leicht schwächer. Öl steigt angesichts geopolitischer Risiken; individuelle Kurszeiten fehlen. Gesetzestext nicht separat geprüft; nur Beobachtung.",
@@ -391,14 +399,6 @@
       "publishedAt": "29.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Indexstand 11:45 EST)",
       "source": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
       "sourceName": "Reuters",
-      "level": "alert"
-    },
-    {
-      "title": "Coinbase bestätigt Sicherheitsvorfall",
-      "summary": "Coinbase bestätigt den Verlust eigener Mittel durch einen Vorfall am 25.12.; laut WSJ wird der Schaden auf rund 86 Mio. USD geschätzt, die genaue Summe ist nicht bestätigt. Kundengelder laut Unternehmen nicht betroffen. Nur Beobachtung.",
-      "publishedAt": "29.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06",
-      "sourceName": "Wall Street Journal",
       "level": "alert"
     }
   ]
