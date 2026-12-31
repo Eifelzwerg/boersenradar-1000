@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T19:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 19:36 MEZ. US-Regelhandel bis 22 Uhr MEZ, Xetra geschlossen, Krypto offen. Neujahr US-Börsen geschlossen. CoinMarketCap liefert neueren BTC-EUR-Kurs; übrige Kurse mit Originalzeit und damaligem Status erhalten, keine Live-Ausführungskurse. AP meldet S&P 500 −1,4 % ohne individuelle Kurszeit; keine bestätigte neue Schwellenwarnung. Zins- und Rohstoffrisiken bleiben im Fokus.",
+  "checkedAt": "2026-12-31T20:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 20:36 MEZ. US-Regelhandel bis 22 Uhr MEZ, Xetra geschlossen, Krypto offen. BTC, Nvidia (Tabellenstand) und STOXX 600 mit neueren belegten Zeitständen; übrige Werte und damaliger Status erhalten. Reuters meldet STOXX-Jahresschluss 662,73 ohne genaue Kurszeit, daher nicht als zeitgestempelter Kurs übernommen. US-Indizes laut Reuters rund 1 % schwächer; keine neue bestätigte Schwellenwarnung. Keine Live-Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46629.41,
+      "value": 46528.88,
       "currency": "EUR",
-      "changePct": 1.63,
+      "changePct": 1.96,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T17:38:00Z",
+      "asOf": "2026-12-31T18:26:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
       "sourceName": "CoinMarketCap"
@@ -72,14 +72,14 @@
       "symbol": "NVDA",
       "name": "Nvidia (Nasdaq)",
       "kind": "stock",
-      "value": 136,
+      "value": 134.77,
       "currency": "USD",
-      "changePct": -0.49,
-      "changePeriod": "gegenüber vorherigem Handelsschluss",
-      "asOf": "2026-12-31T10:20:00-05:00",
+      "changePct": -1.39,
+      "changePeriod": "Handelstag (1D)",
+      "asOf": "2026-12-31T11:35:00-05:00",
       "status": "open",
-      "source": "https://stockanalysis.com/stocks/nvda/history/?period=daily",
-      "sourceName": "Stock Analysis / Nasdaq"
+      "source": "https://www.marketgrep.com/archive/2026-12-31",
+      "sourceName": "MarketGrep (Tabellenstand)"
     },
     {
       "symbol": "MRNA",
@@ -111,14 +111,14 @@
       "symbol": "STOXX600",
       "name": "STOXX Europe 600",
       "kind": "index",
-      "value": 662.29,
+      "value": 661.66,
       "currency": "PTS",
-      "changePct": -0.1,
+      "changePct": -0.2,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-31T08:04:00Z",
+      "asOf": "2026-12-31T09:25:00Z",
       "status": "open",
-      "source": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/",
-      "sourceName": "Reuters"
+      "source": "https://www.marketscreener.com/news/european-stocks-set-for-fourth-straight-annual-gain-ce7959d9d881ff25",
+      "sourceName": "Reuters / MarketScreener"
     },
     {
       "symbol": "BTCUSD",
@@ -179,7 +179,7 @@
     },
     {
       "title": "US-Arbeitsmarkt: Erstanträge leicht gestiegen",
-      "summary": "Reuters meldet 188.000 Erstanträge auf Arbeitslosenhilfe. US-Futures vor Handelsbeginn schwächer; bekannte Öl-, Kupfer- und Zinsrisiken bleiben im Fokus. Keine neue bestätigte Schwellenwarnung.",
+      "summary": "Reuters meldet 188.000 Erstanträge auf Arbeitslosenhilfe. US-Futures vor Handelsbeginn schwächer; bekannte Öl-, Kupfer- und Zinsrisiken bleiben im Fokus. Keine neue bestätigte Schwellenwarnung. Aktualisierter Bericht: US-Leitindizes rund 1 % schwächer, Brent über 89 USD, zehnjährige US-Rendite 5,187 %. Individuelle Kurszeiten fehlen.",
       "publishedAt": "31.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
       "source": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
       "sourceName": "Reuters",
@@ -211,7 +211,7 @@
     },
     {
       "title": "Europas Aktien zum Jahresende kaum verändert",
-      "summary": "Reuters meldet STOXX 600 bei 662,29 Punkten um 08:04 UTC (−0,1 %), Energieaktien stärker und Reiseaktien schwächer. Keine neue Index-Schwellenwarnung.",
+      "summary": "Reuters meldet STOXX 600 bei 662,29 Punkten um 08:04 UTC (−0,1 %), Energieaktien stärker und Reiseaktien schwächer. Keine neue Index-Schwellenwarnung. Späterer Reuters-Bericht: Jahresschluss 662,73 Punkte (−0,05 % am Tag, +11,9 % im Jahr), genaue Kurszeit fehlt; Quelle https://new.streetinsider.com/Reuters/European%2Bshares%2Bend%2B2026%2Bwith%2Bfourth%2Bstraight%2Bannual%2Bgain/27528816.html",
       "publishedAt": "31.12.2026 (Kursstand 08:04 UTC; Veröffentlichungsuhrzeit nicht eindeutig belegt)",
       "source": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/",
       "sourceName": "Reuters",
