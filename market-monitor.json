@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T08:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 08:36 MEZ. Xetra geschlossen, US-Regelhandel noch geschlossen, Krypto offen. BTC/EUR und USD-Referenzen aktualisiert; ETH/EUR und Aktien-/Indexwerte mangels neuer eindeutig zeitgestempelter Daten mit ursprünglicher Kurszeit und damaligem Status erhalten. Historische Werte sind keine Live-Ausführungskurse. Bereits gemeldete Krypto-Erholung, keine erneute Schwellenalarmierung. Reuters bestätigt anhaltende KI-, Zins- und geopolitische Risiken.",
+  "checkedAt": "2026-12-31T09:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 09:36 MEZ. Xetra geschlossen, US-Regelhandel noch geschlossen, Krypto offen. Keine neueren eindeutig zeitgestempelten Kurse gefunden; bisherige Werte mit originaler Kurszeit und damaligem Status erhalten. Historische Werte sind keine Live-Ausführungskurse. WSJ berichtet über mögliche Fortschritte bei quantenresistenten Bitcoin-Upgrades; kein endgültiger Konsens. Bereits gemeldete Krypto-Erholung, keine erneute Schwellenalarmierung.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin: mögliche Fortschritte beim Quantenschutz",
+      "summary": "WSJ berichtet über Annäherung bei Vorschlägen für quantenresistente Upgrades, darunter eine Überarbeitung von Waystone. Ein endgültiger Konsens ist nicht bestätigt. Gemeldete Rally bereits bekannt; keine eindeutig zeitgestempelten neueren Einzelkurse.",
+      "publishedAt": "31.12.2026 (Uhrzeit nicht belegt)",
+      "source": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993",
+      "sourceName": "Wall Street Journal",
+      "level": "info"
+    },
     {
       "title": "Jahresendhandel: KI- und Zinsrisiken bleiben im Fokus",
       "summary": "Reuters über Euronext meldet schwächere asiatische Aktien (MSCI Asien-Pazifik −0,4 %) und Brent-Futures knapp 3 % höher. Individuelle Kurszeiten fehlen; keine neue bestätigte Aktien- oder Index-Schwellenwarnung.",
@@ -391,14 +399,6 @@
       "publishedAt": "29.12.2026, 06:26 (Zeitzone der Veröffentlichung nicht ausgewiesen)",
       "source": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
       "sourceName": "Reuters / Investing.com",
-      "level": "info"
-    },
-    {
-      "title": "Nordex erhält zwei Aufträge in Spanien",
-      "summary": "RTTNews berichtet über zwei Windkraftaufträge mit insgesamt rund 165 MW; Aktie im Bericht +1,4 %. Individuelle Kurszeit fehlt, keine neue Warnschwelle.",
-      "publishedAt": "29.12.2026, 10:41:16 (Zeitzone nicht ausgewiesen)",
-      "source": "https://www.finanzen.ch/nachrichten/aktien/european-shares-struggle-for-direction-in-lackluster-trade-1036855183",
-      "sourceName": "RTTNews / finanzen.ch",
       "level": "info"
     }
   ]
