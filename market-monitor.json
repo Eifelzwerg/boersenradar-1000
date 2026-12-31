@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T13:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 13:36 MEZ. Xetra geschlossen, US-Regelhandel noch nicht eröffnet, Europa teilweise verkürzt, Krypto offen. BTC und ETH EUR sowie USD aktualisiert; übrige Kurse mit Originalzeit und damaligem Status erhalten, keine Live-Ausführungskurse. Bekannte Krypto-Erholung und Kupferzölle; US-Futures schwächer. Keine neue eindeutig belegte Schwellenwarnung; Vorbörsenbewegungen ohne individuelle Kurszeiten nicht als Live-Kurse übernommen.",
+  "checkedAt": "2026-12-31T14:36:37+01:00",
+  "marketNote": "Recherche 31.12.2026 14:36 MEZ. Xetra geschlossen, US-Regelhandel ab 15:30 MEZ, Europa teilweise verkürzt, Krypto offen. Keine neueren eindeutig zeitgestempelten Kurse der Schwerpunktwerte gefunden; sämtliche bisherigen Kurszeiten und damaligen Status erhalten. US-Futures schwächer, Öl und Kupfer steigen laut AP; individuelle Kurszeiten fehlen. Bekannte Krypto-Erholung, keine erneute Schwellenwarnung.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "US-Vorbörse: Öl steigt, neue US-Beschränkung chinesischer Fahrzeuge",
+      "summary": "Associated Press berichtet über ein unterzeichnetes US-Gesetz, das chinesische Fahrzeuge für mindestens 15 Jahre vom US-Markt ausschließt. Ford und GM laut Bericht leicht schwächer. Öl steigt angesichts geopolitischer Risiken; individuelle Kurszeiten fehlen. Gesetzestext nicht separat geprüft; nur Beobachtung.",
+      "publishedAt": "31.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
+      "sourceName": "Associated Press",
+      "level": "alert"
+    },
     {
       "title": "US-Vorbörse: Kupferproduzenten stärker, Futures schwächer",
       "summary": "Reuters meldet schwächere US-Futures und steigende Kupferminenaktien nach bereits bekannten Zöllen. Barron's meldet Freeport-McMoRan und Hudbay mit mindestens 11 % Plus in der Vorbörse, jedoch ohne individuelle Kurszeiten; keine neue bestätigte Live-Schwellenwarnung.",
@@ -391,14 +399,6 @@
       "publishedAt": "29.12.2026 (Uhrzeit nicht belegt)",
       "source": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06",
       "sourceName": "Wall Street Journal",
-      "level": "alert"
-    },
-    {
-      "title": "IonQ steigt nach angekündigter Indexaufnahme",
-      "summary": "Reuters meldet rund 14,5 % Kursgewinn im US-Vormittagshandel nach angekündigter Aufnahme in den S&P MidCap 400. Exakte Kurszeit fehlt; kein neuer Kursdatensatz. Nur Beobachtung.",
-      "publishedAt": "29.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
-      "sourceName": "Reuters",
       "level": "alert"
     }
   ]
