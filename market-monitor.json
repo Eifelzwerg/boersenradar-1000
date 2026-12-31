@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T00:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 00:36 MEZ. Xetra heute geschlossen; US-Regelhandel derzeit geschlossen, heute regulär vorgesehen. Krypto offen. Nvidia-Schlusskurs aktualisiert; S&P 500 und Nasdaq-Schlussstände bestätigt. BTC/ETH EUR mangels neuer eindeutig zeitgestempelter Werte unverändert. Historische Statusangaben bleiben erhalten; Schlusskurse keine Ausführungskurse. Zcash mit neuer zeitgestempelter 24h-Bewegung über Warnschwelle, bereits zuvor beobachtete Rally, nun stärker.",
+  "checkedAt": "2026-12-31T01:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 01:36 MEZ. Xetra heute geschlossen, US-Regelhandel derzeit geschlossen und heute regulär vorgesehen (15:30–22:00 MEZ). Krypto offen. AP bestätigt die bereits erfassten US-Schlussverluste. Neue Kryptoübersichten ohne eindeutige individuelle Kurszeit bzw. widersprüchliche Tagesdaten wurden nicht als Kurse übernommen. Alle bisherigen Kurswerte, Originalzeiten und Status bleiben erhalten. Keine neue eindeutig belegte Schwellenwarnung. Quellen: https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad ; https://admiralmarkets.com/de/analysen/traders-blog/bitcoin-ausblick-28-31-dezember-2026 ; https://cryptodailywatch.me/ ; https://finance.yahoo.com/quote/BTC-EUR/history/ . Schlusskurse sind keine aktuellen Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
