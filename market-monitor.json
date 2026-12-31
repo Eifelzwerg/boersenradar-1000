@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T02:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 02:36 MEZ. Xetra heute geschlossen; US-Regelhandel derzeit geschlossen, heute regulär vorgesehen. Krypto offen. USD-Referenzen aus CoinGecko-Snapshot aktualisiert; EUR-Werte und übrige Kurse mangels neuer eindeutig belegter Kurszeiten unverändert. Binance-Spot-Tagesabschluss mit Schwellenüberschreitung bei BTC und ETH; späterer CoinGecko-Snapshot unter 5 %. USDT nicht als USD übernommen. Schlusskurse keine aktuellen Ausführungskurse. Keine neuen bestätigten Unternehmensmeldungen in dieser Recherche.",
+  "checkedAt": "2026-12-31T03:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 03:36 MEZ. Xetra heute geschlossen, US-Regelhandel derzeit geschlossen und heute regulär vorgesehen. Krypto offen. BTC und ETH USD mit neuerem Kraken-Spot-Snapshot aktualisiert; beide erneut über 5 % in 24 Stunden, bereits im vorherigen Lauf alarmiert. EUR-Kurse und übrige Werte mangels neuer eindeutig zeitgestempelter Daten unverändert; Status bezieht sich auf ursprüngliche Kurszeit. Schlusskurse keine aktuellen Ausführungskurse. Neu im Monitor: Bittensor-Sicherheitsvorfall vom 30.12.; kein neuer Live-Kursalarm für TAO.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,27 +124,27 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 50047,
+      "value": 50830,
       "currency": "USD",
-      "changePct": 4.34,
+      "changePct": 5.657,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T00:18:53Z",
+      "asOf": "2026-12-31T00:46:40Z",
       "status": "open",
-      "source": "https://bitcoinmanang.com/news/market-snapshot-2026123100",
-      "sourceName": "BTC Manang / CoinGecko (Snapshot)"
+      "source": "https://godric.io/market-brief-2026-12-31",
+      "sourceName": "Godric / Kraken Spot"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1598.58,
+      "value": 1624.33,
       "currency": "USD",
-      "changePct": 4.07,
+      "changePct": 5.505,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T00:18:53Z",
+      "asOf": "2026-12-31T00:46:40Z",
       "status": "open",
-      "source": "https://bitcoinmanang.com/news/market-snapshot-2026123100",
-      "sourceName": "BTC Manang / CoinGecko (Snapshot)"
+      "source": "https://godric.io/market-brief-2026-12-31",
+      "sourceName": "Godric / Kraken Spot"
     },
     {
       "symbol": "ZEC",
@@ -175,6 +175,14 @@
       "publishedAt": "30.12.2026, 17:17 EST",
       "source": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/",
       "sourceName": "The Motley Fool / CoinGecko",
+      "level": "alert"
+    },
+    {
+      "title": "Bittensor: Mitgründer bestätigt unautorisierte TAO-Transfers",
+      "summary": "Laut Unchained wurden etwa 230.000 TAO unautorisiert bewegt; 91.000 TAO seien zurückgewonnen. Mitgründer meldet behobene Schwachstelle; aktueller Neustartstatus nicht verifiziert. TAO laut CoinGecko am 30.12. um 08:06 EST bei 153,69 USD, −12,8 % in 24 Stunden; historischer Kurs, keine neue Live-Kurswarnung. Primärstatement nur über Unchained belegt.",
+      "publishedAt": "30.12.2026, 08:08 EST (Aktualisierung)",
+      "source": "https://unchainedcrypto.com/suspected-exploit-prompts-bittensor-to-halt-its-blockchain/",
+      "sourceName": "Unchained",
       "level": "alert"
     },
     {
@@ -391,14 +399,6 @@
       "publishedAt": "29.12.2026 (Aktualisierung 03:53, Zeitzone nicht ausgewiesen)",
       "source": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745",
       "sourceName": "Investing.com",
-      "level": "info"
-    },
-    {
-      "title": "Europäische Aktien starten leicht höher",
-      "summary": "STOXX 600 um 08:06 GMT bei 663,13 Punkten (+0,2 %). Energie- und Technologiewerte legen zu, Reiseaktien schwächer. Bekannte geopolitische Risiken bleiben bestehen.",
-      "publishedAt": "29.12.2026 (Berichtsuhrzeit nicht belegt; Indexkurs 08:06 GMT)",
-      "source": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
-      "sourceName": "Reuters",
       "level": "info"
     }
   ]
