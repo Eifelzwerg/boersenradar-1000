@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T16:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 16:36 MEZ. US-Regelhandel offen bis 22 Uhr MEZ, Xetra geschlossen, Europa teilweise verkürzt, Krypto offen. BTC, ETH und Nvidia mit neueren belegten Kurszeiten aktualisiert; verzögerte Referenzwerte. Keine eindeutig zeitgestempelten neuen Indexstände; alte Kurszeiten und damalige Status erhalten. Keine neue bestätigte Schwellenwarnung.",
+  "checkedAt": "2026-12-31T17:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 17:36 MEZ. US-Regelhandel bis 22 Uhr MEZ, Xetra geschlossen, Krypto offen. AP meldet weitere Schwäche der US-Indizes (S&P 500 −1,1 %, Nasdaq −1,3 %), jedoch ohne eindeutige individuelle Kurszeiten. Keine neueren eindeutig zeitgestempelten Schwerpunktkurse in den geprüften Quellen; bisherige Werte, Kurszeiten und damalige Status unverändert. Bekannte Kupfer- und Krypto-Rally, keine neue bestätigte Schwellenwarnung. Quellen: https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2 ; https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993",
   "quotes": [
     {
       "symbol": "BTC",
