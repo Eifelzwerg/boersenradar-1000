@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T12:36:39+01:00",
-  "marketNote": "Recherche 31.12.2026 12:36 MEZ. Xetra geschlossen, US-Regelhandel noch nicht eröffnet, europäische Börsen teilweise verkürzt, Krypto offen. BTC EUR sowie BTC und ETH USD aktualisiert; ETH EUR und Aktien/Indizes mangels neuer eindeutig zeitgestempelter Kurse mit Originalzeit und damaligem Status erhalten. Historische Werte keine Live-Ausführungskurse. Bekannte Krypto-Erholung und Kupferzölle weiterhin im Fokus; keine neue bestätigte Schwellenwarnung. US-Futures schwächer, nicht mit Kassakursen gleichzusetzen.",
+  "checkedAt": "2026-12-31T13:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 13:36 MEZ. Xetra geschlossen, US-Regelhandel noch nicht eröffnet, Europa teilweise verkürzt, Krypto offen. BTC und ETH EUR sowie USD aktualisiert; übrige Kurse mit Originalzeit und damaligem Status erhalten, keine Live-Ausführungskurse. Bekannte Krypto-Erholung und Kupferzölle; US-Futures schwächer. Keine neue eindeutig belegte Schwellenwarnung; Vorbörsenbewegungen ohne individuelle Kurszeiten nicht als Live-Kurse übernommen.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 47887.02,
+      "value": 48213.96,
       "currency": "EUR",
-      "changePct": 4.69,
+      "changePct": 4.99,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T10:34:00Z",
+      "asOf": "2026-12-31T11:17:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
       "sourceName": "CoinMarketCap"
@@ -20,11 +20,11 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1535.35,
+      "value": 1546.44,
       "currency": "EUR",
-      "changePct": 3.49,
+      "changePct": 3.55,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T09:30:00Z",
+      "asOf": "2026-12-31T11:28:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/converter/ethereum/eur/",
       "sourceName": "CoinMarketCap"
@@ -124,27 +124,27 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 50868,
+      "value": 51051.29,
       "currency": "USD",
-      "changePct": 4.6,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T10:00:00Z",
+      "changePct": null,
+      "changePeriod": "nicht verifiziert",
+      "asOf": "2026-12-31T11:17:00Z",
       "status": "open",
-      "source": "https://www.top100cex.com/crypto-market-today",
-      "sourceName": "Top100CEX / CoinGecko"
+      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
+      "sourceName": "CoinMarketCap"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1633.9,
+      "value": 1638.09,
       "currency": "USD",
-      "changePct": 3.9,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T10:00:00Z",
+      "changePct": null,
+      "changePeriod": "nicht verifiziert",
+      "asOf": "2026-12-31T11:23:00Z",
       "status": "open",
-      "source": "https://www.top100cex.com/crypto-market-today",
-      "sourceName": "Top100CEX / CoinGecko"
+      "source": "https://coinmarketcap.com/de/converter/ethereum/eur/",
+      "sourceName": "CoinMarketCap"
     },
     {
       "symbol": "ZEC",
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "US-Vorbörse: Kupferproduzenten stärker, Futures schwächer",
+      "summary": "Reuters meldet schwächere US-Futures und steigende Kupferminenaktien nach bereits bekannten Zöllen. Barron's meldet Freeport-McMoRan und Hudbay mit mindestens 11 % Plus in der Vorbörse, jedoch ohne individuelle Kurszeiten; keine neue bestätigte Live-Schwellenwarnung.",
+      "publishedAt": "31.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.barrons.com/articles/s-p-500-futures-decline-in-premarket-trading-insight-enterprises-moog-lag-00f97c74",
+      "sourceName": "Barron's",
+      "level": "info"
+    },
     {
       "title": "Neue US-Kupferzölle treiben Bergbauaktien",
       "summary": "Reuters meldet 15 % Zoll auf raffiniertes Kupfer ab 1.1.2027, 30 % ab 2028. Dow Jones meldet im europäischen Frühhandel Antofagasta knapp +9 %, Glencore +6 %, Anglo American +4,5 %. Individuelle Kurszeiten fehlen; keine Live-Kursdatensätze. Primärproklamation nicht separat geprüft. Nur Beobachtung.",
@@ -392,14 +400,6 @@
       "source": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
       "sourceName": "Reuters",
       "level": "alert"
-    },
-    {
-      "title": "Wall Street eröffnet leicht schwächer",
-      "summary": "Reuters meldet zur Eröffnung S&P 500 −0,16 % und Nasdaq Composite −0,14 %. Steigende Anleiherenditen und bekannte Chip-Exportpläne belasten die Stimmung. Keine neue Warnschwelle.",
-      "publishedAt": "29.12.2026, 09:34 EST",
-      "source": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bopens%2Blower%2Bas%2BAI%2Btrade%2Bworries%2C%2Brising%2Byields%2Bhurt%2Brisk%2Bappetite/27521094.html",
-      "sourceName": "Reuters / StreetInsider",
-      "level": "info"
     }
   ]
 }
