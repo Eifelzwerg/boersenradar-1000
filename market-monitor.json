@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T09:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 09:36 MEZ. Xetra geschlossen, US-Regelhandel noch geschlossen, Krypto offen. Keine neueren eindeutig zeitgestempelten Kurse gefunden; bisherige Werte mit originaler Kurszeit und damaligem Status erhalten. Historische Werte sind keine Live-Ausführungskurse. WSJ berichtet über mögliche Fortschritte bei quantenresistenten Bitcoin-Upgrades; kein endgültiger Konsens. Bereits gemeldete Krypto-Erholung, keine erneute Schwellenalarmierung.",
+  "checkedAt": "2026-12-31T10:36:37+01:00",
+  "marketNote": "Recherche 31.12.2026 10:36 MEZ. Xetra geschlossen, US-Regelhandel noch geschlossen, mehrere europäische Börsen mit verkürztem Handel, Krypto offen. BTC/EUR, USD-Referenzen und STOXX 600 aktualisiert; übrige Werte mit originaler Kurszeit und damaligem Status erhalten. Historische Werte keine Live-Ausführungskurse. Bekannte Krypto-Erholung, keine erneute Schwellenalarmierung.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 48252.92,
+      "value": 48456.57,
       "currency": "EUR",
-      "changePct": 5.43,
+      "changePct": 5.98,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T06:48:00Z",
+      "asOf": "2026-12-31T08:01:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
       "sourceName": "CoinMarketCap"
@@ -111,24 +111,24 @@
       "symbol": "STOXX600",
       "name": "STOXX Europe 600",
       "kind": "index",
-      "value": 663.13,
+      "value": 662.29,
       "currency": "PTS",
-      "changePct": 0.2,
+      "changePct": -0.1,
       "changePeriod": "Handelstag",
-      "asOf": "2026-12-29T08:06:00Z",
+      "asOf": "2026-12-31T08:04:00Z",
       "status": "open",
-      "source": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
+      "source": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/",
       "sourceName": "Reuters"
     },
     {
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 51253,
+      "value": 51198,
       "currency": "USD",
-      "changePct": 5.6,
+      "changePct": 5.5,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T06:00:00Z",
+      "asOf": "2026-12-31T08:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -137,11 +137,11 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1650.2,
+      "value": 1644.5,
       "currency": "USD",
-      "changePct": 4.9,
+      "changePct": 4.6,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T06:00:00Z",
+      "asOf": "2026-12-31T08:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Europas Aktien zum Jahresende kaum verändert",
+      "summary": "Reuters meldet STOXX 600 bei 662,29 Punkten um 08:04 UTC (−0,1 %), Energieaktien stärker und Reiseaktien schwächer. Keine neue Index-Schwellenwarnung.",
+      "publishedAt": "31.12.2026 (Kursstand 08:04 UTC; Veröffentlichungsuhrzeit nicht eindeutig belegt)",
+      "source": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
     {
       "title": "Bitcoin: mögliche Fortschritte beim Quantenschutz",
       "summary": "WSJ berichtet über Annäherung bei Vorschlägen für quantenresistente Upgrades, darunter eine Überarbeitung von Waystone. Ein endgültiger Konsens ist nicht bestätigt. Gemeldete Rally bereits bekannt; keine eindeutig zeitgestempelten neueren Einzelkurse.",
@@ -391,14 +399,6 @@
       "publishedAt": "29.12.2026, 13:25 MEZ",
       "source": "https://www.deraktionaer.de/artikel/indizes/boerse-an-silvester-2026-handelszeiten-im-ueberblick-morgen-verkuerzter-handel-20478488.html",
       "sourceName": "DER AKTIONÄR",
-      "level": "info"
-    },
-    {
-      "title": "US-Futures leicht schwächer; US-Rendite über 5 Prozent",
-      "summary": "Reuters meldet steigende zehnjährige US-Staatsanleiherenditen über 5 % und anhaltende Belastungen durch bekannte Chip-Exportpläne. Nvidia vorbörslich unverändert laut Bericht; keine eindeutig zeitgestempelte neue Warnschwelle.",
-      "publishedAt": "29.12.2026, 06:26 (Zeitzone der Veröffentlichung nicht ausgewiesen)",
-      "source": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
-      "sourceName": "Reuters / Investing.com",
       "level": "info"
     }
   ]
