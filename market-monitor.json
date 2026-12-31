@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T18:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 18:36 MEZ. US-Regelhandel bis 22 Uhr MEZ, Xetra geschlossen, Krypto offen. Yahoo Finance meldet neuere BTC-USD- und ETH-EUR/USD-Kurse; Prozentbasis dort nicht eindeutig, daher keine Prozentwerte übernommen. CoinDesk berichtet über Anleihemarktstress und nachlassende Bitcoin-Rally im Zusammenhang mit bekannten Kupferzöllen und Iran-Risiken. Keine neue bestätigte Schwellenwarnung. Andere Kurse mit Originalzeit und damaligem Status erhalten; keine Live-Ausführungskurse.",
+  "checkedAt": "2026-12-31T19:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 19:36 MEZ. US-Regelhandel bis 22 Uhr MEZ, Xetra geschlossen, Krypto offen. Neujahr US-Börsen geschlossen. CoinMarketCap liefert neueren BTC-EUR-Kurs; übrige Kurse mit Originalzeit und damaligem Status erhalten, keine Live-Ausführungskurse. AP meldet S&P 500 −1,4 % ohne individuelle Kurszeit; keine bestätigte neue Schwellenwarnung. Zins- und Rohstoffrisiken bleiben im Fokus.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 47967.27,
+      "value": 46629.41,
       "currency": "EUR",
-      "changePct": 4.26,
+      "changePct": 1.63,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T14:50:00Z",
+      "asOf": "2026-12-31T17:38:00Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/nl/converter/bitcoin/eur/",
+      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
       "sourceName": "CoinMarketCap"
     },
     {
@@ -187,7 +187,7 @@
     },
     {
       "title": "US-Vorbörse: Öl steigt, neue US-Beschränkung chinesischer Fahrzeuge",
-      "summary": "Associated Press berichtet über ein unterzeichnetes US-Gesetz, das chinesische Fahrzeuge für mindestens 15 Jahre vom US-Markt ausschließt. Ford und GM laut Bericht leicht schwächer. Öl steigt angesichts geopolitischer Risiken; individuelle Kurszeiten fehlen. Gesetzestext nicht separat geprüft; nur Beobachtung.",
+      "summary": "Associated Press berichtet über ein unterzeichnetes US-Gesetz, das chinesische Fahrzeuge für mindestens 15 Jahre vom US-Markt ausschließt. Ford und GM laut Bericht leicht schwächer. Öl steigt angesichts geopolitischer Risiken; individuelle Kurszeiten fehlen. Gesetzestext nicht separat geprüft; nur Beobachtung. Aktualisierter AP-Bericht: S&P 500 −1,4 %, zehnjährige US-Rendite 5,20 %, Kupfer +10 %. Individuelle Kurszeiten fehlen; keine neue bestätigte Schwellenwarnung.",
       "publishedAt": "31.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
       "source": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
       "sourceName": "Associated Press",
