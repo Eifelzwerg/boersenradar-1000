@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T07:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 07:36 MEZ. Xetra geschlossen, US-Regelhandel noch geschlossen, Krypto offen. EUR- und USD-Kryptokurse aktualisiert; EUR-Prozentwerte mangels eindeutiger Vergleichsbasis nicht übernommen. USD-24h-Schwellen bereits gemeldet, keine erneute Alarmierung. Ältere Aktien- und Indexwerte mit Originalzeit und damaligem Status erhalten; keine Live-Ausführungskurse. Reuters berichtet über anhaltende KI- und Zinsrisiken; keine neue bestätigte außergewöhnliche Meldung.",
+  "checkedAt": "2026-12-31T08:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 08:36 MEZ. Xetra geschlossen, US-Regelhandel noch geschlossen, Krypto offen. BTC/EUR und USD-Referenzen aktualisiert; ETH/EUR und Aktien-/Indexwerte mangels neuer eindeutig zeitgestempelter Daten mit ursprünglicher Kurszeit und damaligem Status erhalten. Historische Werte sind keine Live-Ausführungskurse. Bereits gemeldete Krypto-Erholung, keine erneute Schwellenalarmierung. Reuters bestätigt anhaltende KI-, Zins- und geopolitische Risiken.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 48359.53,
+      "value": 48252.92,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Vergleichsbasis nicht eindeutig",
-      "asOf": "2026-12-31T05:46:09Z",
+      "changePct": 5.43,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-31T06:48:00Z",
       "status": "open",
-      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/",
-      "sourceName": "Yahoo Finance"
+      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
+      "sourceName": "CoinMarketCap"
     },
     {
       "symbol": "ETH",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 51309,
+      "value": 51253,
       "currency": "USD",
-      "changePct": 7.1,
+      "changePct": 5.6,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T05:00:00Z",
+      "asOf": "2026-12-31T06:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -137,11 +137,11 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1646.8,
+      "value": 1650.2,
       "currency": "USD",
-      "changePct": 6.8,
+      "changePct": 4.9,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T05:00:00Z",
+      "asOf": "2026-12-31T06:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Jahresendhandel: KI- und Zinsrisiken bleiben im Fokus",
+      "summary": "Reuters über Euronext meldet schwächere asiatische Aktien (MSCI Asien-Pazifik −0,4 %) und Brent-Futures knapp 3 % höher. Individuelle Kurszeiten fehlen; keine neue bestätigte Aktien- oder Index-Schwellenwarnung.",
+      "publishedAt": "31.12.2026, 04:10 (Zeitzone der Veröffentlichung nicht ausgewiesen)",
+      "source": "https://live.euronext.com/en/financial-news/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027",
+      "sourceName": "Reuters / Euronext",
+      "level": "info"
+    },
     {
       "title": "Asienhandel: Öl steigt bei geopolitischer Unsicherheit",
       "summary": "WSJ berichtet über schwache asiatische Aktien und Ölpreissteigerungen von rund 3 % angesichts möglicher neuer US-Angriffe auf Iran. Keine endgültige Entscheidung bestätigt; keine individuellen Kurszeiten, keine neue Aktien- oder Index-Schwellenwarnung.",
@@ -391,14 +399,6 @@
       "publishedAt": "29.12.2026, 10:41:16 (Zeitzone nicht ausgewiesen)",
       "source": "https://www.finanzen.ch/nachrichten/aktien/european-shares-struggle-for-direction-in-lackluster-trade-1036855183",
       "sourceName": "RTTNews / finanzen.ch",
-      "level": "info"
-    },
-    {
-      "title": "Bitcoin: ETF-Zuflüsse und Fed-Protokoll im Fokus",
-      "summary": "Finanzen.net meldet unter Berufung auf SoSoValue rund 148 Mio. USD Nettozuflüsse bei US-Spot-Bitcoin-ETFs am Montag. Das Fed-Protokoll wird am 30.12. um 20 Uhr MEZ erwartet. BTC/USD −0,76 % gegenüber Vortageskurs um 09:41 MEZ.",
-      "publishedAt": "29.12.2026, 09:45 MEZ",
-      "source": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-bei-48-700-us-dollar-etf-zufluesse-und-fed-protokoll-im-fokus-00-16136216",
-      "sourceName": "finanzen.net / SoSoValue",
       "level": "info"
     }
   ]
