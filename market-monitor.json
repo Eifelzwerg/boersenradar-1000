@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T17:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 17:36 MEZ. US-Regelhandel bis 22 Uhr MEZ, Xetra geschlossen, Krypto offen. AP meldet weitere Schwäche der US-Indizes (S&P 500 −1,1 %, Nasdaq −1,3 %), jedoch ohne eindeutige individuelle Kurszeiten. Keine neueren eindeutig zeitgestempelten Schwerpunktkurse in den geprüften Quellen; bisherige Werte, Kurszeiten und damalige Status unverändert. Bekannte Kupfer- und Krypto-Rally, keine neue bestätigte Schwellenwarnung. Quellen: https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2 ; https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993",
+  "checkedAt": "2026-12-31T18:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 18:36 MEZ. US-Regelhandel bis 22 Uhr MEZ, Xetra geschlossen, Krypto offen. Yahoo Finance meldet neuere BTC-USD- und ETH-EUR/USD-Kurse; Prozentbasis dort nicht eindeutig, daher keine Prozentwerte übernommen. CoinDesk berichtet über Anleihemarktstress und nachlassende Bitcoin-Rally im Zusammenhang mit bekannten Kupferzöllen und Iran-Risiken. Keine neue bestätigte Schwellenwarnung. Andere Kurse mit Originalzeit und damaligem Status erhalten; keine Live-Ausführungskurse.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1549.31,
+      "value": 1513.53,
       "currency": "EUR",
-      "changePct": 3.39,
-      "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T14:21:00Z",
+      "changePct": null,
+      "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
+      "asOf": "2026-12-31T16:21:07Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/de/converter/ethereum/eur/",
-      "sourceName": "CoinMarketCap"
+      "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "DAX",
@@ -124,27 +124,27 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 50734.42,
+      "value": 49207.95,
       "currency": "USD",
       "changePct": null,
-      "changePeriod": "nicht verifiziert",
-      "asOf": "2026-12-31T14:50:00Z",
+      "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
+      "asOf": "2026-12-31T16:40:44Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/nl/converter/bitcoin/eur/",
-      "sourceName": "CoinMarketCap"
+      "source": "https://finance.yahoo.com/quote/BTC-USD/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1638.7,
+      "value": 1595.14,
       "currency": "USD",
       "changePct": null,
-      "changePeriod": "nicht verifiziert",
-      "asOf": "2026-12-31T14:21:00Z",
+      "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
+      "asOf": "2026-12-31T16:23:21Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/de/converter/ethereum/eur/",
-      "sourceName": "CoinMarketCap"
+      "source": "https://finance.yahoo.com/quote/ETH-USD/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ZEC",
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Anleihemarktstress bremst Bitcoin-Rally",
+      "summary": "CoinDesk berichtet über Druck auf Bitcoin durch Anleihemarktstress im Zusammenhang mit bereits bekannten Kupferzöllen und Iran-Risiken. Keine neue bestätigte Schwellenwarnung.",
+      "publishedAt": "31.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "sourceName": "CoinDesk",
+      "level": "info"
+    },
     {
       "title": "US-Aktien starten schwächer in den letzten Handelstag",
       "summary": "Investopedia meldet schwächere Leitindizes zum Handelsbeginn; Öl und Bitcoin stärker. Bekannte Zins- und Rohstoffrisiken, keine neue bestätigte Schwellenwarnung. Individuelle Indexkurszeiten fehlen.",
@@ -391,14 +399,6 @@
       "publishedAt": "29.12.2026 (Übersichtsstand 20:05 MEZ; Veröffentlichungsuhrzeit nicht belegt)",
       "source": "https://www.kapitalmarktexperten.de/maerkte/",
       "sourceName": "Kapitalmarktexperten / CoinGecko",
-      "level": "info"
-    },
-    {
-      "title": "US-Aktien im laufenden Handel schwächer",
-      "summary": "Reuters meldet rund 0,5 % Rückgang bei S&P 500 und Nasdaq sowie zehnjährige US-Renditen von 5,06 %. Bekannte KI- und Exportkontrollrisiken belasten. Individuelle Kurszeiten fehlen; keine neue Warnschwelle.",
-      "publishedAt": "29.12.2026 (Veröffentlichungsuhrzeit nicht belegt)",
-      "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
-      "sourceName": "Reuters",
       "level": "info"
     }
   ]
