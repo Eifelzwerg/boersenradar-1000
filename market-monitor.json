@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T21:36:37+01:00",
-  "marketNote": "Recherche 31.12.2026 gegen 21:36 MEZ. US-Regelhandel bis 22 Uhr MEZ, europäische Börsen geschlossen, Krypto offen. BTC EUR/USD, S&P 500 und Nvidia mit neueren belegten Zeitständen; Nvidia 15 Minuten verzögert, Index möglicherweise verzögert. Übrige Werte einschließlich ursprünglicher Kurszeiten und damaligem Status erhalten. Keine neue bestätigte Schwellenwarnung. Keine Live-Ausführungskurse.",
+  "checkedAt": "2026-12-31T22:36:37+01:00",
+  "marketNote": "Recherche 31.12.2026 22:36 MEZ. US-Regelhandel seit 22 Uhr geschlossen, europäische Börsen geschlossen, Krypto offen. BTC EUR/USD aktualisiert; übrige Kurswerte mit Originalzeit und damaligem Status erhalten. US-Schlussbewegungen als Nachricht, keine eindeutig belegten absoluten Schlussstände gefunden. Neujahr US-Börsen geschlossen, regulärer Handel wieder 4. Januar. Keine neue bestätigte Live-Schwellenwarnung.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46549.6,
+      "value": 46687.81,
       "currency": "EUR",
-      "changePct": 2.31,
+      "changePct": 2.35,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T19:13:00Z",
+      "asOf": "2026-12-31T20:21:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/converter/bitcoin/eur/",
       "sourceName": "CoinMarketCap"
@@ -124,14 +124,14 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49181.26,
+      "value": 49216.45,
       "currency": "USD",
       "changePct": null,
-      "changePeriod": "nicht belegt",
-      "asOf": "2026-12-31T14:32:53-05:00",
+      "changePeriod": "nicht separat belegt",
+      "asOf": "2026-12-31T20:21:00Z",
       "status": "open",
-      "source": "https://massive.com/quote",
-      "sourceName": "Massive"
+      "source": "https://coinmarketcap.com/converter/bitcoin/eur/",
+      "sourceName": "CoinMarketCap"
     },
     {
       "symbol": "ETHUSD",
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "US-Jahresschluss: Leitindizes schwächer",
+      "summary": "WSJ meldet zum abgeschlossenen Handel Dow −0,89 %, S&P 500 −0,90 %, Nasdaq −0,96 %. Freeport-McMoRan +13 % nach bereits bekannten Kupferzöllen. Öl- und Zinsrisiken belasten; keine neue Live-Schwellenwarnung.",
+      "publishedAt": "31.12.2026 (Schlussbericht; Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a",
+      "sourceName": "Wall Street Journal",
+      "level": "info"
+    },
     {
       "title": "US-Arbeitsmarktdaten im Januar im Fokus",
       "summary": "Reuters nennt den Arbeitsmarktbericht am 8. Januar und Verbraucherpreise am 13. Januar als wichtige Impulse für die Fed-Erwartungen. Keine neue bestätigte Schwellenwarnung.",
@@ -391,14 +399,6 @@
       "publishedAt": "29.12.2026 (US-Handelsschluss; Veröffentlichungsuhrzeit nicht belegt)",
       "source": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
       "sourceName": "Associated Press",
-      "level": "info"
-    },
-    {
-      "title": "US-Regelhandel endet schwächer",
-      "summary": "S&P 500 −0,34 %, Nasdaq Composite −0,61 %. Höhere Renditen und schwache Technologieaktien belasten. Keine neue Schwellenwarnung.",
-      "publishedAt": "29.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Schlussstand 22:00 MEZ)",
-      "source": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b",
-      "sourceName": "Wall Street Journal",
       "level": "info"
     }
   ]
