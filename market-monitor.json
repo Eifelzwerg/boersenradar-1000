@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T15:36:38+01:00",
-  "marketNote": "Recherche 31.12.2026 15:36 MEZ. US-Regelhandel seit 15:30 MEZ, Xetra geschlossen, Europa teilweise verkürzt, Krypto offen. BTC und ETH aktualisiert (CoinMarketCap, verzögerte Referenzkurse); keine eindeutig neueren US-Aktien- oder Indexkurse belegt, bisherige Kurszeiten und damalige Status erhalten. Öl- und Kupferbewegungen bereits gemeldet; keine neue bestätigte Schwellenwarnung.",
+  "checkedAt": "2026-12-31T16:36:38+01:00",
+  "marketNote": "Recherche 31.12.2026 16:36 MEZ. US-Regelhandel offen bis 22 Uhr MEZ, Xetra geschlossen, Europa teilweise verkürzt, Krypto offen. BTC, ETH und Nvidia mit neueren belegten Kurszeiten aktualisiert; verzögerte Referenzwerte. Keine eindeutig zeitgestempelten neuen Indexstände; alte Kurszeiten und damalige Status erhalten. Keine neue bestätigte Schwellenwarnung.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 48098.38,
+      "value": 47967.27,
       "currency": "EUR",
-      "changePct": 4.96,
+      "changePct": 4.26,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T13:19:00Z",
+      "asOf": "2026-12-31T14:50:00Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
+      "source": "https://coinmarketcap.com/nl/converter/bitcoin/eur/",
       "sourceName": "CoinMarketCap"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1544.36,
+      "value": 1549.31,
       "currency": "EUR",
-      "changePct": 4.07,
+      "changePct": 3.39,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T13:28:00Z",
+      "asOf": "2026-12-31T14:21:00Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/converter/ethereum/eur/",
+      "source": "https://coinmarketcap.com/de/converter/ethereum/eur/",
       "sourceName": "CoinMarketCap"
     },
     {
@@ -72,13 +72,13 @@
       "symbol": "NVDA",
       "name": "Nvidia (Nasdaq)",
       "kind": "stock",
-      "value": 136.67,
+      "value": 136,
       "currency": "USD",
-      "changePct": -2.46,
+      "changePct": -0.49,
       "changePeriod": "gegenüber vorherigem Handelsschluss",
-      "asOf": "2026-12-30T22:00:00+01:00",
-      "status": "closed",
-      "source": "https://stockanalysis.com/stocks/nvda/history/?t=daily",
+      "asOf": "2026-12-31T10:20:00-05:00",
+      "status": "open",
+      "source": "https://stockanalysis.com/stocks/nvda/history/?period=daily",
       "sourceName": "Stock Analysis / Nasdaq"
     },
     {
@@ -124,24 +124,24 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 50881.02,
+      "value": 50734.42,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "nicht verifiziert",
-      "asOf": "2026-12-31T13:19:00Z",
+      "asOf": "2026-12-31T14:50:00Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
+      "source": "https://coinmarketcap.com/nl/converter/bitcoin/eur/",
       "sourceName": "CoinMarketCap"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1633.69,
+      "value": 1638.7,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "nicht verifiziert",
-      "asOf": "2026-12-31T13:28:00Z",
+      "asOf": "2026-12-31T14:21:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/de/converter/ethereum/eur/",
       "sourceName": "CoinMarketCap"
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "US-Aktien starten schwächer in den letzten Handelstag",
+      "summary": "Investopedia meldet schwächere Leitindizes zum Handelsbeginn; Öl und Bitcoin stärker. Bekannte Zins- und Rohstoffrisiken, keine neue bestätigte Schwellenwarnung. Individuelle Indexkurszeiten fehlen.",
+      "publishedAt": "31.12.2026, 10:01 EST (Aktualisierung)",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12312026-12433678",
+      "sourceName": "Investopedia",
+      "level": "info"
+    },
     {
       "title": "US-Arbeitsmarkt: Erstanträge leicht gestiegen",
       "summary": "Reuters meldet 188.000 Erstanträge auf Arbeitslosenhilfe. US-Futures vor Handelsbeginn schwächer; bekannte Öl-, Kupfer- und Zinsrisiken bleiben im Fokus. Keine neue bestätigte Schwellenwarnung.",
@@ -392,14 +400,6 @@
       "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
       "sourceName": "Reuters",
       "level": "info"
-    },
-    {
-      "title": "Google meldet Diebstahl von Gemini-Modellcode",
-      "summary": "Reuters berichtet über die Offenlegung eines Hackerangriffs mit Diebstahl von Code zweier Gemini-Modelle. Alphabet laut Bericht −1,4 %; individuelle Kurszeit und finanzielle Folgen nicht belegt. IonQ im selben Bericht +10,4 %, bereits bekannter Indexaufnahme-Katalysator. Nur Beobachtung.",
-      "publishedAt": "29.12.2026 (Veröffentlichungsuhrzeit nicht belegt; Indexstand 11:45 EST)",
-      "source": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
-      "sourceName": "Reuters",
-      "level": "alert"
     }
   ]
 }
