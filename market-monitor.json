@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T10:36:37+01:00",
-  "marketNote": "Recherche 31.12.2026 10:36 MEZ. Xetra geschlossen, US-Regelhandel noch geschlossen, mehrere europäische Börsen mit verkürztem Handel, Krypto offen. BTC/EUR, USD-Referenzen und STOXX 600 aktualisiert; übrige Werte mit originaler Kurszeit und damaligem Status erhalten. Historische Werte keine Live-Ausführungskurse. Bekannte Krypto-Erholung, keine erneute Schwellenalarmierung.",
+  "checkedAt": "2026-12-31T11:36:37+01:00",
+  "marketNote": "Recherche 31.12.2026 11:36 MEZ. Xetra geschlossen, US-Regelhandel noch geschlossen, europäische Börsen teilweise verkürzt, Krypto offen. BTC und ETH in EUR aktualisiert; übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Historische Werte keine Live-Ausführungskurse. Neue Kupferzölle und Bergbauaktien im Fokus.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 48456.57,
+      "value": 47935.24,
       "currency": "EUR",
-      "changePct": 5.98,
+      "changePct": 4.57,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T08:01:00Z",
+      "asOf": "2026-12-31T09:45:00Z",
       "status": "open",
       "source": "https://coinmarketcap.com/de/converter/bitcoin/eur/",
       "sourceName": "CoinMarketCap"
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1556.37,
+      "value": 1535.35,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Vergleichsbasis nicht eindeutig",
-      "asOf": "2026-12-31T05:42:17Z",
+      "changePct": 3.49,
+      "changePeriod": "24 Stunden",
+      "asOf": "2026-12-31T09:30:00Z",
       "status": "open",
-      "source": "https://ca.finance.yahoo.com/quote/ETH-EUR/history/",
-      "sourceName": "Yahoo Finance"
+      "source": "https://coinmarketcap.com/converter/ethereum/eur/",
+      "sourceName": "CoinMarketCap"
     },
     {
       "symbol": "DAX",
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Neue US-Kupferzölle treiben Bergbauaktien",
+      "summary": "Reuters meldet 15 % Zoll auf raffiniertes Kupfer ab 1.1.2027, 30 % ab 2028. Dow Jones meldet im europäischen Frühhandel Antofagasta knapp +9 %, Glencore +6 %, Anglo American +4,5 %. Individuelle Kurszeiten fehlen; keine Live-Kursdatensätze. Primärproklamation nicht separat geprüft. Nur Beobachtung.",
+      "publishedAt": "31.12.2026, 09:06 GMT (Dow Jones)",
+      "source": "https://uk.marketscreener.com/news/copper-jumps-after-u-s-imposes-new-tariff-update-ce7959d9d88ef427",
+      "sourceName": "Dow Jones / MarketScreener",
+      "level": "alert"
+    },
     {
       "title": "Europas Aktien zum Jahresende kaum verändert",
       "summary": "Reuters meldet STOXX 600 bei 662,29 Punkten um 08:04 UTC (−0,1 %), Energieaktien stärker und Reiseaktien schwächer. Keine neue Index-Schwellenwarnung.",
@@ -391,14 +399,6 @@
       "publishedAt": "29.12.2026, 09:34 EST",
       "source": "https://new.streetinsider.com/Reuters/Wall%2BSt%2Bopens%2Blower%2Bas%2BAI%2Btrade%2Bworries%2C%2Brising%2Byields%2Bhurt%2Brisk%2Bappetite/27521094.html",
       "sourceName": "Reuters / StreetInsider",
-      "level": "info"
-    },
-    {
-      "title": "Jahresendhandel: Xetra am Mittwoch verkürzt",
-      "summary": "Am 30.12. endet Xetra laut DER AKTIONÄR um 14 Uhr MEZ; US-Regelhandel läuft normal. Heute regulärer Handel. Keine neue Kurswarnung.",
-      "publishedAt": "29.12.2026, 13:25 MEZ",
-      "source": "https://www.deraktionaer.de/artikel/indizes/boerse-an-silvester-2026-handelszeiten-im-ueberblick-morgen-verkuerzter-handel-20478488.html",
-      "sourceName": "DER AKTIONÄR",
       "level": "info"
     }
   ]
