@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T22:36:37+01:00",
-  "marketNote": "Recherche 31.12.2026 22:36 MEZ. US-Regelhandel seit 22 Uhr geschlossen, europäische Börsen geschlossen, Krypto offen. BTC EUR/USD aktualisiert; übrige Kurswerte mit Originalzeit und damaligem Status erhalten. US-Schlussbewegungen als Nachricht, keine eindeutig belegten absoluten Schlussstände gefunden. Neujahr US-Börsen geschlossen, regulärer Handel wieder 4. Januar. Keine neue bestätigte Live-Schwellenwarnung.",
+  "checkedAt": "2026-12-31T23:36:39+01:00",
+  "marketNote": "Recherche 31.12.2026 23:36 MEZ. US-Regelhandel und europäische Börsen geschlossen; Krypto offen. S&P 500, Nasdaq Composite und Nvidia mit Jahresschlussständen aktualisiert. Nvidia 134,85 USD laut Yahoo Finance und StockAnalysis; eine abweichende StockAnalysis-Abfrage zeigte 134,81 USD. Keine neueren eindeutig zeitgestempelten EUR-Kryptokurse gefunden; übrige Werte samt ursprünglicher Kurszeit und damaligem Status erhalten. Neujahr US-Börsen geschlossen, regulärer Handel wieder 4. Januar. Keine neue bestätigte Live-Schwellenwarnung.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -46,40 +46,40 @@
       "symbol": "SPX",
       "name": "S&P 500",
       "kind": "index",
-      "value": 7241.11,
+      "value": 7265.61,
       "currency": "PTS",
-      "changePct": -1.23,
+      "changePct": -0.9,
       "changePeriod": "gegenüber Vortag",
-      "asOf": "2026-12-31T14:37:00-05:00",
-      "status": "open",
-      "source": "https://squawkflow.com/market-today",
-      "sourceName": "SquawkFlow (möglicherweise verzögert)"
+      "asOf": "2026-12-31T22:00:00+01:00",
+      "status": "closed",
+      "source": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+      "sourceName": "Associated Press (Schlussstand, Prozent gerundet)"
     },
     {
       "symbol": "IXIC",
       "name": "Nasdaq Composite",
       "kind": "index",
-      "value": 24729.82,
+      "value": 24493.17,
       "currency": "PTS",
-      "changePct": -0.8,
-      "changePeriod": "gegenüber Vortag (gerundet)",
-      "asOf": "2026-12-30T22:00:00+01:00",
+      "changePct": -1,
+      "changePeriod": "gegenüber Vortag",
+      "asOf": "2026-12-31T22:00:00+01:00",
       "status": "closed",
-      "source": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
-      "sourceName": "Associated Press (Schlussstand)"
+      "source": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+      "sourceName": "Associated Press (Schlussstand, Prozent gerundet)"
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia (Nasdaq)",
       "kind": "stock",
-      "value": 134.18,
+      "value": 134.85,
       "currency": "USD",
-      "changePct": -1.82,
+      "changePct": -1.33,
       "changePeriod": "gegenüber Vortag",
-      "asOf": "2026-12-31T14:17:51-05:00",
-      "status": "open",
-      "source": "https://massive.com/quote",
-      "sourceName": "Massive (15 Minuten verzögert)"
+      "asOf": "2026-12-31T22:00:00+01:00",
+      "status": "closed",
+      "source": "https://finance.yahoo.com/quote/NVDA/history/",
+      "sourceName": "Yahoo Finance / Nasdaq (Schlussstand; durch StockAnalysis bestätigt)"
     },
     {
       "symbol": "MRNA",
