@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T21:36:37+01:00",
-  "marketNote": "Recherche 01.01.2027 21:36 MEZ. Aktienbörsen in Europa und USA am Neujahrstag geschlossen; Krypto offen. BTC/USD neuer sekundärer CoinGecko-Zeitstempel. Keine neueren eindeutig zeitgestempelten EUR- oder ETH-Kurse gefunden; übrige Werte mit Originalzeit und historischem Status erhalten. Historische Open-Angaben sind kein heutiger Aktienhandelsstatus. Keine neue bestätigte Alarmschwelle; Chip-Exportmeldung bereits erfasst.",
+  "checkedAt": "2027-01-01T22:36:39+01:00",
+  "marketNote": "Recherche 01.01.2027 22:36 MEZ. Aktienbörsen Europa und USA am Neujahrstag geschlossen, Krypto offen. Neuere USD-Kurse über Godric/Kraken Spot (sekundär); keine neueren eindeutig zeitgestempelten EUR-Kurse gefunden. Historische Kurse und Status erhalten; historische Open-Angaben sind kein heutiger Aktienhandelsstatus. Keine neue bestätigte Schwellenwarnung in den geprüften Daten.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,27 +124,27 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49014,
+      "value": 49014.7,
       "currency": "USD",
-      "changePct": -44.8,
-      "changePeriod": "1 Jahr",
-      "asOf": "2027-01-01T18:59:00Z",
+      "changePct": -0.53,
+      "changePeriod": "24 Stunden",
+      "asOf": "2027-01-01T19:54:46Z",
       "status": "open",
-      "source": "https://steamdb.com/en/crypto/bitcoin",
-      "sourceName": "SteamDB / CoinGecko (sekundär)"
+      "source": "https://godric.io/market-brief-2027-01-01-p5",
+      "sourceName": "Godric / Kraken Spot (sekundär)"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1614,
+      "value": 1608.62,
       "currency": "USD",
-      "changePct": -46.3,
-      "changePeriod": "1 Jahr",
-      "asOf": "2027-01-01T14:29:00Z",
+      "changePct": 1.293,
+      "changePeriod": "24 Stunden",
+      "asOf": "2027-01-01T19:54:46Z",
       "status": "open",
-      "source": "https://steamdb.com/en/crypto/ethereum",
-      "sourceName": "SteamDB / CoinGecko (sekundär)"
+      "source": "https://godric.io/market-brief-2027-01-01-p5",
+      "sourceName": "Godric / Kraken Spot (sekundär)"
     },
     {
       "symbol": "ZEC",
