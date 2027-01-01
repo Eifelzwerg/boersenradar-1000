@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T04:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 04:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen, Krypto offen. ETH/USD neuer Yahoo-Zeitstempel; Prozentbezugszeitraum nicht eindeutig. Übrige Kurse mit Originalzeit und Status erhalten (Status bezieht sich auf damaligen Kurszeitpunkt). Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. Prognosemärkte nicht als Spotkurse übernommen.",
+  "checkedAt": "2027-01-01T05:36:38+01:00",
+  "marketNote": "Recherche 01.01.2027 05:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen; Krypto offen. BTC/USD und ETH/USD neuer CoinGecko-Snapshot 03:00 UTC über Top100CEX, aggregierte Daten. EUR-Kurse und übrige Werte mit Originalzeit und Status erhalten. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. Prognosemärkte nicht als Spotkurse übernommen.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,27 +124,27 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49207.3,
+      "value": 49269,
       "currency": "USD",
-      "changePct": -3.356,
+      "changePct": -3.3,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T00:45:17Z",
+      "asOf": "2027-01-01T03:00:00Z",
       "status": "open",
-      "source": "https://godric.io/market-brief-2027-01-01",
-      "sourceName": "Godric / Kraken Spot"
+      "source": "https://www.top100cex.com/crypto-market-today",
+      "sourceName": "Top100CEX / CoinGecko"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1587.69,
+      "value": 1591.8,
       "currency": "USD",
-      "changePct": null,
-      "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
-      "asOf": "2027-01-01T02:04:00Z",
+      "changePct": -3.3,
+      "changePeriod": "24 Stunden",
+      "asOf": "2027-01-01T03:00:00Z",
       "status": "open",
-      "source": "https://finance.yahoo.com/quote/ETH-USD/history/?guccounter=1",
-      "sourceName": "Yahoo Finance"
+      "source": "https://www.top100cex.com/crypto-market-today",
+      "sourceName": "Top100CEX / CoinGecko"
     },
     {
       "symbol": "ZEC",
