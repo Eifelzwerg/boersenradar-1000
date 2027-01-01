@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T06:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 06:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen; Krypto offen. BTC/USD und ETH/USD aktualisiert anhand CoinGecko-Snapshot über BTC Manang um 04:18:45 UTC. EUR-Kurse und übrige Werte mit ursprünglicher Kurszeit und historischem Status erhalten; historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. Prognosemärkte nicht als Spotkurse übernommen.",
+  "checkedAt": "2027-01-01T07:36:38+01:00",
+  "marketNote": "Recherche 01.01.2027 07:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen; Krypto offen. BTC/USD und ETH/EUR sowie ETH/USD mit neueren zeitgestempelten Sekundärquellen aktualisiert. BTC/EUR und übrige Kurse mit Originalzeit und historischem Status erhalten; historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. BTC/USD ohne eindeutig belegte 24h-Veränderung zum Kurszeitpunkt.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -20,14 +20,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1517,
+      "value": 1509,
       "currency": "EUR",
-      "changePct": 0.21,
+      "changePct": -3.23,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T00:07:00Z",
+      "asOf": "2027-01-01T07:00:00+01:00",
       "status": "open",
-      "source": "https://11lvl.org/news/crypto/crypto-snapshot-2027-01-01/",
-      "sourceName": "Eleven Level FX / CoinGecko"
+      "source": "https://investx.fr/donnees/ethereum/",
+      "sourceName": "InvestX / CoinGecko"
     },
     {
       "symbol": "DAX",
@@ -124,27 +124,27 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49203,
+      "value": 49105,
       "currency": "USD",
-      "changePct": -4.01,
-      "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T04:18:45Z",
+      "changePct": null,
+      "changePeriod": "nicht verifiziert",
+      "asOf": "2027-01-01T05:44:00Z",
       "status": "open",
-      "source": "https://bitcoinmanang.com/news/market-snapshot-2027010104",
-      "sourceName": "BTC Manang / CoinGecko (aggregierter Snapshot)"
+      "source": "https://steamdb.com/en/crypto/bitcoin",
+      "sourceName": "SteamDB / CoinGecko"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1591.09,
+      "value": 1592,
       "currency": "USD",
-      "changePct": -3.43,
+      "changePct": -3.23,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T04:18:45Z",
+      "asOf": "2027-01-01T07:00:00+01:00",
       "status": "open",
-      "source": "https://bitcoinmanang.com/news/market-snapshot-2027010104",
-      "sourceName": "BTC Manang / CoinGecko (aggregierter Snapshot)"
+      "source": "https://investx.fr/donnees/ethereum/",
+      "sourceName": "InvestX / CoinGecko"
     },
     {
       "symbol": "ZEC",
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin bleibt unter 50.000 USD",
+      "summary": "Crypto.news berichtet über fortgesetzten Verkaufsdruck angesichts bereits bekannter Iran-, Öl- und Zinsrisiken; BTC laut Artikel −3,98 % über 24 Stunden, individuelle Kurszeit fehlt. Keine neue bestätigte Schwellenwarnung.",
+      "publishedAt": "01.01.2027, 05:51 UTC",
+      "source": "https://crypto.news/why-bitcoin-price-down-today-january-1/",
+      "sourceName": "Crypto.news",
+      "level": "info"
+    },
     {
       "title": "US-Jahresschluss: Leitindizes schwächer",
       "summary": "WSJ meldet zum abgeschlossenen Handel Dow −0,89 %, S&P 500 −0,90 %, Nasdaq −0,96 %. Freeport-McMoRan +13 % nach bereits bekannten Kupferzöllen. Öl- und Zinsrisiken belasten; keine neue Live-Schwellenwarnung.",
@@ -392,14 +400,6 @@
       "source": "https://hk.marketscreener.com/news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-ce7959d8dd8df126",
       "sourceName": "Reuters / MarketScreener",
       "level": "alert"
-    },
-    {
-      "title": "US-Schluss: Moderna und Okta gegen den Markttrend",
-      "summary": "AP meldet Moderna +6,9 % und Okta +5 % im abgeschlossenen US-Handel. Keine individuellen Kurszeiten oder neuen Auslöser eindeutig belegt; keine neue Live-Warnung.",
-      "publishedAt": "29.12.2026 (US-Handelsschluss; Veröffentlichungsuhrzeit nicht belegt)",
-      "source": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
-      "sourceName": "Associated Press",
-      "level": "info"
     }
   ]
 }
