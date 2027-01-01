@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T01:36:37+01:00",
-  "marketNote": "Recherche 01.01.2027 01:36 MEZ. Europäische und US-Aktienbörsen am Neujahrstag geschlossen; Krypto offen. BTC/USD neuer Yahoo-Finance-Snapshot um 00:06:26 UTC; Prozentbezugszeitraum nicht eindeutig, daher nicht übernommen. Keine neueren eindeutig zeitgestempelten EUR-Kurse oder ETH-USD-Kurse verifiziert. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Keine neue bestätigte Schwellenwarnung; Prognosen und nicht ausreichend belegte Meldungen nicht übernommen.",
+  "checkedAt": "2027-01-01T02:36:38+01:00",
+  "marketNote": "Recherche 01.01.2027 02:36 MEZ. Europäische und US-Aktienbörsen am Neujahrstag geschlossen; Krypto offen. EUR-Snapshots gerundet aus CoinGecko über Eleven Level FX, USD-Snapshots Yahoo Finance ohne eindeutig belegten Prozentbezugszeitraum. Ältere Aktienkurse mit ursprünglichem Status und Kurszeit erhalten. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. Prognosemärkte nicht als Spotkurse übernommen.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46687.81,
+      "value": 46786,
       "currency": "EUR",
-      "changePct": 2.35,
+      "changePct": -1.19,
       "changePeriod": "24 Stunden",
-      "asOf": "2026-12-31T20:21:00Z",
+      "asOf": "2027-01-01T00:07:00Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/converter/bitcoin/eur/",
-      "sourceName": "CoinMarketCap"
+      "source": "https://11lvl.org/news/crypto/crypto-snapshot-2027-01-01/",
+      "sourceName": "Eleven Level FX / CoinGecko"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1513.53,
+      "value": 1517,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
-      "asOf": "2026-12-31T16:21:07Z",
+      "changePct": 0.21,
+      "changePeriod": "24 Stunden",
+      "asOf": "2027-01-01T00:07:00Z",
       "status": "open",
-      "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
-      "sourceName": "Yahoo Finance"
+      "source": "https://11lvl.org/news/crypto/crypto-snapshot-2027-01-01/",
+      "sourceName": "Eleven Level FX / CoinGecko"
     },
     {
       "symbol": "DAX",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49341.42,
+      "value": 49391.08,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
-      "asOf": "2027-01-01T00:06:26Z",
+      "asOf": "2027-01-01T00:32:44Z",
       "status": "open",
       "source": "https://finance.yahoo.com/quote/BTC-USD/history/",
       "sourceName": "Yahoo Finance"
@@ -137,13 +137,13 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1595.14,
+      "value": 1599.63,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
-      "asOf": "2026-12-31T16:23:21Z",
+      "asOf": "2027-01-01T00:21:53Z",
       "status": "open",
-      "source": "https://finance.yahoo.com/quote/ETH-USD/history/",
+      "source": "https://ca.finance.yahoo.com/quote/ETH-USD/history/",
       "sourceName": "Yahoo Finance"
     },
     {
