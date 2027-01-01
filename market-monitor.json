@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T17:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 17:36 MEZ. Europa und USA am Neujahrstag geschlossen; Krypto offen. BTC/USD und ETH/EUR mit neueren belegten Kurszeiten aktualisiert. BTC-Prozentwert bezieht sich auf ein Jahr; ETH-Bezugszeitraum nicht eindeutig. Keine neue bestätigte Schwellenwarnung. Übrige Kurse und historische Status unverändert; historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue außergewöhnliche Meldung bestätigt; Nvidia-Wettbewerbsrisiken bereits am 29.12. von Reuters berichtet.",
+  "checkedAt": "2027-01-01T18:36:38+01:00",
+  "marketNote": "Recherche 01.01.2027 18:36 MEZ. Reguläre europäische und US-Aktienbörsen am Neujahrstag geschlossen, Krypto offen. BTC/EUR und BTC/USD mit neueren belegten Kurszeiten aktualisiert; USD-Veränderung bezieht sich auf ein Jahr, EUR-Bezugszeitraum unklar. ETH und übrige Kurse mangels neuer eindeutig zeitgestempelter Werte unverändert. Historische Open-Angaben sind kein heutiger Aktienhandelsstatus. Keine neue bestätigte Schwellenwarnung oder außergewöhnliche Unternehmensmeldung; bekannte Risiken bleiben bestehen.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46824.31,
+      "value": 46588.53,
       "currency": "EUR",
       "changePct": null,
-      "changePeriod": "Kein eindeutig belegter vergleichbarer Zeitraum",
-      "asOf": "2027-01-01T12:51:40Z",
+      "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
+      "asOf": "2027-01-01T15:58:41Z",
       "status": "open",
-      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/?trk=article-ssr-frontend-pulse_little-text-block",
+      "source": "https://de.finance.yahoo.com/quote/BTC-EUR/history/",
       "sourceName": "Yahoo Finance"
     },
     {
@@ -124,13 +124,13 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 48944,
+      "value": 49053,
       "currency": "USD",
-      "changePct": -44.9,
+      "changePct": -44.7,
       "changePeriod": "1 Jahr",
-      "asOf": "2027-01-01T15:29:00Z",
+      "asOf": "2027-01-01T15:59:00Z",
       "status": "open",
-      "source": "https://steamdb.com/crypto/bitcoin",
+      "source": "https://steamdb.com/en/crypto/bitcoin",
       "sourceName": "SteamDB / CoinGecko (sekundär)"
     },
     {
