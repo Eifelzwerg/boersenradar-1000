@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T07:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 07:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen; Krypto offen. BTC/USD und ETH/EUR sowie ETH/USD mit neueren zeitgestempelten Sekundärquellen aktualisiert. BTC/EUR und übrige Kurse mit Originalzeit und historischem Status erhalten; historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. BTC/USD ohne eindeutig belegte 24h-Veränderung zum Kurszeitpunkt.",
+  "checkedAt": "2027-01-01T08:36:38+01:00",
+  "marketNote": "Recherche 01.01.2027 08:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen, Krypto offen. BTC/USD und ETH/USD mit zeitgestempelten Sekundärquellen aktualisiert; EUR und übrige Kurse mit Originalzeit und historischem Status erhalten. Historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49105,
+      "value": 49251,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "nicht verifiziert",
-      "asOf": "2027-01-01T05:44:00Z",
+      "asOf": "2027-01-01T06:29:00Z",
       "status": "open",
       "source": "https://steamdb.com/en/crypto/bitcoin",
       "sourceName": "SteamDB / CoinGecko"
@@ -137,14 +137,14 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1592,
+      "value": 1592.5,
       "currency": "USD",
-      "changePct": -3.23,
+      "changePct": -3.6,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T07:00:00+01:00",
+      "asOf": "2027-01-01T06:00:00Z",
       "status": "open",
-      "source": "https://investx.fr/donnees/ethereum/",
-      "sourceName": "InvestX / CoinGecko"
+      "source": "https://www.top100cex.com/crypto-market-today",
+      "sourceName": "Top100CEX / CoinGecko"
     },
     {
       "symbol": "ZEC",
