@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T23:36:37+01:00",
-  "marketNote": "Recherche 01.01.2027 23:36 MEZ. Aktienbörsen Europa und USA am Neujahrstag geschlossen, Krypto offen. Neuere USD-Snapshotdaten über Top100CEX/CoinGecko (Sekundärquelle); keine neueren eindeutig zeitgestempelten EUR-Kurse gefunden. Historische Kurse und Status erhalten; historische Open-Angaben sind kein heutiger Aktienhandelsstatus. Keine neue bestätigte Schwellenwarnung bei den Schwerpunktwerten; keine neue wesentliche Meldung in der kompakten Kryptorecherche.",
+  "checkedAt": "2027-01-02T00:36:38+01:00",
+  "marketNote": "Recherche 02.01.2027 00:36 MEZ. Wochenende: reguläre Aktienbörsen geschlossen, Krypto offen. Neuer CoinGecko-Snapshot über Exchanges.com (Sekundärquelle), Kurszeit 01.01. 22:09 UTC; keine neueren eindeutig belegten EUR-Kurse. Historische Aktienkurse und ursprünglicher Status bleiben erhalten; historische Open-Angaben sind kein heutiger Handelsstatus. BTC und ETH unter Alarmschwelle; TAO erneut schwach nach bereits bekanntem Sicherheitsvorfall, kein neuer fundamentaler Auslöser belegt.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,27 +124,27 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 48789,
+      "value": 47750,
       "currency": "USD",
-      "changePct": -0.8,
+      "changePct": -3.59,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T21:29:00Z",
+      "asOf": "2027-01-01T22:09:00Z",
       "status": "open",
-      "source": "https://www.top100cex.com/crypto-market-today",
-      "sourceName": "Top100CEX / CoinGecko (sekundär, Snapshot)"
+      "source": "https://exchanges.com/markets/2027-01-01",
+      "sourceName": "Exchanges.com / CoinGecko (Sekundärquelle, Snapshot)"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1602.7,
+      "value": 1569.03,
       "currency": "USD",
-      "changePct": 1.1,
+      "changePct": -2.08,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T21:29:00Z",
+      "asOf": "2027-01-01T22:09:00Z",
       "status": "open",
-      "source": "https://www.top100cex.com/crypto-market-today",
-      "sourceName": "Top100CEX / CoinGecko (sekundär, Snapshot)"
+      "source": "https://exchanges.com/markets/2027-01-01",
+      "sourceName": "Exchanges.com / CoinGecko (Sekundärquelle, Snapshot)"
     },
     {
       "symbol": "ZEC",
