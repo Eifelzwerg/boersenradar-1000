@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T09:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 09:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen, Krypto offen. BTC/USD aktualisiert (CoinGecko über SteamDB); übrige Kurse mit Originalzeit und historischem Status erhalten. Historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. Neuere Angaben ohne eindeutige Kurszeit oder mit USDT statt USD nicht übernommen.",
+  "checkedAt": "2027-01-01T10:36:38+01:00",
+  "marketNote": "Recherche 01.01.2027 10:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen, Krypto offen. BTC/EUR, BTC/USD und ETH/USD aktualisiert; übrige Kurse mit Originalzeit und historischem Status erhalten. Historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. BTC/EUR Prozentangabe ohne eindeutigen Bezugszeitraum nicht übernommen. ETH/EUR kein neuer eindeutig zeitgestempelter Wert. Reuters bestätigt bereits bekannten schwachen US-Jahresschluss.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46786,
+      "value": 46877.03,
       "currency": "EUR",
-      "changePct": -1.19,
-      "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T00:07:00Z",
+      "changePct": null,
+      "changePeriod": "Quellenanzeige; Bezugszeitraum nicht eindeutig",
+      "asOf": "2027-01-01T07:42:24Z",
       "status": "open",
-      "source": "https://11lvl.org/news/crypto/crypto-snapshot-2027-01-01/",
-      "sourceName": "Eleven Level FX / CoinGecko"
+      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETH",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49348,
+      "value": 49380,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "nicht verifiziert",
-      "asOf": "2027-01-01T06:59:00Z",
+      "asOf": "2027-01-01T08:29:00Z",
       "status": "open",
       "source": "https://steamdb.com/en/crypto/bitcoin",
       "sourceName": "SteamDB / CoinGecko"
@@ -137,11 +137,11 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1592.5,
+      "value": 1599.3,
       "currency": "USD",
-      "changePct": -3.6,
+      "changePct": -2.7,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T06:00:00Z",
+      "asOf": "2027-01-01T08:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
