@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-31T23:36:39+01:00",
-  "marketNote": "Recherche 31.12.2026 23:36 MEZ. US-Regelhandel und europäische Börsen geschlossen; Krypto offen. S&P 500, Nasdaq Composite und Nvidia mit Jahresschlussständen aktualisiert. Nvidia 134,85 USD laut Yahoo Finance und StockAnalysis; eine abweichende StockAnalysis-Abfrage zeigte 134,81 USD. Keine neueren eindeutig zeitgestempelten EUR-Kryptokurse gefunden; übrige Werte samt ursprünglicher Kurszeit und damaligem Status erhalten. Neujahr US-Börsen geschlossen, regulärer Handel wieder 4. Januar. Keine neue bestätigte Live-Schwellenwarnung.",
+  "checkedAt": "2027-01-01T01:36:37+01:00",
+  "marketNote": "Recherche 01.01.2027 01:36 MEZ. Europäische und US-Aktienbörsen am Neujahrstag geschlossen; Krypto offen. BTC/USD neuer Yahoo-Finance-Snapshot um 00:06:26 UTC; Prozentbezugszeitraum nicht eindeutig, daher nicht übernommen. Keine neueren eindeutig zeitgestempelten EUR-Kurse oder ETH-USD-Kurse verifiziert. Übrige Werte mit ursprünglicher Kurszeit und damaligem Status erhalten. Keine neue bestätigte Schwellenwarnung; Prognosen und nicht ausreichend belegte Meldungen nicht übernommen.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,14 +124,14 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49216.45,
+      "value": 49341.42,
       "currency": "USD",
       "changePct": null,
-      "changePeriod": "nicht separat belegt",
-      "asOf": "2026-12-31T20:21:00Z",
+      "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
+      "asOf": "2027-01-01T00:06:26Z",
       "status": "open",
-      "source": "https://coinmarketcap.com/converter/bitcoin/eur/",
-      "sourceName": "CoinMarketCap"
+      "source": "https://finance.yahoo.com/quote/BTC-USD/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETHUSD",
