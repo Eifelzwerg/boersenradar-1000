@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T14:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 14:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen; Krypto offen. BTC und ETH EUR aktualisiert (Yahoo Finance), BTC USD sekundär über CoinGecko. Prozentbezugszeitraum nicht eindeutig bzw. Jahresvergleich nicht als 24h übernommen. Übrige Werte mit Originalzeit und historischem Status erhalten; historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue bestätigte Schwellenwarnung. Hongkonger Steuerberichtspflichten laut Fachmedien, Primärquelle nicht separat geprüft.",
+  "checkedAt": "2027-01-01T15:36:38+01:00",
+  "marketNote": "Recherche 01.01.2027 15:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen; Krypto offen. BTC/USD und ETH/USD aus sekundären CoinGecko-Quellen aktualisiert; unterschiedliche Bezugszeiträume. BTC 24h laut Top100CEX um 13:00 UTC −3,2 %, keine neue Schwellenwarnung. EUR-Kurse und übrige Werte mit Originalzeit und historischem Status erhalten; historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue belastbare außergewöhnliche Meldung in der kompakten Recherche.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49485,
+      "value": 49476,
       "currency": "USD",
-      "changePct": null,
-      "changePeriod": "Kein eindeutig belegter vergleichbarer Zeitraum",
-      "asOf": "2027-01-01T11:39:00Z",
+      "changePct": -44.3,
+      "changePeriod": "1 Jahr",
+      "asOf": "2027-01-01T13:14:00Z",
       "status": "open",
       "source": "https://steamdb.com/en/crypto/bitcoin",
       "sourceName": "SteamDB / CoinGecko (sekundär)"
@@ -137,11 +137,11 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1616.7,
+      "value": 1613.4,
       "currency": "USD",
-      "changePct": -0.9,
+      "changePct": -1.5,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T11:00:00Z",
+      "asOf": "2027-01-01T13:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko (sekundär)"
