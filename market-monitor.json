@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T05:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 05:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen; Krypto offen. BTC/USD und ETH/USD neuer CoinGecko-Snapshot 03:00 UTC über Top100CEX, aggregierte Daten. EUR-Kurse und übrige Werte mit Originalzeit und Status erhalten. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. Prognosemärkte nicht als Spotkurse übernommen.",
+  "checkedAt": "2027-01-01T06:36:38+01:00",
+  "marketNote": "Recherche 01.01.2027 06:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen; Krypto offen. BTC/USD und ETH/USD aktualisiert anhand CoinGecko-Snapshot über BTC Manang um 04:18:45 UTC. EUR-Kurse und übrige Werte mit ursprünglicher Kurszeit und historischem Status erhalten; historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. Prognosemärkte nicht als Spotkurse übernommen.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,27 +124,27 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49269,
+      "value": 49203,
       "currency": "USD",
-      "changePct": -3.3,
+      "changePct": -4.01,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T03:00:00Z",
+      "asOf": "2027-01-01T04:18:45Z",
       "status": "open",
-      "source": "https://www.top100cex.com/crypto-market-today",
-      "sourceName": "Top100CEX / CoinGecko"
+      "source": "https://bitcoinmanang.com/news/market-snapshot-2027010104",
+      "sourceName": "BTC Manang / CoinGecko (aggregierter Snapshot)"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1591.8,
+      "value": 1591.09,
       "currency": "USD",
-      "changePct": -3.3,
+      "changePct": -3.43,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T03:00:00Z",
+      "asOf": "2027-01-01T04:18:45Z",
       "status": "open",
-      "source": "https://www.top100cex.com/crypto-market-today",
-      "sourceName": "Top100CEX / CoinGecko"
+      "source": "https://bitcoinmanang.com/news/market-snapshot-2027010104",
+      "sourceName": "BTC Manang / CoinGecko (aggregierter Snapshot)"
     },
     {
       "symbol": "ZEC",
