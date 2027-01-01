@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T18:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 18:36 MEZ. Reguläre europäische und US-Aktienbörsen am Neujahrstag geschlossen, Krypto offen. BTC/EUR und BTC/USD mit neueren belegten Kurszeiten aktualisiert; USD-Veränderung bezieht sich auf ein Jahr, EUR-Bezugszeitraum unklar. ETH und übrige Kurse mangels neuer eindeutig zeitgestempelter Werte unverändert. Historische Open-Angaben sind kein heutiger Aktienhandelsstatus. Keine neue bestätigte Schwellenwarnung oder außergewöhnliche Unternehmensmeldung; bekannte Risiken bleiben bestehen.",
+  "checkedAt": "2027-01-01T19:36:37+01:00",
+  "marketNote": "Recherche 01.01.2027 19:36 MEZ. Reguläre europäische und US-Aktienbörsen am Neujahrstag geschlossen, Krypto offen. BTC/EUR, ETH/EUR und BTC/USD aktualisiert; EUR-Prozentbezugszeitraum nicht eindeutig belegt, USD-Veränderung auf ein Jahr bezogen. Übrige Kurse und historische Statusangaben unverändert; historische Open-Angaben sind kein heutiger Aktienhandelsstatus. Neue Reuters-Meldung zu US-Chiprestriktionen, Inkrafttreten noch nicht separat bestätigt.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46588.53,
+      "value": 46763.01,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
-      "asOf": "2027-01-01T15:58:41Z",
+      "asOf": "2027-01-01T17:29:21Z",
       "status": "open",
-      "source": "https://de.finance.yahoo.com/quote/BTC-EUR/history/",
+      "source": "https://uk.finance.yahoo.com/quote/BTC-EUR/history/?p=BTC-EUR",
       "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1538.37,
+      "value": 1538.74,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
-      "asOf": "2027-01-01T14:10:26Z",
+      "asOf": "2027-01-01T16:12:43Z",
       "status": "open",
-      "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
+      "source": "https://de.finance.yahoo.com/quote/ETH-EUR/history/",
       "sourceName": "Yahoo Finance"
     },
     {
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49053,
+      "value": 49249,
       "currency": "USD",
-      "changePct": -44.7,
+      "changePct": -44.5,
       "changePeriod": "1 Jahr",
-      "asOf": "2027-01-01T15:59:00Z",
+      "asOf": "2027-01-01T17:14:00Z",
       "status": "open",
       "source": "https://steamdb.com/en/crypto/bitcoin",
       "sourceName": "SteamDB / CoinGecko (sekundär)"
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "USA: verschärfte Chip-Exportkontrollen für China vor Inkrafttreten",
+      "summary": "Reuters berichtet, dass die im Dezember verabschiedete Regelung am Freitag ohne Unterschrift des Präsidenten Gesetz werden soll. Vorgesehen sind Chip-Nachverfolgung und strengere Ausfuhrkontrollen für Fertigungsanlagen. Risiken für Nvidia, AMD, Broadcom und ASML; China droht mit Gegenmaßnahmen. Inkrafttreten und Gesetzestext nicht separat verifiziert; keine aktuelle Aktienkursreaktion wegen Feiertag. Nur Beobachtung.",
+      "publishedAt": "01.01.2027 (Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+      "sourceName": "Reuters",
+      "level": "alert"
+    },
     {
       "title": "Hongkong: neue Krypto-Steuermeldepflichten",
       "summary": "Fachmedien berichten über ab 1. Januar geltende Pflichten zur Erfassung der steuerlichen Ansässigkeit und Meldung bestimmter Kryptotransaktionen. Bereits am 31. Dezember berichtet; kein neuer regulatorischer Schock oder belegter Kurseffekt. Primärquelle nicht separat geprüft.",
@@ -391,14 +399,6 @@
       "publishedAt": "30.12.2026, 06:05:07 MEZ",
       "source": "https://live.deutsche-boerse.com/nachrichten/TAGESVORSCHAU-Termine-am-30-Dezember-2026-0de47d15-c25f-4581-88ad-2d74fae17c6f",
       "sourceName": "Deutsche Börse / dpa-AFX",
-      "level": "info"
-    },
-    {
-      "title": "Asiens Aktien schwächer vor Fed-Protokoll",
-      "summary": "Reuters meldet im frühen Asienhandel MSCI Asien-Pazifik ex Japan −0,55 %, Nikkei −0,23 % und Kospi −1,3 %. Bekannte Cyber- und Chiprisiken belasten; individuelle Kurszeiten fehlen. Keine neue Schwellenwarnung.",
-      "publishedAt": "30.12.2026 (Veröffentlichungsuhrzeit nicht eindeutig belegt)",
-      "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
-      "sourceName": "Reuters",
       "level": "info"
     }
   ]
