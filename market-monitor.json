@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T20:36:39+01:00",
-  "marketNote": "Recherche 01.01.2027 20:36 MEZ. Europäische und US-Aktienbörsen am Neujahrstag geschlossen; Krypto offen. BTC/USD mit neuerem sekundärem CoinGecko-Zeitstempel aktualisiert. Keine neueren eindeutig zeitgestempelten EUR- oder ETH-Kurse gefunden; übrige Werte samt Originalzeit und historischem Status erhalten. Historische Open-Angaben sind kein heutiger Aktienhandelsstatus. Keine neue bestätigte Alarmschwelle.",
+  "checkedAt": "2027-01-01T21:36:37+01:00",
+  "marketNote": "Recherche 01.01.2027 21:36 MEZ. Aktienbörsen in Europa und USA am Neujahrstag geschlossen; Krypto offen. BTC/USD neuer sekundärer CoinGecko-Zeitstempel. Keine neueren eindeutig zeitgestempelten EUR- oder ETH-Kurse gefunden; übrige Werte mit Originalzeit und historischem Status erhalten. Historische Open-Angaben sind kein heutiger Aktienhandelsstatus. Keine neue bestätigte Alarmschwelle; Chip-Exportmeldung bereits erfasst.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49228,
+      "value": 49014,
       "currency": "USD",
-      "changePct": -44.5,
+      "changePct": -44.8,
       "changePeriod": "1 Jahr",
-      "asOf": "2027-01-01T17:44:00Z",
+      "asOf": "2027-01-01T18:59:00Z",
       "status": "open",
       "source": "https://steamdb.com/en/crypto/bitcoin",
       "sourceName": "SteamDB / CoinGecko (sekundär)"
