@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T12:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 12:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen, Krypto offen. BTC/USD und ETH/USD anhand CoinGecko-Snapshot über Top100CEX aktualisiert; übrige Werte mit Originalzeit und historischem Status erhalten. Historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. Keine neueren eindeutig zeitgestempelten EUR-Kurse gefunden.",
+  "checkedAt": "2027-01-01T13:36:37+01:00",
+  "marketNote": "Recherche 01.01.2027 13:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen; Krypto offen. EUR-Kurse Yahoo Finance, USD-Kurse CoinGecko über Top100CEX. EUR-Prozentbezugszeitraum nicht eindeutig; übrige Werte mit Originalzeit und historischem Status erhalten. Historische Open-Angaben sind kein heutiger Handelsstatus. Neuer Sicherheitsvorfall bei Relay; Auswirkungen unklar. Keine neue bestätigte Kursschwellenwarnung bei Schwerpunktwerten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46877.03,
+      "value": 47010.95,
       "currency": "EUR",
       "changePct": null,
       "changePeriod": "Quellenanzeige; Bezugszeitraum nicht eindeutig",
-      "asOf": "2027-01-01T07:42:24Z",
+      "asOf": "2027-01-01T11:33:58Z",
       "status": "open",
-      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/",
+      "source": "https://finance.yahoo.com/quote/BTC-EUR/history/?trk=article-ssr-frontend-pulse_little-text-block",
       "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1509,
+      "value": 1533.53,
       "currency": "EUR",
-      "changePct": -3.23,
-      "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T07:00:00+01:00",
+      "changePct": null,
+      "changePeriod": "Quellenanzeige; Bezugszeitraum nicht eindeutig",
+      "asOf": "2027-01-01T10:23:05Z",
       "status": "open",
-      "source": "https://investx.fr/donnees/ethereum/",
-      "sourceName": "InvestX / CoinGecko"
+      "source": "https://uk.finance.yahoo.com/quote/ETH-EUR/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "DAX",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49439,
+      "value": 49502,
       "currency": "USD",
-      "changePct": -2.7,
+      "changePct": -2.6,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T10:00:00Z",
+      "asOf": "2027-01-01T11:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko (sekundär)"
@@ -137,11 +137,11 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1610,
+      "value": 1616.7,
       "currency": "USD",
-      "changePct": -1.4,
+      "changePct": -0.9,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T10:00:00Z",
+      "asOf": "2027-01-01T11:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko (sekundär)"
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Binance Wallet pausiert Relay-Dienst nach Sicherheitsvorfall",
+      "summary": "Reuters berichtet, dass Binance Wallet die Nutzung des Drittanbieters Relay Protocol nach einem Sicherheitsvorfall ausgesetzt hat. Relay stoppte den Betrieb auf allen unterstützten Blockchains. Umfang, Schäden und Dauer unklar; Primärmeldung nicht separat geprüft. Nur Beobachtung.",
+      "publishedAt": "01.01.2027 (Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/",
+      "sourceName": "Reuters",
+      "level": "alert"
+    },
     {
       "title": "Bitcoin bleibt unter 50.000 USD",
       "summary": "Crypto.news berichtet über fortgesetzten Verkaufsdruck angesichts bereits bekannter Iran-, Öl- und Zinsrisiken; BTC laut Artikel −3,98 % über 24 Stunden, individuelle Kurszeit fehlt. Keine neue bestätigte Schwellenwarnung.",
@@ -392,14 +400,6 @@
       "source": "https://chartthread.com/support-and-resistance/2026-12-30/",
       "sourceName": "Chartthread / Binance",
       "level": "info"
-    },
-    {
-      "title": "US-Gericht stoppt vorläufig Zulassung von Einzelaktien-Perpetuals",
-      "summary": "Reuters und Bloomberg berichten über eine gerichtliche Aussetzung der CFTC-Zulassung für Kalshi, Coinbase und Bitnomial. Sieben Tage zur Umsetzung; CFTC kündigt Berufung an. Yahoo Finance meldete am Dienstag rund 3 % Minus bei Coinbase ohne individuelle Kurszeit. Keine neue Live-Kurswarnung; regulatorisches Ereignis neu im Monitor, finanzielle Folgen offen.",
-      "publishedAt": "29.12.2026, 20:09 UTC (Reuters über MarketScreener, 04:09 HKT am 30.12.)",
-      "source": "https://hk.marketscreener.com/news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-ce7959d8dd8df126",
-      "sourceName": "Reuters / MarketScreener",
-      "level": "alert"
     }
   ]
 }
