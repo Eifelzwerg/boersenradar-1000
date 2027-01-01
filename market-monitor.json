@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T15:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 15:36 MEZ. Aktienbörsen Europa/USA am Neujahrstag geschlossen; Krypto offen. BTC/USD und ETH/USD aus sekundären CoinGecko-Quellen aktualisiert; unterschiedliche Bezugszeiträume. BTC 24h laut Top100CEX um 13:00 UTC −3,2 %, keine neue Schwellenwarnung. EUR-Kurse und übrige Werte mit Originalzeit und historischem Status erhalten; historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue belastbare außergewöhnliche Meldung in der kompakten Recherche.",
+  "checkedAt": "2027-01-01T16:36:39+01:00",
+  "marketNote": "Recherche 01.01.2027 16:36 MEZ. Europa und USA am Neujahrstag geschlossen, Krypto offen. BTC/USD und ETH/USD aus sekundären CoinGecko-Quellen aktualisiert; Prozentwerte beziehen sich auf ein Jahr, keine neue 24h-Schwellenwarnung belegt. EUR- und Aktienkurse mit ursprünglichen Zeiten und Status erhalten; historische Open-Angaben sind kein heutiger Handelsstatus. Keine neue außergewöhnliche Meldung für Schwerpunktwerte bestätigt.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49476,
+      "value": 49495,
       "currency": "USD",
-      "changePct": -44.3,
+      "changePct": -44.2,
       "changePeriod": "1 Jahr",
-      "asOf": "2027-01-01T13:14:00Z",
+      "asOf": "2027-01-01T13:59:00Z",
       "status": "open",
       "source": "https://steamdb.com/en/crypto/bitcoin",
       "sourceName": "SteamDB / CoinGecko (sekundär)"
@@ -137,14 +137,14 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1613.4,
+      "value": 1614,
       "currency": "USD",
-      "changePct": -1.5,
-      "changePeriod": "24 Stunden",
-      "asOf": "2027-01-01T13:00:00Z",
+      "changePct": -46.3,
+      "changePeriod": "1 Jahr",
+      "asOf": "2027-01-01T14:29:00Z",
       "status": "open",
-      "source": "https://www.top100cex.com/crypto-market-today",
-      "sourceName": "Top100CEX / CoinGecko (sekundär)"
+      "source": "https://steamdb.com/en/crypto/ethereum",
+      "sourceName": "SteamDB / CoinGecko (sekundär)"
     },
     {
       "symbol": "ZEC",
