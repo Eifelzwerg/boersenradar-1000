@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T02:36:38+01:00",
-  "marketNote": "Recherche 01.01.2027 02:36 MEZ. Europäische und US-Aktienbörsen am Neujahrstag geschlossen; Krypto offen. EUR-Snapshots gerundet aus CoinGecko über Eleven Level FX, USD-Snapshots Yahoo Finance ohne eindeutig belegten Prozentbezugszeitraum. Ältere Aktienkurse mit ursprünglichem Status und Kurszeit erhalten. Keine neue bestätigte Schwellenwarnung bei Schwerpunktwerten. Prognosemärkte nicht als Spotkurse übernommen.",
+  "checkedAt": "2027-01-01T03:36:38+01:00",
+  "marketNote": "Recherche 01.01.2027 03:36 MEZ. Europäische und US-Aktienbörsen am Neujahrstag geschlossen; Krypto offen. BTC/USD Kraken-Spot über Godric, ETH/USD Yahoo Finance mit neuerem Zeitstempel; Prozentbezugszeitraum bei Yahoo nicht eindeutig. EUR und ältere Aktienkurse mit ursprünglichen Zeiten und Status erhalten; keine neuen bestätigten Schwellenwarnungen bei Schwerpunktwerten. Prognosemärkte nicht als Spotkurse übernommen.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,26 +124,26 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 49391.08,
+      "value": 49207.3,
       "currency": "USD",
-      "changePct": null,
-      "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
-      "asOf": "2027-01-01T00:32:44Z",
+      "changePct": -3.356,
+      "changePeriod": "24 Stunden",
+      "asOf": "2027-01-01T00:45:17Z",
       "status": "open",
-      "source": "https://finance.yahoo.com/quote/BTC-USD/history/",
-      "sourceName": "Yahoo Finance"
+      "source": "https://godric.io/market-brief-2027-01-01",
+      "sourceName": "Godric / Kraken Spot"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1599.63,
+      "value": 1592.65,
       "currency": "USD",
       "changePct": null,
       "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
-      "asOf": "2027-01-01T00:21:53Z",
+      "asOf": "2027-01-01T01:02:02Z",
       "status": "open",
-      "source": "https://ca.finance.yahoo.com/quote/ETH-USD/history/",
+      "source": "https://finance.yahoo.com/quote/ETH-USD/history/?p=ETH-USD",
       "sourceName": "Yahoo Finance"
     },
     {
