@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T09:36:38+01:00",
-  "marketNote": "Recherche 02.01.2027 09:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurszeiten und damalige Status erhalten, keine handelbaren Live-Aktienkurse. USD-Kryptokurse laut CoinGecko-Sekundärquelle mit Datenstand 07:00 UTC aktualisiert; EUR-Kurse mangels neuerer belegter Zeit erhalten. BTC und ETH knapp unter der 5%-Alarmschwelle. Iran- und Ölrisiken bereits gemeldet; keine neue bestätigte außergewöhnliche Meldung in den geprüften Quellen. Ältere Meldungen erhalten.",
+  "checkedAt": "2027-01-02T10:36:38+01:00",
+  "marketNote": "Recherche 02.01.2027 10:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurszeiten und damalige Status bleiben erhalten, keine handelbaren Live-Aktienkurse. USD-Kryptokurse mit Datenstand 08:00 UTC laut CoinGecko-Sekundärquelle aktualisiert; EUR-Kurse mangels neuerer eindeutig zeitgestempelter Daten erhalten. BTC unterschreitet die 24h-Alarmschwelle, ETH knapp darunter. Iran- und Ölrisiken bereits gemeldet. Keine unabhängige Primärbestätigung des neuen BTC-Snapshots.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 46919,
+      "value": 46743,
       "currency": "USD",
-      "changePct": -4.9,
+      "changePct": -5.3,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T07:00:00Z",
+      "asOf": "2027-01-02T08:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -137,11 +137,11 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1525.6,
+      "value": 1521.2,
       "currency": "USD",
-      "changePct": -4.8,
+      "changePct": -4.9,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T07:00:00Z",
+      "asOf": "2027-01-02T08:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin: erneuter 24-Stunden-Schwellenbruch um 08:00 UTC",
+      "summary": "CoinGecko-Sekundärquelle Top100CEX meldet BTC 46.743 USD, −5,3 % über 24 Stunden; ETH 1.521,20 USD, −4,9 %. Gegenüber dem vorherigen Snapshot erneut unter der BTC-Alarmschwelle. Primärquelle nicht unabhängig bestätigt; nur Beobachtung.",
+      "publishedAt": "02.01.2027 (Datenstand 08:00 UTC; Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.top100cex.com/crypto-market-today",
+      "sourceName": "Top100CEX / CoinGecko",
+      "level": "alert"
+    },
     {
       "title": "Öl: zusätzlicher Preisdruck nach Iran-Eskalation",
       "summary": "Reuters meldet WTI im Wochenendhandel fast 8 % höher; reguläre Aktienbörsen geschlossen. Risiken für Energieversorgung und Transportkosten bleiben bestehen. Individuelle Kurszeit fehlt; keine neue bestätigte Schwellenwarnung der Schwerpunktwerte.",
@@ -392,14 +400,6 @@
       "source": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027",
       "sourceName": "AktienCheck / dpa-AFX",
       "level": "info"
-    },
-    {
-      "title": "Stellantis verkauft Beteiligung an US-Batterie-Joint-Venture",
-      "summary": "Stellantis bestätigt Vereinbarung zur Übertragung seiner 49%-Beteiligung an StarPlus Energy an Samsung SDI. Medien nennen 812 Mio. USD; Vollzug steht aus, keine zeitgestempelte Kursreaktion belegt. Nur Beobachtung.",
-      "publishedAt": "30.12.2026 (Uhrzeit nicht angegeben)",
-      "source": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi",
-      "sourceName": "Stellantis",
-      "level": "alert"
     }
   ]
 }
