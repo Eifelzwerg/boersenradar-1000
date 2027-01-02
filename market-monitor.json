@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T00:36:38+01:00",
-  "marketNote": "Recherche 02.01.2027 00:36 MEZ. Wochenende: reguläre Aktienbörsen geschlossen, Krypto offen. Neuer CoinGecko-Snapshot über Exchanges.com (Sekundärquelle), Kurszeit 01.01. 22:09 UTC; keine neueren eindeutig belegten EUR-Kurse. Historische Aktienkurse und ursprünglicher Status bleiben erhalten; historische Open-Angaben sind kein heutiger Handelsstatus. BTC und ETH unter Alarmschwelle; TAO erneut schwach nach bereits bekanntem Sicherheitsvorfall, kein neuer fundamentaler Auslöser belegt.",
+  "checkedAt": "2027-01-02T01:36:37+01:00",
+  "marketNote": "Recherche 02.01.2027 01:36 MEZ. Wochenende: reguläre Aktienbörsen geschlossen, Krypto offen. RadarFlow meldet BTC 47.357 USD und ETH 1.553 USD zum Tabellenstand 00:19 MEZ; Tagesänderung seit 00:00 MEZ, keine 24h-Angabe. Einzelkurszeiten fehlen, daher historische verifizierte Kurse mit Originalzeit und Status erhalten. Keine neue bestätigte Alarmschwelle; historische Open-Angaben sind kein heutiger Aktienhandelsstatus. Quelle https://radar-flow.app/today",
   "quotes": [
     {
       "symbol": "BTC",
