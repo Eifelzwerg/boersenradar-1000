@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T03:36:37+01:00",
-  "marketNote": "Recherche 02.01.2027 03:36 MEZ. Wochenende: Aktienbörsen geschlossen, historische Kurszeiten und Status unverändert (open bei alten Aktienwerten bezeichnet damaligen Handel, nicht jetzt). Krypto offen; EUR und USD aus unterschiedlichen Quellen und Zeiten. BTC/USD -4,9 %/24h laut CoinGecko-Sekundärquelle; andere Quelle meldet -5,48 % ohne genaue Kurszeit, daher keine bestätigte neue Kursschwellenwarnung. Neuer geopolitischer Alarm: Reuters bestätigt erneute US-israelische Angriffe auf Iran; MarketWatch meldet Ölpreisauftrieb im außerbörslichen Derivatehandel und Bitcoin-Verluste. Keine neue Aktienkursreaktion belegbar.",
+  "checkedAt": "2027-01-02T04:36:37+01:00",
+  "marketNote": "Recherche 02.01.2027 04:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurszeiten und Status unverändert, open bei historischen Aktienkursen bezeichnet damaligen Handel. Krypto offen. BTC EUR und USD aktualisiert; ETH mangels neuerer eindeutig zeitgestempelter Werte erhalten. Sekundärquellen, unterschiedliche Bezugszeiträume. Kraken-Snapshot über Godric um 00:31:58 UTC meldete BTC −5,676 %/24h, um 01:42:04 UTC bereits −4,148 %; historischer zwischenzeitlicher Schwellenbruch, kein neuer Live-Alarm. Iran-Eskalation bereits gemeldet; keine weitere bestätigte neue Alarmmeldung.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 44613.37,
+      "value": 44803.05,
       "currency": "EUR",
-      "changePct": -0.79,
-      "changePeriod": "gegenüber Vortagesschluss",
-      "asOf": "2027-01-02T01:26:00Z",
+      "changePct": 0.19,
+      "changePeriod": "gegenüber vorherigem Schluss",
+      "asOf": "2027-01-02T02:06:00Z",
       "status": "open",
-      "source": "https://twelvedata.com/markets/156918/crypto/bitstamp/btc-eur/historical-data",
-      "sourceName": "Twelve Data / Bitstamp"
+      "source": "https://metalapi.com/symbols/BTC/EUR",
+      "sourceName": "MetalAPI"
     },
     {
       "symbol": "ETH",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 46776,
+      "value": 47156,
       "currency": "USD",
-      "changePct": -4.9,
+      "changePct": -4,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T01:00:00Z",
+      "asOf": "2027-01-02T02:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin: zwischenzeitlicher 24-Stunden-Schwellenbruch, danach Erholung",
+      "summary": "Godric meldet Kraken Spot BTC/USD 46.595,30 USD und −5,676 % über 24 Stunden um 00:31:58 UTC; um 01:42:04 UTC 47.119,60 USD und −4,148 %. Historischer Schwellenbruch, nicht als neuer Live-Alarm gewertet. Sekundärquelle.",
+      "publishedAt": "02.01.2027 (Datenstand 01:42:04 UTC; Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://godric.io/market-brief-2027-01-02",
+      "sourceName": "Godric / Kraken Spot",
+      "level": "info"
+    },
     {
       "title": "Erneute US-israelische Angriffe auf Iran: Energie- und Marktrisiken",
       "summary": "Reuters bestätigt erneute Angriffe am 1. Januar. MarketWatch berichtet über steigende außerbörsliche Öl-Derivate und fallenden Bitcoin (https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67). Ausmaß der Folgen für Energieversorgung, Inflation und Aktienmärkte unklar; reguläre Aktienbörsen geschlossen. Nur Beobachtung.",
@@ -392,14 +400,6 @@
       "source": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
       "sourceName": "Reuters",
       "level": "alert"
-    },
-    {
-      "title": "Bitcoin: langfristige Verschlüsselungsrisiken im Fokus",
-      "summary": "Financial Times berichtet über Diskussionen zu quantenresistenter Kryptografie und mögliche Upgrade-Vorschläge bis Ende Januar. Kein bestätigter Angriff auf Bitcoin; keine neue zeitgestempelte Schwellenbewegung.",
-      "publishedAt": "30.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
-      "sourceName": "Financial Times",
-      "level": "info"
     }
   ]
 }
