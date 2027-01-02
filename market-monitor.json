@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T02:36:37+01:00",
-  "marketNote": "Recherche 02.01.2027 02:36 MEZ. Wochenende: Aktienbörsen geschlossen, Krypto offen. CoinGecko über Top100CEX meldet BTC 47.367 USD (-4,0 %/24h), ETH 1.548,80 USD (-3,0 %/24h), Datenstand 00:00 UTC. Binance-Spot-Tagesabschluss laut Chartthread BTC/USDT -5,43 %/24h; abweichende Referenz und keine explizite Uhrzeit, daher keine bestätigte neue Live-Schwellenwarnung. USDT nicht als USD übernommen. Historische Aktien- und EUR-Kurse mit Originalzeit und Status erhalten. Keine neue bestätigte Unternehmensmeldung in der geprüften Recherche.",
+  "checkedAt": "2027-01-02T03:36:37+01:00",
+  "marketNote": "Recherche 02.01.2027 03:36 MEZ. Wochenende: Aktienbörsen geschlossen, historische Kurszeiten und Status unverändert (open bei alten Aktienwerten bezeichnet damaligen Handel, nicht jetzt). Krypto offen; EUR und USD aus unterschiedlichen Quellen und Zeiten. BTC/USD -4,9 %/24h laut CoinGecko-Sekundärquelle; andere Quelle meldet -5,48 % ohne genaue Kurszeit, daher keine bestätigte neue Kursschwellenwarnung. Neuer geopolitischer Alarm: Reuters bestätigt erneute US-israelische Angriffe auf Iran; MarketWatch meldet Ölpreisauftrieb im außerbörslichen Derivatehandel und Bitcoin-Verluste. Keine neue Aktienkursreaktion belegbar.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 46763.01,
+      "value": 44613.37,
       "currency": "EUR",
-      "changePct": null,
-      "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
-      "asOf": "2027-01-01T17:29:21Z",
+      "changePct": -0.79,
+      "changePeriod": "gegenüber Vortagesschluss",
+      "asOf": "2027-01-02T01:26:00Z",
       "status": "open",
-      "source": "https://uk.finance.yahoo.com/quote/BTC-EUR/history/?p=BTC-EUR",
-      "sourceName": "Yahoo Finance"
+      "source": "https://twelvedata.com/markets/156918/crypto/bitstamp/btc-eur/historical-data",
+      "sourceName": "Twelve Data / Bitstamp"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "kind": "crypto",
-      "value": 1538.74,
+      "value": 1464.66,
       "currency": "EUR",
       "changePct": null,
-      "changePeriod": "Bezugszeitraum nicht eindeutig belegt",
-      "asOf": "2027-01-01T16:12:43Z",
+      "changePeriod": "EUR-Bezugszeitraum nicht eindeutig",
+      "asOf": "2027-01-02T02:13:00Z",
       "status": "open",
-      "source": "https://de.finance.yahoo.com/quote/ETH-EUR/history/",
-      "sourceName": "Yahoo Finance"
+      "source": "https://cryptoticker.io/en/price/ethereum/",
+      "sourceName": "CryptoTicker"
     },
     {
       "symbol": "DAX",
@@ -124,27 +124,27 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 47367,
+      "value": 46776,
       "currency": "USD",
-      "changePct": -4,
+      "changePct": -4.9,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T00:00:00Z",
+      "asOf": "2027-01-02T01:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
-      "sourceName": "Top100CEX / CoinGecko (Sekundärquelle, Datenstand)"
+      "sourceName": "Top100CEX / CoinGecko"
     },
     {
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1548.8,
+      "value": 1545.89,
       "currency": "USD",
-      "changePct": -3,
+      "changePct": -2.75,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T00:00:00Z",
+      "asOf": "2027-01-02T02:13:00Z",
       "status": "open",
-      "source": "https://www.top100cex.com/crypto-market-today",
-      "sourceName": "Top100CEX / CoinGecko (Sekundärquelle, Datenstand)"
+      "source": "https://cryptoticker.io/en/price/ethereum/",
+      "sourceName": "CryptoTicker"
     },
     {
       "symbol": "ZEC",
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Erneute US-israelische Angriffe auf Iran: Energie- und Marktrisiken",
+      "summary": "Reuters bestätigt erneute Angriffe am 1. Januar. MarketWatch berichtet über steigende außerbörsliche Öl-Derivate und fallenden Bitcoin (https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67). Ausmaß der Folgen für Energieversorgung, Inflation und Aktienmärkte unklar; reguläre Aktienbörsen geschlossen. Nur Beobachtung.",
+      "publishedAt": "02.01.2027 (aktualisierter Bericht; genaue Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+      "sourceName": "Reuters / MarketWatch",
+      "level": "alert"
+    },
     {
       "title": "USA: verschärfte Chip-Exportkontrollen für China vor Inkrafttreten",
       "summary": "Reuters berichtet, dass die im Dezember verabschiedete Regelung am Freitag ohne Unterschrift des Präsidenten Gesetz werden soll. Vorgesehen sind Chip-Nachverfolgung und strengere Ausfuhrkontrollen für Fertigungsanlagen. Risiken für Nvidia, AMD, Broadcom und ASML; China droht mit Gegenmaßnahmen. Inkrafttreten und Gesetzestext nicht separat verifiziert; keine aktuelle Aktienkursreaktion wegen Feiertag. Nur Beobachtung.",
@@ -391,14 +399,6 @@
       "publishedAt": "30.12.2026 (Uhrzeit nicht belegt)",
       "source": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
       "sourceName": "Financial Times",
-      "level": "info"
-    },
-    {
-      "title": "Jahresendhandel und Konjunkturtermine",
-      "summary": "Deutsche Börse/dpa-AFX nennt EZB-Geldmenge um 10 Uhr, Chicago PMI um 15:45 Uhr und Fed-Protokoll um 20 Uhr MEZ. Keine neue Unternehmenswarnung.",
-      "publishedAt": "30.12.2026, 06:05:07 MEZ",
-      "source": "https://live.deutsche-boerse.com/nachrichten/TAGESVORSCHAU-Termine-am-30-Dezember-2026-0de47d15-c25f-4581-88ad-2d74fae17c6f",
-      "sourceName": "Deutsche Börse / dpa-AFX",
       "level": "info"
     }
   ]
