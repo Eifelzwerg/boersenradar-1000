@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T04:36:37+01:00",
-  "marketNote": "Recherche 02.01.2027 04:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurszeiten und Status unverändert, open bei historischen Aktienkursen bezeichnet damaligen Handel. Krypto offen. BTC EUR und USD aktualisiert; ETH mangels neuerer eindeutig zeitgestempelter Werte erhalten. Sekundärquellen, unterschiedliche Bezugszeiträume. Kraken-Snapshot über Godric um 00:31:58 UTC meldete BTC −5,676 %/24h, um 01:42:04 UTC bereits −4,148 %; historischer zwischenzeitlicher Schwellenbruch, kein neuer Live-Alarm. Iran-Eskalation bereits gemeldet; keine weitere bestätigte neue Alarmmeldung.",
+  "checkedAt": "2027-01-02T05:36:38+01:00",
+  "marketNote": "Recherche 02.01.2027 05:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurszeiten und Status unverändert (open bezeichnet damaligen Handel). Krypto offen. BTC EUR sowie BTC und ETH USD aktualisiert; ETH EUR mangels neuerer eindeutig zeitgestempelter Werte erhalten. Sekundärquellen, unterschiedliche Bezugszeiträume. Iran-Eskalation bereits gemeldet; Reuters berichtet ergänzend über fast 8 % Anstieg bei WTI im Wochenendhandel, keine reguläre Börsennotierung und keine neue bestätigte Alarmschwelle der Schwerpunktwerte.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 44803.05,
+      "value": 44803.46,
       "currency": "EUR",
-      "changePct": 0.19,
-      "changePeriod": "gegenüber vorherigem Schluss",
-      "asOf": "2027-01-02T02:06:00Z",
+      "changePct": null,
+      "changePeriod": "Bezugszeitraum nicht eindeutig",
+      "asOf": "2027-01-02T04:03:52Z",
       "status": "open",
-      "source": "https://metalapi.com/symbols/BTC/EUR",
-      "sourceName": "MetalAPI"
+      "source": "https://sg.finance.yahoo.com/quote/BTC-EUR/history/",
+      "sourceName": "Yahoo Finance"
     },
     {
       "symbol": "ETH",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 47156,
+      "value": 47260,
       "currency": "USD",
-      "changePct": -4,
+      "changePct": -4.1,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T02:00:00Z",
+      "asOf": "2027-01-02T03:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -137,14 +137,14 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1545.89,
+      "value": 1544.4,
       "currency": "USD",
-      "changePct": -2.75,
+      "changePct": -3,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T02:13:00Z",
+      "asOf": "2027-01-02T03:00:00Z",
       "status": "open",
-      "source": "https://cryptoticker.io/en/price/ethereum/",
-      "sourceName": "CryptoTicker"
+      "source": "https://www.top100cex.com/crypto-market-today",
+      "sourceName": "Top100CEX / CoinGecko"
     },
     {
       "symbol": "ZEC",
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Öl: zusätzlicher Preisdruck nach Iran-Eskalation",
+      "summary": "Reuters meldet WTI im Wochenendhandel fast 8 % höher; reguläre Aktienbörsen geschlossen. Risiken für Energieversorgung und Transportkosten bleiben bestehen. Individuelle Kurszeit fehlt; keine neue bestätigte Schwellenwarnung der Schwerpunktwerte.",
+      "publishedAt": "02.01.2027 (Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+      "sourceName": "Reuters",
+      "level": "info"
+    },
     {
       "title": "Bitcoin: zwischenzeitlicher 24-Stunden-Schwellenbruch, danach Erholung",
       "summary": "Godric meldet Kraken Spot BTC/USD 46.595,30 USD und −5,676 % über 24 Stunden um 00:31:58 UTC; um 01:42:04 UTC 47.119,60 USD und −4,148 %. Historischer Schwellenbruch, nicht als neuer Live-Alarm gewertet. Sekundärquelle.",
@@ -391,14 +399,6 @@
       "publishedAt": "30.12.2026 (Uhrzeit nicht angegeben)",
       "source": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi",
       "sourceName": "Stellantis",
-      "level": "alert"
-    },
-    {
-      "title": "Reckitt vereinbart Vergleich in US-Säuglingsnahrungsverfahren",
-      "summary": "Reuters meldet eine Vereinbarung über bis zu 425 Mio. USD zur Beilegung von mehr als 15.000 Ansprüchen. Aktie laut Bericht rund 2 % höher; individuelle Kurszeit fehlt. Materielles neues Rechtsereignis, nur Beobachtung.",
-      "publishedAt": "30.12.2026 (Uhrzeit nicht belegt)",
-      "source": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "sourceName": "Reuters",
       "level": "alert"
     }
   ]
