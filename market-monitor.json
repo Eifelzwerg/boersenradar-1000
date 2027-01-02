@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T11:36:37+01:00",
-  "marketNote": "Recherche 02.01.2027 11:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurszeiten und damalige Status unverändert, keine handelbaren Live-Aktienkurse. EUR-Kryptokurse laut Yahoo Finance aktualisiert; Prozentwerte wegen unklarem Bezugszeitraum nicht übernommen. USD-Snapshot 09:00 UTC laut CoinGecko-Sekundärquelle: BTC −5,0 %, ETH −4,9 % über 24 Stunden; BTC-Schwelle weiterhin erreicht, bereits gemeldet, kein neuer Schwellenbruch. Keine unabhängige Primärbestätigung. Iran- und Ölrisiken bereits gemeldet; Reuters berichtet zusätzlich über Warnungen vor Einschränkungen für Tanker an Ölterminals im Golf und Golf von Oman; tatsächliche Umsetzung unklar.",
+  "checkedAt": "2027-01-02T12:36:39+01:00",
+  "marketNote": "Recherche 02.01.2027 12:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurse und damalige Status unverändert, keine handelbaren Live-Aktienkurse. Keine neueren eindeutig zeitgestempelten EUR-Kurse gefunden. USD-Snapshot 10:22 UTC laut Top100CEX/CoinGecko: BTC −5,1 %, ETH −5,5 % über 24 Stunden. ETH neu über Verlustschwelle, BTC bereits gemeldet. Sekundärquelle, keine unabhängige Primärbestätigung. Iran- und Ölrisiken bereits gemeldet.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 46900,
+      "value": 46909,
       "currency": "USD",
-      "changePct": -5,
+      "changePct": -5.1,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T09:00:00Z",
+      "asOf": "2027-01-02T10:22:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -137,11 +137,11 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1521.9,
+      "value": 1520.7,
       "currency": "USD",
-      "changePct": -4.9,
+      "changePct": -5.5,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T09:00:00Z",
+      "asOf": "2027-01-02T10:22:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -161,6 +161,14 @@
     }
   ],
   "news": [
+    {
+      "title": "Ethereum überschreitet 24-Stunden-Verlustschwelle",
+      "summary": "Top100CEX/CoinGecko meldet ETH 1.520,70 USD, −5,5 % über 24 Stunden (vorher −4,9 %); BTC 46.909 USD, −5,1 %, bereits gemeldet. Sekundärquelle, keine unabhängige Primärbestätigung. Nur Beobachtung.",
+      "publishedAt": "02.01.2027 (Datenstand 10:22 UTC; Veröffentlichungsuhrzeit nicht belegt)",
+      "source": "https://www.top100cex.com/crypto-market-today",
+      "sourceName": "Top100CEX / CoinGecko",
+      "level": "alert"
+    },
     {
       "title": "Bitcoin: erneuter 24-Stunden-Schwellenbruch um 08:00 UTC",
       "summary": "CoinGecko-Sekundärquelle Top100CEX meldet BTC 46.743 USD, −5,3 % über 24 Stunden; ETH 1.521,20 USD, −4,9 %. Gegenüber dem vorherigen Snapshot erneut unter der BTC-Alarmschwelle. Primärquelle nicht unabhängig bestätigt; nur Beobachtung.",
@@ -391,14 +399,6 @@
       "publishedAt": "30.12.2026 (aktualisierter Mittagsbericht; Veröffentlichungsuhrzeit nicht belegt)",
       "source": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
       "sourceName": "Reuters",
-      "level": "info"
-    },
-    {
-      "title": "DAX beendet Börsenjahr mit 8,6 Prozent Plus",
-      "summary": "Gemeldeter Jahresschluss 26.585,06 Punkte (+0,35 % zum Vortag). Xetra bleibt bis 4. Januar geschlossen. Keine neue Schwellenwarnung.",
-      "publishedAt": "30.12.2026, 15:24 MEZ (Bericht)",
-      "source": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027",
-      "sourceName": "AktienCheck / dpa-AFX",
       "level": "info"
     }
   ]
