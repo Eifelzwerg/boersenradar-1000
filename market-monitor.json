@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T07:36:38+01:00",
-  "marketNote": "Recherche 02.01.2027 07:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurszeiten und damalige Status erhalten, keine handelbaren Live-Aktienkurse. Krypto offen; EUR und USD mit zeitgestempelten Sekundärquellen aktualisiert, unterschiedliche Handelsplätze und Bezugsperioden. ETH/EUR Prozentwert mangels eindeutigem Bezugszeitraum nicht übernommen. Iran- und Ölrisiken bereits gemeldet; keine neue bestätigte Schwellenwarnung der Schwerpunktwerte. Ältere Meldungen erhalten.",
+  "checkedAt": "2027-01-02T08:36:38+01:00",
+  "marketNote": "Recherche 02.01.2027 08:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurszeiten und damalige Status erhalten, keine handelbaren Live-Aktienkurse. BTC/EUR aktualisiert (Twelve Data); ETH/EUR und USD-Referenzen mangels eindeutig neuerer individueller Kurszeiten erhalten. CoinGecko-Sekundärquelle meldet unveränderte USD-Werte mit Seitenstand 05:21 UTC, nicht als neue Kurszeit übernommen. Iran- und Ölrisiken bereits gemeldet; keine neue bestätigte Schwellenwarnung der Schwerpunktwerte. Ältere Meldungen erhalten.",
   "quotes": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
       "kind": "crypto",
-      "value": 44613.05,
+      "value": 44520.09,
       "currency": "EUR",
-      "changePct": -0.79,
+      "changePct": -0.93,
       "changePeriod": "gegenüber vorherigem Schlussstand",
-      "asOf": "2027-01-02T04:55:00Z",
+      "asOf": "2027-01-02T06:34:00Z",
       "status": "open",
-      "source": "https://twelvedata.com/markets/156918/crypto/bitstamp/btc-eur/historical-data",
-      "sourceName": "Twelve Data / Bitstamp"
+      "source": "https://twelvedata.com/markets/744981/crypto/coinbase-pro/btc-eur/historical-data",
+      "sourceName": "Twelve Data / Coinbase Pro"
     },
     {
       "symbol": "ETH",
