@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T05:36:38+01:00",
-  "marketNote": "Recherche 02.01.2027 05:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurszeiten und Status unverändert (open bezeichnet damaligen Handel). Krypto offen. BTC EUR sowie BTC und ETH USD aktualisiert; ETH EUR mangels neuerer eindeutig zeitgestempelter Werte erhalten. Sekundärquellen, unterschiedliche Bezugszeiträume. Iran-Eskalation bereits gemeldet; Reuters berichtet ergänzend über fast 8 % Anstieg bei WTI im Wochenendhandel, keine reguläre Börsennotierung und keine neue bestätigte Alarmschwelle der Schwerpunktwerte.",
+  "checkedAt": "2027-01-02T06:36:38+01:00",
+  "marketNote": "Recherche 02.01.2027 06:36 MEZ. Aktienbörsen am Wochenende geschlossen; historische Kurszeiten und Status erhalten. Krypto offen. BTC und ETH USD mit CoinGecko-Sekundärdaten von 04:00 UTC aktualisiert; EUR-Werte mangels neuerer eindeutig zeitgestempelter Daten erhalten. Iran-Eskalation bereits gemeldet; keine neue bestätigte Schwellenwarnung der Schwerpunktwerte.",
   "quotes": [
     {
       "symbol": "BTC",
@@ -124,11 +124,11 @@
       "symbol": "BTCUSD",
       "name": "Bitcoin (USD-Referenz)",
       "kind": "crypto",
-      "value": 47260,
+      "value": 47286,
       "currency": "USD",
-      "changePct": -4.1,
+      "changePct": -3.9,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T03:00:00Z",
+      "asOf": "2027-01-02T04:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
@@ -137,11 +137,11 @@
       "symbol": "ETHUSD",
       "name": "Ethereum (USD-Referenz)",
       "kind": "crypto",
-      "value": 1544.4,
+      "value": 1543.3,
       "currency": "USD",
       "changePct": -3,
       "changePeriod": "24 Stunden",
-      "asOf": "2027-01-02T03:00:00Z",
+      "asOf": "2027-01-02T04:00:00Z",
       "status": "open",
       "source": "https://www.top100cex.com/crypto-market-today",
       "sourceName": "Top100CEX / CoinGecko"
